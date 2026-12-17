@@ -1,0 +1,432 @@
+{
+  "lessonId": "final05",
+  "terms": [
+    {
+      "id": "inductive-force",
+      "en": "Inductive force (inductively forceful)",
+      "zh": "归纳力度（有归纳力度）",
+      "def": {
+        "en": "An argument is inductively forceful when it isn't deductively valid, but the conditional probability of its conclusion relative to its premises is greater than 1/2. Less formally: If the premises were true, and you knew nothing else about the subject, it would be more reasonable to expect the conclusion to be true than false. Some books say inductive strength or cogency; they mean the same thing. Force is a matter of degree, and validity is the limiting case, where the conditional probability is 1 (p.11). Lecture 6, p.33 puts it briefly: Forceful: The premises make the conclusion more likely than not, without guaranteeing it.",
+        "zh": "一个论证不是演绎有效的，但给定前提时结论的条件概率大于 1/2（正好 1/2 不算）：假如前提都真、你对这件事别的都不知道，预期结论为真比预期它为假更合理。有些书叫 inductive strength 或 cogency，意思一样。力度有程度之分，要说出有多强；有效是条件概率为 1 的极限（p.11）。第 6 讲 p.33 的简短说法：前提让结论更可能真而不是假，但不保证它。"
+      },
+      "example": {
+        "zh": "Olivia 买了 Swift 演唱会的票，几乎所有买票的人都会唱她的歌，所以 Olivia 很可能也会（p.6）。",
+        "en": "Olivia bought Taylor Swift tickets; almost everyone who buys them knows one of her songs; so, probably, Olivia does (p.6)."
+      },
+      "slides": "10-11 (Lecture 5); 33 (Lecture 6)",
+      "related": [
+        "conditional-probability",
+        "degrees-of-inductive-force",
+        "inductive-soundness",
+        "deductive-validity"
+      ]
+    },
+    {
+      "id": "degrees-of-inductive-force",
+      "en": "Degrees of inductive force",
+      "zh": "归纳力度的程度",
+      "def": {
+        "en": "Validity is all-or-nothing: one argument can't be more valid than another. Force is a matter of degree, and validity is the limiting case, where the conditional probability is 1. Say how forceful an argument is, not just that it is.",
+        "zh": "有效只有“是 / 不是”；力度有强有弱，从刚过 1/2 到接近 1。有效是概率等于 1 的极限情况。考试要写出有多强。"
+      },
+      "example": {
+        "zh": "歌单 30 首里 16 首是 Drake 的，所以下一首是 Drake 的：16/30 ≈ 0.53，有力度但很勉强（p.11）。",
+        "en": "Sixteen of the thirty songs on your playlist are by Drake, so the next song on shuffle will be by Drake: forceful, but barely (p.11)."
+      },
+      "slides": "11",
+      "related": [
+        "inductive-force",
+        "deductive-validity"
+      ]
+    },
+    {
+      "id": "inductive-soundness",
+      "en": "Inductive soundness (inductively sound)",
+      "zh": "归纳可靠性（归纳可靠）",
+      "def": {
+        "en": "An argument is inductively sound when it's inductively forceful and all of its premises are actually true. An inductively sound argument can have a false conclusion. That's the difference from deductive soundness: Probable isn't guaranteed.",
+        "zh": "两关都过：有归纳力度，并且前提实际上全真。和演绎可靠不同，它的结论仍可能是假的；两个归纳可靠的论证甚至可以结论相反。"
+      },
+      "example": {
+        "zh": "“几乎每个买 Swift 门票的人都会唱她的一首歌”这一版 Olivia 论证：有力度、归纳可靠（p.41）。",
+        "en": "The Olivia argument with 'almost everyone who buys Swift tickets...' is a forceful, inductively sound argument (p.41)."
+      },
+      "slides": "4, 41, 43",
+      "related": [
+        "inductive-force",
+        "soundness",
+        "prefer-soundness-to-validity"
+      ]
+    },
+    {
+      "id": "conditional-probability",
+      "en": "Conditional probability",
+      "zh": "条件概率",
+      "def": {
+        "en": "The probability that a proposition is true given that some specified set of propositions is true, and given no other relevant information.",
+        "zh": "只知道某几句话为真（别的相关信息一概不算）时，另一句话为真的概率。归纳力度就是“给定前提”时结论的条件概率。"
+      },
+      "example": {
+        "zh": "2,000 份抽奖报名里 100 份来自 Mississauga。已知中奖者住在 Mississauga：你住 Mississauga，中奖概率是 1/100；住 Brampton，就是 0（p.9）。",
+        "en": "Given that the giveaway's winner lives in Mississauga, where 100 of the 2,000 entries came from, the probability that you won is 1 in 100 if you live in Mississauga, and 0 if you live in Brampton (p.9)."
+      },
+      "slides": "9",
+      "related": [
+        "degree-of-rational-expectation",
+        "inductive-force"
+      ]
+    },
+    {
+      "id": "degree-of-rational-expectation",
+      "en": "Degree of rational expectation (probability)",
+      "zh": "概率＝合理预期的程度",
+      "def": {
+        "en": "We take probability to be degree of rational expectation: How strongly your evidence entitles you to believe a proposition. Proportions and frequencies are usually what that rests on, but not always.",
+        "zh": "按你的证据，你有资格多强烈地相信一句话。通常靠比例或频率算出来；没有频率可依据时（第一次参选的候选人），也能有合理的概率。"
+      },
+      "example": {
+        "zh": "三种解释（p.8）：比例（2,000 份抽 1 份：1/2,000）；频率（100 个早上迟到 30 次：约 0.3）；都不是（第一次参选者当上市长的机会 40%）。",
+        "en": "Proportion: 1 in 2,000 in a random giveaway; frequency: late on 30 of the last 100 mornings, so about 0.3; neither: a first-time candidate's 40% chance of becoming mayor (p.8)."
+      },
+      "slides": "8, 43",
+      "related": [
+        "conditional-probability"
+      ]
+    },
+    {
+      "id": "probably-marker",
+      "en": "\"Probably\" marker",
+      "zh": "结论前的“probably”是标记",
+      "def": {
+        "en": "\"Probably\" isn't part of the conclusion. Like \"therefore,\" it's a marker: It shows that whoever reconstructed the argument judged it inductively forceful. Delete it and the argument is unchanged.",
+        "zh": "结论前的 probably 跟 therefore 一样只是标记，表示重构的人认为论证有力度；删掉它论证不变。前提里的 probably 不一样，它是前提的内容。"
+      },
+      "example": {
+        "zh": "“如果路不堵，我九点前到。路很可能不堵。所以，probably，我九点前到。”能删的是第二个 probably（p.23）。",
+        "en": "In 'Probably, the roads are clear. So, probably, I'll be at work by nine,' only the second 'probably' can be deleted (p.23)."
+      },
+      "slides": "6, 23",
+      "related": [
+        "conclusion-indicator",
+        "probability-in-the-premises"
+      ]
+    },
+    {
+      "id": "indicators-of-inductive-force",
+      "en": "Indicators of inductive force",
+      "zh": "归纳力度的标志",
+      "def": {
+        "en": "Three indicators of inductive force in arguments: quantifiers, probability in the premises, and cumulative facts. Appeals to inductive force are indicated by explicit \"probably\"s, quantifiers, and multiple facts that support the conclusion jointly.",
+        "zh": "看到这三样，就知道论证在靠归纳力度：① 量词（most、some……）；② 前提里的概率词（probably、unlikely……）；③ 几件合起来支持结论的事实。"
+      },
+      "slides": "17, 43",
+      "related": [
+        "all-most-some",
+        "probability-in-the-premises",
+        "cumulative-facts"
+      ]
+    },
+    {
+      "id": "all-most-some",
+      "en": "All, most, some (what each quantifier means)",
+      "zh": "all / most / some 的意思（重构时）",
+      "def": {
+        "en": "All A are B: Every one. The same as \"no A is not B.\" Most A are B: More than half. Some A are B: At least one, and perhaps all.",
+        "zh": "all＝每一个；most＝超过一半；some＝至少一个，也许全部。重构时 some 不表示“有些但不是全部”。"
+      },
+      "example": {
+        "zh": "“有些去新拉面店吃的人食物中毒了，所以我去吃也会中毒”：几千人里三个人中毒，P1 也为真，所以没有力度（p.18）。",
+        "en": "'Some people who ate at the new ramen place got food poisoning' is true if three diners out of thousands got sick, so it gives no force to 'I'll get food poisoning' (p.18)."
+      },
+      "slides": "18, 20",
+      "related": [
+        "quantifier",
+        "supplying-missing-quantifiers",
+        "indicators-of-inductive-force"
+      ]
+    },
+    {
+      "id": "supplying-missing-quantifiers",
+      "en": "Supplying missing quantifiers",
+      "zh": "补全缺失的量词",
+      "def": {
+        "en": "When a claim leaves its quantifier out, supply the strongest quantifier the arguer could plausibly have intended.",
+        "zh": "说法没写“所有”还是“大多数”时，补上说话人合理可能想表达的最强量词，不要自动读成“所有”。"
+      },
+      "example": {
+        "zh": "医生说刷几个小时社交媒体的青少年睡不好。读成 all，一个睡得好的姐妹就能推翻；但医生几乎肯定是说 most（p.19）。",
+        "en": "Read as 'all such teenagers sleep badly,' the doctors' claim is refuted by one counterexample, but they almost certainly meant that most do (p.19)."
+      },
+      "slides": "19, 21",
+      "related": [
+        "all-most-some",
+        "charity",
+        "counterexample"
+      ]
+    },
+    {
+      "id": "probability-in-the-premises",
+      "en": "Probability in the premises",
+      "zh": "前提里的概率词",
+      "def": {
+        "en": "\"Probably,\" \"likely,\" \"it's unlikely that,\" and \"there's a good chance that\" in the premises make the argument inductive and the conclusion probable (at best).",
+        "zh": "前提里有 probably、likely、unlikely、a good chance 这类词，论证就是归纳的，结论最多“很可能”。它们是前提的内容，不能随便删。"
+      },
+      "example": {
+        "zh": "“如果航班不取消，我就能回家过感恩节。航班很可能不取消。所以我很可能能回家。”（p.22）",
+        "en": "If my flight isn't cancelled, I'll be home for Thanksgiving. Probably, my flight won't be cancelled. So, probably, I'll be home for Thanksgiving (p.22)."
+      },
+      "slides": "22-23",
+      "related": [
+        "indicators-of-inductive-force",
+        "probably-marker",
+        "individually-likely-collectively-unlikely",
+        "modus-ponens"
+      ]
+    },
+    {
+      "id": "individually-likely-collectively-unlikely",
+      "en": "Individually likely, collectively unlikely",
+      "zh": "单个很可能，合起来不太可能",
+      "def": {
+        "en": "Premises that are each probable can combine into an improbable conclusion. If the probability in each of two chained conditionals is 0.55, the conditional probability of the conclusion is 0.55 × 0.55 ≈ 0.30, below one half, so the argument is not forceful. Drop \"probably\" from either conditional and the argument becomes forceful.",
+        "zh": "两步都“很可能”的链条，概率要相乘：0.55 × 0.55 ≈ 0.30，低于一半，没有力度。只要其中一步是确定的，就有力度。"
+      },
+      "example": {
+        "zh": "TIFF 获奖 → 很可能被 Oscar 提名；被提名 → 很可能拿 Oscar；所以 TIFF 获奖 → 很可能拿 Oscar：没有力度（p.24）。",
+        "en": "If the film wins at TIFF, it'll probably get an Oscar nomination; if it's nominated, it'll probably win; so if it wins at TIFF, it'll probably win an Oscar: not forceful (p.24)."
+      },
+      "slides": "24, 26",
+      "related": [
+        "probability-in-the-premises",
+        "individually-unlikely-collectively-likely"
+      ]
+    },
+    {
+      "id": "individually-unlikely-collectively-likely",
+      "en": "Individually unlikely, collectively likely",
+      "zh": "单个不太可能，合起来很可能",
+      "def": {
+        "en": "Several small risks can add up to a large one. If the probability of each of two mishaps is 0.4, the probability of neither happening is 0.6 × 0.6 = 0.36, below one half. What you need is a premise about the disjunction: that it's unlikely that one or the other happened.",
+        "zh": "几件意外各自“不太可能”，但“一件都不发生”的概率可能不到一半：0.6 × 0.6＝0.36。要补救，得有一个关于“或者”（析取）的前提：A 或 B 发生不太可能。"
+      },
+      "example": {
+        "zh": "Priya 不太可能睡过头，火车不太可能晚点，所以她很可能准时赶上面试：没有力度（p.25）。",
+        "en": "Priya is unlikely to have overslept; her train is unlikely to have been delayed; so, probably, she made it to her interview on time: not forceful (p.25)."
+      },
+      "slides": "25-26",
+      "related": [
+        "individually-likely-collectively-unlikely",
+        "probability-in-the-premises"
+      ]
+    },
+    {
+      "id": "cumulative-facts",
+      "en": "Cumulative facts",
+      "zh": "累积事实",
+      "def": {
+        "en": "The third indicator of inductive force in arguments (p.17): multiple facts that support the conclusion jointly (p.43). In the Jess example on p.27, no premise has a quantifier or a \"probably\", yet the premises support the conclusion jointly.",
+        "zh": "论证中归纳力度的第三个标志（p.17）：几件事实单看都弱，合起来（jointly）才让结论很可能为真（p.27、p.43）。前提里可以没有量词，也没有 probably：p.27 Jess 的四个前提就是这样（p.28 选项 B 正是拿这一点设的陷阱）。"
+      },
+      "example": {
+        "zh": "Jess 知道冰箱里有炒河粉、那天下午在家、没吃午饭、邻居看见她在阳台上吃：所以很可能是 Jess 吃的（p.27）。",
+        "en": "Jess knew the pad thai was in the fridge, was home that afternoon, had skipped lunch, and was seen eating pad thai on the balcony: probably, Jess ate it (p.27)."
+      },
+      "slides": "17, 27-28, 43",
+      "related": [
+        "indicators-of-inductive-force",
+        "inference-to-the-best-explanation"
+      ]
+    },
+    {
+      "id": "inductive-inference",
+      "en": "Inductive inference",
+      "zh": "归纳推论",
+      "def": {
+        "en": "An inference that isn't deductively valid, whose premises include a generalization about a sample of a population, and whose conclusion extends it beyond that sample.",
+        "zh": "从观察过的样本出发，把结论推到样本之外。按定义不是有效的；力度看样本有多大代表性。"
+      },
+      "example": {
+        "zh": "我天天浇水的仙人掌都烂了，所以仙人掌天天浇水都会烂（p.32）。",
+        "en": "Every cactus I watered daily rotted, so cacti rot if watered daily (p.32)."
+      },
+      "slides": "29, 43",
+      "related": [
+        "representative-sample",
+        "sample-to-population",
+        "sample-to-sample",
+        "deduction-and-induction"
+      ]
+    },
+    {
+      "id": "deduction-and-induction",
+      "en": "Deduction and induction (two senses)",
+      "zh": "演绎和归纳（两种用法）",
+      "def": {
+        "en": "In one sense, a deductive argument goes from the general to the particular (it applies a generalization to a case), and an inductive argument goes from the particular to the general (it draws a generalization from cases). In the other sense, the words name the two standards, deductive validity and inductive force. The words \"deduction\" and \"induction\" are used in both senses.",
+        "zh": "① 方向：演绎＝一般到个别，归纳＝个别到一般；② 标准：演绎有效 vs 归纳力度。两种用法不一定对得上：“大多数仙人掌会烂，所以我的新仙人掌很可能会烂”，方向是演绎的，标准是归纳力度。"
+      },
+      "example": {
+        "zh": "个别到一般的论证永远不可能有效：前提没说到还没观察的仙人掌（p.31）。",
+        "en": "A particular-to-general argument is never valid: the premises say nothing about the cacti not yet observed (p.31)."
+      },
+      "slides": "30-31",
+      "related": [
+        "deductive-validity",
+        "inductive-force",
+        "inductive-inference"
+      ]
+    },
+    {
+      "id": "population-to-sample",
+      "en": "Population to sample",
+      "zh": "总体到样本",
+      "def": {
+        "en": "An inference from a generalization about a population to a member of it: deductive with \"all,\" inductive with \"most.\" Schema:\nP1) X% of Fs are G.\nP2) This is an F.\n--------\nC) The probability is .X that this F is G.",
+        "zh": "从关于整个总体的概括推到其中一个成员。前提用 all 就有效，用 most 就是有力度。"
+      },
+      "example": {
+        "zh": "所有 / 大多数买 Swift 门票的人会唱她的歌，所以 Olivia 也会（p.32）。",
+        "en": "All/most Swift ticket-buyers know her songs, so Olivia does (p.32)."
+      },
+      "slides": "32, 35",
+      "related": [
+        "sample-to-population",
+        "sample-to-sample",
+        "inductive-inference"
+      ]
+    },
+    {
+      "id": "sample-to-population",
+      "en": "Sample to population",
+      "zh": "样本到总体",
+      "def": {
+        "en": "An inductive inference from an observed sample to a generalization about the population. Schema:\nP1) X% of the observed sample of Fs are G.\nP2) The sample is representative with respect to G.\n--------\nC) X% of Fs are G.",
+        "zh": "从观察过的样本推到关于整个总体的概括。永远不可能有效；好不好要看样本有没有代表性。"
+      },
+      "example": {
+        "zh": "随机抽的 300 名 NHL 球员中 80% 四岁前开始滑冰，所以大约 80% 的 NHL 球员如此（p.36）。",
+        "en": "80% of 300 randomly chosen NHL players started skating before age four, so about 80% of NHL players did (p.36)."
+      },
+      "slides": "32, 35-36",
+      "related": [
+        "representative-sample",
+        "population-to-sample",
+        "sample-to-sample"
+      ]
+    },
+    {
+      "id": "sample-to-sample",
+      "en": "Sample to sample",
+      "zh": "样本到样本",
+      "def": {
+        "en": "An inductive inference from an observed sample to a new case not yet observed. Schema:\nP1) X% of the observed sample of Fs are G.\nP2) The sample is representative with respect to G.\n--------\nC) The probability is .X that this F is G.",
+        "zh": "从观察过的样本推到一个还没观察的新个案。最多有力度，永远不可能有效。"
+      },
+      "example": {
+        "zh": "这个播客到现在每一集都超过一小时，所以下周那一集也会（p.33）。",
+        "en": "Every episode of this podcast so far has run over an hour, so next week's episode will (p.33)."
+      },
+      "slides": "32-33, 35",
+      "related": [
+        "sample-to-population",
+        "population-to-sample",
+        "representative-sample"
+      ]
+    },
+    {
+      "id": "representative-sample",
+      "en": "Representative sample",
+      "zh": "代表性样本",
+      "def": {
+        "en": "A sample relevantly similar to the population it's drawn from, so that what holds in the sample can be expected to hold in the population. Judging inductive force here isn't purely a matter of logic: it depends on what you know about the subject matter.",
+        "zh": "在跟问题相关的方面像它所来自的总体，样本里成立的才能推到总体。判断它要懂题材，不是纯逻辑。"
+      },
+      "example": {
+        "zh": "“我见过的加拿大人都说法语，所以所有加拿大人都说法语”：样本没有代表性，是坏推论（p.34）。",
+        "en": "Every Canadian I've met speaks French; so all Canadians speak French: a bad inference, because the sample is unrepresentative (p.34)."
+      },
+      "slides": "34-36, 43",
+      "related": [
+        "sample-to-population",
+        "inductive-inference",
+        "margin-of-error",
+        "sample-size"
+      ]
+    },
+    {
+      "id": "inference-to-the-best-explanation",
+      "en": "Inference to the best explanation (IBE)",
+      "zh": "最佳解释推论（IBE）",
+      "def": {
+        "en": "An inference from some facts to the hypothesis that best explains them. In standard form, P1 states the evidence (facts to be explained) and P2 compares explanations.",
+        "zh": "从几件事实推到最能解释它们的假说。P1 摆证据，P2 说这个假说比所有对手解释都好，结论前写 probably。它是归纳的。"
+      },
+      "example": {
+        "zh": "P1）炒河粉不见了，而且邻居看见 Jess 在吃。\nP2）“Jess 吃了”比任何对手解释都更好地解释这两件事。\n--------\nC）Probably，剩下的炒河粉是 Jess 吃的（p.37）。",
+        "en": "P1) The pad thai is gone, and a neighbour saw Jess eating some.\nP2) That Jess ate it explains both facts better than any rival does.\n--------\nC) Probably, Jess ate the leftover pad thai. (p.37)"
+      },
+      "slides": "32, 37",
+      "related": [
+        "rules-for-evaluating-ibe",
+        "explanation",
+        "cumulative-facts",
+        "abductivism"
+      ]
+    },
+    {
+      "id": "rules-for-evaluating-ibe",
+      "en": "Rules for evaluating IBE (the three rules)",
+      "zh": "评价 IBE 的三条规则",
+      "def": {
+        "en": "Three rules for evaluating IBE arguments:\n1. The evidence must be true.\n2. All of the evidence should be considered.\n3. The best rival explanations need to be considered.",
+        "zh": "证据要真；证据要全；要考虑最好的对手解释。“你不能百分之百确定”不是好反驳。"
+      },
+      "example": {
+        "zh": "物流显示已送达、门口没东西，你断定被偷了。好反驳：页面会出错（规则 1）、还没看送达照片（规则 2）、邻居可能代收了（规则 3）（p.39）。",
+        "en": "Good objections to 'the package was stolen': the tracking page is sometimes wrong (rule 1), you haven't looked at the courier's delivery photo (rule 2), a neighbour may have taken it in (rule 3) (p.39)."
+      },
+      "slides": "38-39",
+      "related": [
+        "inference-to-the-best-explanation"
+      ]
+    },
+    {
+      "id": "program-for-assessment",
+      "en": "Program for assessment",
+      "zh": "评估论证的流程",
+      "def": {
+        "en": "Reconstruct in standard form. → Valid? Yes → All premises true? Yes: Deductively sound. No: Valid but unsound.\nValid? No → Forceful? Yes → Say how forceful. Write \"probably\" in the conclusion. → All premises true? Yes: Inductively sound. No: Neither kind of sound.\nForceful? No → Neither valid nor forceful. Stop.\nYou often can't answer the question about the premises: They can be about facts you'd need to look up, or that only an expert could settle.",
+        "zh": "先重构；再问有效吗、有力度吗（逻辑）；最后问前提都真吗（事实）。前提真不真常常要查资料或问专家。"
+      },
+      "slides": "40",
+      "related": [
+        "deductive-validity",
+        "inductive-force",
+        "soundness",
+        "inductive-soundness",
+        "standard-form"
+      ]
+    },
+    {
+      "id": "prefer-soundness-to-validity",
+      "en": "Prefer soundness to validity",
+      "zh": "宁要可靠，不要只有效",
+      "def": {
+        "en": "If your reconstruction comes out valid but unsound, try a weaker premise before you deliver that verdict. An inductively sound argument is worth more than a valid, unsound one.",
+        "zh": "重构出“有效但不可靠”时，先把假的“所有”换成真的“几乎所有”之类，看能不能得到归纳可靠的论证。"
+      },
+      "example": {
+        "zh": "“Queen Street 每家餐厅都能刷卡”→ 有效但不可靠；“几乎每家都能刷卡”→ 归纳可靠（p.42）。",
+        "en": "'Every restaurant on Queen Street takes cards' gives a valid but unsound argument; 'almost every restaurant...' gives an inductively sound one (p.42)."
+      },
+      "slides": "41-42",
+      "related": [
+        "inductive-soundness",
+        "charity",
+        "program-for-assessment",
+        "weakening-the-quantifier"
+      ]
+    }
+  ]
+}

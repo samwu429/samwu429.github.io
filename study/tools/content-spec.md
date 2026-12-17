@@ -53,7 +53,7 @@ A "Bi" value below is an object `{"zh": "...", "en": "..."}`. Unless stated othe
 
 ## 4. File formats
 
-### 4.1 Lesson file (`lessons/<id>.json`) — one per unit (lecture, lab, module, textbook chapter, syllabus week, tutorial or workshop)
+### 4.1 Lesson file (`lessons/<id>.json`) — one per unit (final review unit, lecture, lab, module, textbook chapter, syllabus week, guest lecture, tutorial or workshop)
 
 ```json
 {
@@ -79,7 +79,7 @@ A "Bi" value below is an object `{"zh": "...", "en": "..."}`. Unless stated othe
 }
 ```
 
-- `kind`: `"lecture"`, `"lab"`, `"module"`, `"chapter"` (a textbook chapter), `"week"` (a syllabus week and its assigned readings), `"tutorial"` or `"workshop"`; the course brief says which kinds and ids the course uses. Labs and other hands-on units use the same structure; the brief describes their section order.
+- `kind`: `"lecture"`, `"lab"`, `"module"`, `"chapter"` (a textbook chapter), `"week"` (a syllabus week and its assigned readings), `"guest"` (a guest lecture), `"final"` (a final review unit: the instructor's review lecture, a practice session or a cross-lecture summary written for the final exam), `"tutorial"` or `"workshop"`; the course brief says which kinds and ids the course uses. Labs and other hands-on units use the same structure; the brief describes their section order. A final review unit has a lesson and a question bank but usually no glossary of its own (its terms belong to the units that teach them), so course.json lists no `glossary` file for it; a section of a cross-lecture summary that draws on several slide decks leaves `slides` out and names its sources in its first text block.
 - Section `id`: `sNN-kebab-case` (NN = 01, 02…), unique in the file.
 - `slides`: page range(s) in the PDF, e.g. `"17-22"` or `"9, 12-14"`. For handouts use the handout page numbers; for textbook chapters use the printed book page numbers (the lesson page then labels them "教材 Textbook" instead of "课件 Slides"); for weeks use the page numbers of the reading the section teaches (labelled "读物 Reading"), and name that reading in the section title. Leave it out only for a section that has no slide source at all (for example a topic taught only from official solutions); then say in the section's first text block where the content comes from.
 - `level`: `"core"` (must know), `"exam"` (high-probability exam point — use for the most testable sections only), `"extra"` (background/context, lower priority; e.g. course logistics).

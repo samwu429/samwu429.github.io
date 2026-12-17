@@ -65,9 +65,9 @@ export function displayTitle(title, kind) {
 
 /**
  * Splits units into one titled group per kind, in the display order of core/text/unit-labels.js
- * (lectures, modules, chapters, labs, tutorials, workshops, then other), keeping course order inside a group
- * and dropping empty groups. Returns [{ kind, title, units }].
- * 按 core/text/unit-labels.js 的显示顺序把单元按类型分组并加上标题（讲课、模块、章节、实验、辅导、工作坊，最后是其他），
+ * (final review, lectures, modules, chapters, weeks, guest lectures, labs, tutorials, workshops, then other),
+ * keeping course order inside a group and dropping empty groups. Returns [{ kind, title, units }].
+ * 按 core/text/unit-labels.js 的显示顺序把单元按类型分组并加上标题（期末复习、讲课、模块、章节、周、客座讲座、实验、辅导、工作坊，最后是其他），
  * 组内保持课程顺序，并去掉空组。返回 [{ kind, title, units }]。
  */
 export function groupUnits(units) {
@@ -75,12 +75,13 @@ export function groupUnits(units) {
 }
 
 /**
- * Style variant of a unit card: labs keep their own look, while lectures, modules and every other
- * kind share the main-unit look, whose class keeps its original name "lecture".
- * 单元卡片的样式：实验保留自己的样式；讲课、模块及其他类型共用主要单元的样式，其类名沿用原来的 "lecture"。
+ * Style variant of a unit card: labs and final review units keep their own looks, while lectures, modules and
+ * every other kind share the main-unit look, whose class keeps its original name "lecture".
+ * 单元卡片的样式：实验与期末复习单元各有自己的样式；讲课、模块及其他类型共用主要单元的样式，其类名沿用原来的 "lecture"。
  */
 export function unitCardVariant(kind) {
-  return kind === 'lab' ? 'lab' : 'lecture';
+  if (kind === 'lab' || kind === 'final') return kind;
+  return 'lecture';
 }
 
 /**

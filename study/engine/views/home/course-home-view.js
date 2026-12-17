@@ -23,6 +23,7 @@ import {
   buildBranchMap,
   countdown,
   datedAssessments,
+  defaultGuide,
   monthDay,
   overallProgress,
   relativeDay,
@@ -33,26 +34,21 @@ import {
   totalWeight,
 } from './home-logic.js';
 import { normalizePlans, planTaskKeys } from './study-plan-logic.js';
+import { courseFeatures, offers } from '../../core/data/course-features.js';
 
+// `needs` names the course feature a tool needs (core/data/course-features.js; `plan` means the
+// overview has a study plan); tools the course pack does not have are left out.
+// needs 写明工具需要的课程功能（见 core/data/course-features.js；plan 表示课程总览里有学习计划）；课程包没有的工具不显示。
 const TOOLS = [
-  { href: '#/practice', iconName: 'pencil', zh: '刷题练习', en: 'Practice', desc: '按课做题，马上看解析 By unit, with explanations' },
-  { href: '#/mock', iconName: 'clock', zh: '模拟考试', en: 'Mock exam', desc: '限时模拟真实测验 Timed, like the real test' },
-  { href: '#/mistakes', iconName: 'flag', zh: '错题本', en: 'Mistakes', desc: '答错的题自动收集 Wrong answers, collected', showMistakes: true },
-  { href: '#/glossary', iconName: 'translate', zh: '术语表', en: 'Glossary', desc: '英文定义 + 中文解释 Terms explained' },
-  { href: '#/flashcards', iconName: 'cards', zh: '闪卡', en: 'Flashcards', desc: '一张张记住英文术语 Learn terms card by card' },
-  { href: '#/cheatsheet', iconName: 'bolt', zh: '考前速记', en: 'Cheat sheet', desc: '每课要点一页看完 Key points on one page' },
-  { href: '#/toolkit', iconName: 'target', zh: '英文答题工具箱', en: 'Exam English', desc: '答题模板与常用句型 Templates and phrases' },
-  { href: '#/plan', iconName: 'calendar', zh: '学习计划', en: 'Study plan', desc: '按天打勾的冲刺计划 Day-by-day checklist' },
+  { href: '#/practice', iconName: 'pencil', zh: '刷题练习', en: 'Practice', desc: '按课做题，马上看解析 By unit, with explanations', needs: 'practice' },
+  { href: '#/mock', iconName: 'clock', zh: '模拟考试', en: 'Mock exam', desc: '限时模拟真实测验 Timed, like the real test', needs: 'practice' },
+  { href: '#/mistakes', iconName: 'flag', zh: '错题本', en: 'Mistakes', desc: '答错的题自动收集 Wrong answers, collected', showMistakes: true, needs: 'practice' },
+  { href: '#/glossary', iconName: 'translate', zh: '术语表', en: 'Glossary', desc: '英文定义 + 中文解释 Terms explained', needs: 'glossary' },
+  { href: '#/flashcards', iconName: 'cards', zh: '闪卡', en: 'Flashcards', desc: '一张张记住英文术语 Learn terms card by card', needs: 'glossary' },
+  { href: '#/cheatsheet', iconName: 'bolt', zh: '考前速记', en: 'Cheat sheet', desc: '每课要点一页看完 Key points on one page', needs: 'cheatsheet' },
+  { href: '#/toolkit', iconName: 'target', zh: '英文答题工具箱', en: 'Exam English', desc: '答题模板与常用句型 Templates and phrases', needs: 'toolkit' },
+  { href: '#/plan', iconName: 'calendar', zh: '学习计划', en: 'Study plan', desc: '按天打勾的冲刺计划 Day-by-day checklist', needs: 'plan' },
   { href: '#/settings', iconName: 'grid', zh: '设置与备份', en: 'Settings', desc: '语言模式、主题、进度备份 Modes and backup' },
-];
-
-// Shown when course-overview.json is missing, so newcomers still get a starting route.
-// course-overview.json 缺失时使用，保证新同学仍然知道从哪里开始。
-const DEFAULT_GUIDE = [
-  { zh: '先在“学习”里按顺序读讲义：中文把概念讲明白，英文术语跟着记。', en: 'Read the lessons in order: Chinese explains, English terms come along.' },
-  { zh: '每学完一课就去“刷题”，做错的题会自动进“错题本”。', en: 'Practise after each lesson; wrong answers go to the mistake book.' },
-  { zh: '用“闪卡”和“术语表”记英文术语，因为考试只用英文。', en: 'Use flashcards and the glossary, because the tests are in English.' },
-  { zh: '考前看“考前速记”和“英文答题工具箱”，再做一次模拟考。', en: 'Before a test: cheat sheet, exam toolkit, then a mock exam.' },
 ];
 
 const BRANCH_TONES = 4;
@@ -203,7 +199,7 @@ function plansCard(plans, progress) {
     })));
 }
 
-function guideSection(overview, isNewcomer) {
+function guideSection(overview, isNewcomer, features) {
   const steps = list(overview?.howToUse).map(toBi).filter(Boolean);
   return h('details', { class: 'course-home__guide', open: isNewcomer },
     h('summary', { class: 'course-home__guide-summary' },
@@ -211,7 +207,7 @@ function guideSection(overview, isNewcomer) {
       h('h2', { class: 'course-home__guide-title' }, biTitle({ zh: '新手指南', en: 'How to use this site' })),
       h('span', { class: 'course-home__guide-chevron' }, icon('chevronDown', { size: 18 }))),
     h('ol', { class: 'course-home__guide-steps', role: 'list' },
-      (steps.length ? steps : DEFAULT_GUIDE).map((step) => h('li', { class: 'course-home__guide-step' }, pair(step)))));
+      (steps.length ? steps : defaultGuide(features)).map((step) => h('li', { class: 'course-home__guide-step' }, pair(step)))));
 }
 
 function unitLink(unit, progress) {
@@ -304,17 +300,20 @@ function unitsSection(id, title, units, progress) {
   return section(id, title, h('ul', { class: 'course-home__units', role: 'list' }, units.map((unit) => unitCard(unit, progress))));
 }
 
-// Section ids are the English group titles in lower case: course-home-lectures, course-home-labs, course-home-other.
-// 分组区块的 id 使用小写的英文分组标题：course-home-lectures、course-home-labs、course-home-other。
+// Section ids are the English group titles in lower case with hyphens for spaces: course-home-lectures,
+// course-home-labs, course-home-final-review, course-home-guest-lectures, course-home-other.
+// 分组区块的 id 使用小写的英文分组标题，空格换成连字符：course-home-lectures、course-home-labs、
+// course-home-final-review、course-home-guest-lectures、course-home-other。
 function unitGroupSection(group, progress) {
   const title = kindGroupTitle(group.kind);
-  return unitsSection(`course-home-${title.en.toLowerCase()}`, GROUP_HEADINGS[group.kind] || title, group.units, progress);
+  const slug = title.en.toLowerCase().replace(/\s+/g, '-');
+  return unitsSection(`course-home-${slug}`, GROUP_HEADINGS[group.kind] || title, group.units, progress);
 }
 
-function toolsSection(progress) {
+function toolsSection(progress, features) {
   const mistakes = list(progress.mistakes()).length;
   return section('course-home-tools', { zh: '复习工具', en: 'Study tools' },
-    h('ul', { class: 'course-home__tools', role: 'list' }, TOOLS.map((tool) => h('li', {},
+    h('ul', { class: 'course-home__tools', role: 'list' }, TOOLS.filter((tool) => offers(features, tool.needs)).map((tool) => h('li', {},
       h('a', { class: 'course-home__tool', href: tool.href },
         h('span', { class: 'course-home__tool-icon' }, icon(tool.iconName, { size: 20 })),
         h('span', { class: 'course-home__tool-body' },
@@ -397,16 +396,17 @@ export async function render(container, context) {
   const now = new Date();
   const plans = normalizePlans(overview?.studyPlans);
   const isNewcomer = !resolveContinue(progress.lastVisited(), units);
+  const features = { ...courseFeatures(course), plan: plans.length > 0 };
 
   replaceContent(container, h('div', { class: 'course-home' },
     heroSection(course, overview, now),
     h('div', { class: ['course-home__start', plans.length && 'course-home__start--split'] },
       continueCard(context, units, now),
       plansCard(plans, progress)),
-    guideSection(overview, isNewcomer),
+    guideSection(overview, isNewcomer, features),
     bigPictureSection(course, overview, progress),
     groups.map((group) => unitGroupSection(group, progress)),
-    toolsSection(progress),
+    toolsSection(progress, features),
     assessmentsSection(course, now),
     linksSection(course)));
 }

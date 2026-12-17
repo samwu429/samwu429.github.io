@@ -16,14 +16,17 @@
  *   /plan          plan=<plan id>
  */
 
+// `needs` names the course feature (core/data/course-features.js) an item needs; the shell leaves
+// out items the course pack does not have.
+// needs 写明该导航项需要的课程功能（见 core/data/course-features.js）；课程包没有该功能时外壳不显示此项。
 export const NAV_ITEMS = [
   { id: 'home', href: '#/', zh: '首页', en: 'Home', iconName: 'home' },
   { id: 'learn', href: '#/learn', zh: '学习', en: 'Learn', iconName: 'book' },
-  { id: 'practice', href: '#/practice', zh: '刷题', en: 'Practice', iconName: 'pencil' },
-  { id: 'glossary', href: '#/glossary', zh: '术语', en: 'Glossary', iconName: 'translate' },
-  { id: 'flashcards', href: '#/flashcards', zh: '闪卡', en: 'Cards', iconName: 'cards' },
-  { id: 'cheatsheet', href: '#/cheatsheet', zh: '速记', en: 'Cheat sheet', iconName: 'bolt' },
-  { id: 'toolkit', href: '#/toolkit', zh: '答题', en: 'Exam English', iconName: 'target' },
+  { id: 'practice', href: '#/practice', zh: '刷题', en: 'Practice', iconName: 'pencil', needs: 'practice' },
+  { id: 'glossary', href: '#/glossary', zh: '术语', en: 'Glossary', iconName: 'translate', needs: 'glossary' },
+  { id: 'flashcards', href: '#/flashcards', zh: '闪卡', en: 'Cards', iconName: 'cards', needs: 'glossary' },
+  { id: 'cheatsheet', href: '#/cheatsheet', zh: '速记', en: 'Cheat sheet', iconName: 'bolt', needs: 'cheatsheet' },
+  { id: 'toolkit', href: '#/toolkit', zh: '答题', en: 'Exam English', iconName: 'target', needs: 'toolkit' },
 ];
 
 export const ROUTES = [

@@ -1,7 +1,8 @@
 /*
  * Lesson index: a yellow "continue" banner, the overall progress line, and lecture / lab cards in an
- * auto-filling grid (one column on phones). Lectures carry an ink number tile, labs a green one.
- * 课程目录：黄色“继续学习”横幅、总进度条，以及自动填充网格中的讲课与实验卡片（手机上为单列）。讲课用墨色编号块，实验用绿色。
+ * auto-filling grid (one column on phones). Lectures carry an ink number tile, labs a green one and final
+ * review units a yellow one.
+ * 课程目录：黄色“继续学习”横幅、总进度条，以及自动填充网格中的讲课与实验卡片（手机上为单列）。讲课用墨色编号块，实验用绿色，期末复习用黄色。
  */
 .unit-list__continue {
   display: flex;
@@ -158,6 +159,29 @@
 .unit-list__card--lab .unit-list__number {
   background: var(--color-accent);
   color: var(--color-on-accent);
+}
+
+/* Final review cards: a yellow number tile and a soft yellow card, like the "continue" banner, so the
+   group reads as the place to start. 期末复习卡片：黄色编号块和浅黄底色（与“继续学习”横幅一致），表示考前从这里开始。 */
+.unit-list__card--final {
+  background: var(--color-highlight-soft);
+}
+
+.unit-list__card--final .unit-list__number {
+  background: var(--color-highlight);
+  color: var(--color-on-highlight);
+}
+
+.unit-list__card--final.is-complete {
+  background: var(--color-accent-soft);
+}
+
+.unit-list__group-intro {
+  max-width: 72ch;
+  margin: calc(-1 * var(--space-2)) 0 var(--space-4);
+  color: var(--color-ink-2);
+  font-size: var(--text-sm);
+  line-height: 1.6;
 }
 
 .unit-list__kind {

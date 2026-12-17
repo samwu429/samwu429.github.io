@@ -1,0 +1,2500 @@
+{
+  "id": "final05",
+  "kind": "final",
+  "number": 5,
+  "title": {
+    "en": "Lecture 5: Inductive Force",
+    "zh": "第 5 讲 归纳力度"
+  },
+  "sources": [
+    {
+      "file": "2026C_PHL239_5_Induction.pdf",
+      "pages": 50
+    }
+  ],
+  "estimatedMinutes": 45,
+  "oneLiner": {
+    "zh": "大多数日常论证都不是有效的，但照样可以是好论证：假如前提为真，结论“真”比“假”更值得预期（条件概率大于 1/2），就有归纳力度；前提又实际为真，就是归纳可靠。",
+    "en": "Most everyday arguments are not valid but can still be good: an argument is inductively forceful when its premises make its conclusion more likely than not, and inductively sound when its premises are also actually true."
+  },
+  "outcomes": [
+    {
+      "en": "Define inductive force and inductive soundness in the course's words, and contrast them with deductive validity and deductive soundness.",
+      "zh": "用课程原话定义归纳力度和归纳可靠，并和演绎有效、演绎可靠对比。"
+    },
+    {
+      "en": "Judge how forceful an argument is from its quantifiers, the probabilities in its premises and its cumulative facts, including when probabilities combine.",
+      "zh": "根据量词、前提里的概率词和累积事实判断论证有多强，包括几个概率合起来的情况。"
+    },
+    {
+      "en": "Classify an inductive inference as population to sample, sample to population, sample to sample or inference to the best explanation, and evaluate it.",
+      "zh": "判断一个归纳推论属于哪一类（总体到样本、样本到总体、样本到样本、最佳解释推论），并评价它。"
+    },
+    {
+      "en": "Assess a reconstructed argument with the program for assessment: valid or forceful first, then the truth of the premises.",
+      "zh": "用课件的评估流程评价论证：先问有效还是有力度，再问前提真不真。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01-plan-and-inductive-soundness",
+      "title": {
+        "zh": "RAT 部分：今天的计划与归纳可靠性",
+        "en": "The RAT section: today's plan and inductive soundness"
+      },
+      "slides": "3-4",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第 5 讲（10 月 6 日）课件开头是 RAT（课前准备度小测，**Readiness Assessment Test**）部分，但只有一张标题页，没有印出 RAT 题目，接着是今天的计划（p.3）和归纳可靠性的定义（p.4）。课件里的 14 道课堂 Question 都做成了选择题，题干标“课件 p.N Question”；其余选择题是本站出的练习。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "页码说明：本单元所有的 p.N 和每一节标的课件页码，都是幻灯片右下角印的页码。没有印页码的页（Question 页和少数其他页，比如封面）取前后两页之间的号：p.11 和 p.17 之间的 5 道 Question 就是 p.12–16。章节标题页没有页码，引用时写它后面第一张内容页。所以从 p.3 起，PDF 阅读器里的页数比这里的页码大 1–6。",
+          "en": "Every p.N and every section's slide range use the slide number printed at the bottom right of the slide. Pages without a printed number (question pages and a few others) take the number between their neighbours; section-title pages have no number (cite the next content page)."
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "argument",
+              "zh": "论证",
+              "hint": "一组命题，其中一个（结论）被说成是由其他的（前提）支持的（第 2 讲 p.8）。"
+            },
+            {
+              "en": "premise / conclusion",
+              "zh": "前提 / 结论",
+              "hint": "前提＝拿来支持的理由；结论＝要论证的那个说法。"
+            },
+            {
+              "en": "deductively valid",
+              "zh": "演绎有效",
+              "hint": "不可能前提全真而结论假（第 4 讲 p.25）：前提真，结论就一定真。"
+            },
+            {
+              "en": "deductively sound",
+              "zh": "演绎可靠",
+              "hint": "有效，并且前提全真（第 4 讲 p.9），所以结论一定真。"
+            },
+            {
+              "en": "inductively forceful",
+              "zh": "有归纳力度",
+              "hint": "不是有效的，但假如前提都真，结论“更可能真”：条件概率大于 1/2（p.10，第 4 节细讲）。"
+            },
+            {
+              "en": "inductively sound",
+              "zh": "归纳可靠",
+              "hint": "有归纳力度，并且前提实际上全真（p.4）；结论仍可能是假的。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.3–4）",
+            "en": "Course wording (p.3–4)"
+          },
+          "items": [
+            {
+              "en": "Last week, we learned to assess arguments for deductive validity and soundness. Most everyday arguments aren't valid (and aren't intended to be). Today, we'll look at a second kind of soundness.",
+              "zh": "上周我们学了按演绎有效性和可靠性评估论证。大多数日常论证都不是有效的（也不打算有效）。今天我们看第二种可靠性。（p.3）"
+            },
+            {
+              "en": "An argument is inductively sound when it's inductively forceful and all of its premises are actually true.",
+              "zh": "一个论证有归纳力度、并且所有前提实际上都为真时，它就是归纳可靠的。（p.4）"
+            },
+            {
+              "en": "An inductively sound argument can have a false conclusion. That's the difference from deductive soundness: Probable isn't guaranteed.",
+              "zh": "归纳可靠的论证可以有假的结论。这就是它和演绎可靠的区别：很可能不等于有保证。（p.4）"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：归纳可靠要过两关。① 逻辑关：有归纳力度（**inductively forceful**），即假如前提都真，结论更可能真而不是假；这一关不管前提现实中真不真。② 事实关：所有前提实际上（**actually**）都为真。两关都过，才叫归纳可靠（**inductively sound**）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "演绎可靠 Deductively sound",
+            "归纳可靠 Inductively sound"
+          ],
+          "rows": [
+            [
+              "逻辑关 Logic",
+              "有效 valid：前提真，结论必真",
+              "有归纳力度 forceful：前提真，结论更可能真（条件概率大于 1/2）"
+            ],
+            [
+              "事实关 Truth",
+              "所有前提都为真",
+              "所有前提实际上都为真"
+            ],
+            [
+              "结论可能是假的吗？",
+              "不可能：There's no such thing as a sound argument with a false conclusion.（第 4 讲 p.9）",
+              "可能：Probable isn't guaranteed.（p.4）"
+            ],
+            [
+              "结论相反的两个论证能都可靠吗？",
+              "不能：There can't be sound arguments on both sides of an issue.（第 4 讲 p.9）",
+              "能（p.15 那道题，见第 5 节）"
+            ]
+          ],
+          "caption": {
+            "zh": "两种可靠性对比。第 6 讲 p.33 的复习表也这样总结：演绎可靠的结论一定真（must be true），归纳可靠的结论可能假（may be false）。",
+            "en": "Deductive vs inductive soundness (Lecture 4 p.9; Lecture 5 p.4; Lecture 6 p.33)."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "天气预报说“明天 90% 会下雨”。数据是真的，算法也对，第二天却没下。你不会说这个预报“推错了”，因为 90% 本来就不是 100%。归纳可靠的论证也一样：前提真、推理有力度，结论仍可能落空。",
+          "limit": "天气预报给出具体数字；课上的力度只要求大于 1/2，而且要你说清有多强（p.11）。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "看到结论是假的就说论证不可靠：对演绎可靠成立，对归纳可靠不成立（p.4）。"
+            },
+            {
+              "zh": "以为归纳可靠的论证也是有效的：归纳力度的定义里就写着 isn't deductively valid（p.10）。"
+            },
+            {
+              "zh": "把第二关读成“前提很可能真”：归纳可靠要求前提 actually true，实际为真。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which statement is true of every inductively sound argument?",
+            "zh": "（本站练习，依据 p.4）下面哪句话对所有归纳可靠的论证都成立？"
+          },
+          "options": [
+            {
+              "en": "Its conclusion must be true.",
+              "zh": "它的结论一定是真的。"
+            },
+            {
+              "en": "It is deductively valid, and all of its premises are true.",
+              "zh": "它是演绎有效的，并且前提全真。"
+            },
+            {
+              "en": "Its premises are probably true.",
+              "zh": "它的前提很可能是真的。"
+            },
+            {
+              "en": "It is inductively forceful and all of its premises are actually true, but its conclusion may be false.",
+              "zh": "它有归纳力度、前提实际上全真，但结论仍可能是假的。"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D：这就是 p.4 的定义，再加上那句加粗的 An inductively sound argument can have a false conclusion。A“结论一定真”是演绎可靠的特点（第 4 讲 p.9），归纳可靠不保证。B 错：有归纳力度的论证按定义就不是有效的（p.10）；“有效＋前提全真”说的是演绎可靠。C 错：第二关要求前提实际上都为真，不是“很可能真”。",
+            "en": "D is p.4's definition plus its key bullet. A describes deductive soundness; B describes a valid argument, which by definition is not inductively forceful; C weakens the truth requirement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02-invalid-but-still-good",
+      "title": {
+        "zh": "无效但仍然是好论证：Olivia 和 Taylor Swift 门票",
+        "en": "An invalid argument that's still good: Olivia and the Taylor Swift tickets"
+      },
+      "slides": "5-6",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "这一节用一个例子说明：只有“有效 / 无效”两个判断还不够。Olivia 买了 Taylor Swift 演唱会的票，能不能推出她至少会唱一首 Swift 的歌？课件先把论证写成标准形式（**standard form**）：前提标 P1)，结论标 C)。C) 上面那条横线叫推理线（**inference bar**，第 2 讲 p.19、p.21），本站用一行 -------- 表示，考试手写时画一条横线就行。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.5）",
+            "en": "Course wording (p.5)"
+          },
+          "items": [
+            {
+              "en": "P1) Olivia bought tickets to a Taylor Swift concert.\n--------\nC) Olivia knows the words to at least one Taylor Swift song.",
+              "zh": "P1）Olivia 买了 Taylor Swift 演唱会的票。\n--------\nC）Olivia 至少会唱一首 Taylor Swift 的歌（知道歌词）。"
+            },
+            {
+              "en": "It's invalid. Olivia could have bought the tickets for her little sister and never listened to Swift herself.",
+              "zh": "它是无效的。Olivia 可能是给妹妹买的票，自己从没听过 Swift。"
+            },
+            {
+              "en": "We could make it valid by adding everyone who buys Taylor Swift tickets knows the words to at least one of her songs. But that premise is false, so the argument would be valid and unsound.",
+              "zh": "我们可以补一个前提让它有效：所有买 Taylor Swift 门票的人都至少会唱她的一首歌。但这个前提是假的，所以论证会是有效但不可靠的。"
+            },
+            {
+              "en": "Neither verdict captures what's good about the argument. If you had to bet on the conclusion knowing only P1, you'd bet it's true.",
+              "zh": "两个判断（无效；补了前提后有效但不可靠）都没说出这个论证好在哪里。如果只知道 P1 就要你对结论下注，你会押它是真的。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.5 的三步判断",
+            "en": "The three verdicts on p.5"
+          },
+          "steps": [
+            {
+              "zh": "有效吗？找一个“前提真、结论假”的情况：票是给妹妹买的，Olivia 自己从没听过 Swift。这种情况可能发生，所以论证无效（**invalid**）。",
+              "en": "Is it valid? The tickets could be for her little sister, so the premise could be true and the conclusion false: invalid."
+            },
+            {
+              "zh": "补一个前提让它有效：everyone who buys Taylor Swift tickets knows the words to at least one of her songs。可课件说这个前提是假的，所以论证会变成有效但不可靠（**valid and unsound**）。",
+              "en": "Adding 'everyone who buys Taylor Swift tickets knows the words to at least one of her songs' makes it valid, but that premise is false, so it would be valid and unsound."
+            },
+            {
+              "zh": "两个判断都没抓住要点：只知道 P1，你还是愿意押 Olivia 会唱。这种“好”需要一个新标准：归纳力度。",
+              "en": "Neither verdict captures what's good about it: knowing only P1, you'd bet the conclusion is true."
+            }
+          ],
+          "answer": {
+            "zh": "无效，但仍然是值得相信的好论证。",
+            "en": "Invalid, yet still a good argument."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.6）",
+            "en": "Course wording (p.6)"
+          },
+          "items": [
+            {
+              "en": "P1) Olivia bought tickets to a Taylor Swift concert.\nP2) Almost everyone who buys Taylor Swift tickets knows the words to at least one of her songs.\n--------\nC) Probably, Olivia knows the words to at least one Taylor Swift song.",
+              "zh": "P1）Olivia 买了 Taylor Swift 演唱会的票。\nP2）几乎所有买 Taylor Swift 门票的人都至少会唱她的一首歌。\n--------\nC）Probably，Olivia 至少会唱一首 Taylor Swift 的歌。"
+            },
+            {
+              "en": "It's still not valid, since Olivia might be one of the few exceptions. But someone who knew only P1 and P2 could reasonably accept the conclusion.",
+              "zh": "它仍然无效，因为 Olivia 可能是那少数例外之一。但只知道 P1 和 P2 的人，可以合理地接受这个结论。"
+            },
+            {
+              "en": "\"Probably\" isn't part of the conclusion. Like \"therefore,\" it's a marker: It shows that whoever reconstructed the argument judged it inductively forceful. Delete it and the argument is unchanged.",
+              "zh": "“Probably”不是结论的一部分。它和“therefore”一样是个标记：表示重构这个论证的人判断它有归纳力度。删掉它，论证不变。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "p.6 的标题是弱化前提（**Weakening the Premise**）：把假的 everyone（所有人）换成真的 almost everyone（几乎所有人）。代价是论证不再有效；换来的是前提为真，结论也很值得相信。第 12 节的 Prefer Soundness to Validity（p.41）用的就是这个办法。"
+        },
+        {
+          "type": "text",
+          "zh": "结论前的 probably 像第 2 讲的结论指示词（**conclusion indicator**）therefore、so：它告诉你“这是结论，而且重构的人认为论证有力度”，本身不是结论的内容。所以判断论证有力度时，就在 C) 后面先写 Probably（p.40 的流程图也这样要求）。"
+        },
+        {
+          "type": "analogy",
+          "zh": "学长说：“这门课几乎每个人都过了，你也会过的。”这话不保证你过（你可能是少数挂科的人），但你听了会安心，因为它很合理。这就是“无效但仍然是好论证”。",
+          "limit": "课上的“好”有精确标准：前提为真时结论的条件概率大于 1/2（p.10），而且要说出有多强。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“无效”不等于“坏论证”：无效的论证照样可以有很强的归纳力度。"
+            },
+            {
+              "zh": "为了让论证有效硬补一个“所有人都……”的前提，常常把前提变成假的，结果是有效但不可靠。"
+            },
+            {
+              "zh": "结论前的 probably 是标记，可以删；前提里的 probably 是内容，删了论证就变了（p.22，见第 7 节）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Suppose you add the premise 'Everyone who buys Taylor Swift tickets knows the words to at least one of her songs' to the one-premise Olivia argument. According to p.5, the argument becomes:",
+            "zh": "（本站练习，依据 p.5）给只有一个前提的 Olivia 论证加上前提“所有买 Taylor Swift 门票的人都至少会唱她的一首歌”。按 p.5 的说法，论证会变成："
+          },
+          "options": [
+            {
+              "en": "Valid and deductively sound",
+              "zh": "有效，而且演绎可靠"
+            },
+            {
+              "en": "Valid but unsound",
+              "zh": "有效但不可靠"
+            },
+            {
+              "en": "Inductively sound",
+              "zh": "归纳可靠"
+            },
+            {
+              "en": "Neither valid nor forceful",
+              "zh": "既无效也没有力度"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。加上这个前提后，前提全真时结论必真，所以有效；但 p.5 说这个前提是假的。有效＋有假前提＝有效但不可靠（valid and unsound）。A 错：演绎可靠要求前提全真。C 错：有效的论证不叫“有归纳力度”（定义里写着 isn't deductively valid），更谈不上归纳可靠。D 错：它已经是有效的了。",
+            "en": "B: the universal premise makes the argument valid, but p.5 says that premise is false."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s03-probability",
+      "title": {
+        "zh": "概率是什么：三种解释与条件概率",
+        "en": "What probability is: three interpretations and conditional probability"
+      },
+      "slides": "7-9",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "归纳力度要用概率（**probability**）来定义，所以先弄清概率是什么。p.7 是 Polymarket 网站的截图：选举、体育比赛等各种事件旁边都标着百分比。这些数字是什么意思？p.8 给了三种解释（**interpretations**）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "解释 Interpretation",
+            "课件例子（p.8）",
+            "概率"
+          ],
+          "rows": [
+            [
+              "比例 Proportion",
+              "Instagram 抽奖：从 2,000 份报名里随机抽 1 个中奖者",
+              "你中奖的概率是 1 in 2,000（2,000 分之一）"
+            ],
+            [
+              "频率 Frequency",
+              "你的公交过去 100 个早上有 30 个迟到",
+              "明天迟到的概率大约是 0.3（30%）"
+            ],
+            [
+              "都不是 Neither",
+              "预测员说一位第一次参选的候选人有 40% 的机会当上市长：她从没参选过，没有频率可依据",
+              "40%：这个估计仍然可以是合理的"
+            ]
+          ],
+          "caption": {
+            "zh": "三种解释（p.8）。0.3 就是 30%；概率总在 0 到 1 之间。",
+            "en": "Three interpretations of probability (p.8)."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.8）",
+            "en": "Course wording (p.8)"
+          },
+          "items": [
+            {
+              "en": "So we take probability to be degree of rational expectation: How strongly your evidence entitles you to believe a proposition. Proportions and frequencies are usually what that rests on, but not always.",
+              "zh": "所以课上把概率理解为“合理预期的程度”：你的证据让你有资格多强烈地相信一个命题。比例和频率通常是它的依据，但不总是。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲 degree of rational expectation：degree（程度）是 0 到 1 之间的一个量；rational（合理的）指按证据该有的，不是凭感觉；expectation（预期）是你预计它会不会成真。命题（**proposition**）就是一句有真假的话。所以“概率 0.3”＝按你手上的证据，这句话该被相信到 0.3 这么强。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.9）",
+            "en": "Course wording (p.9)"
+          },
+          "items": [
+            {
+              "en": "Conditional Probability: The probability that a proposition is true given that some specified set of propositions is true, and given no other relevant information.",
+              "zh": "条件概率：在给定某一组指定的命题为真、并且没有其他相关信息的情况下，一个命题为真的概率。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.9 的抽奖：加了条件，概率就变了",
+            "en": "The giveaway on p.9: a condition changes the probability"
+          },
+          "steps": [
+            {
+              "zh": "没有条件时：2,000 份报名抽 1 份，你中奖的概率是 1/2,000＝0.0005。",
+              "en": "With no condition: 1 in 2,000."
+            },
+            {
+              "zh": "现在告诉你：中奖者住在 Mississauga，而 2,000 份里有 100 份来自 Mississauga。",
+              "en": "Now you're told that the winner lives in Mississauga, where 100 of the 2,000 entries came from."
+            },
+            {
+              "zh": "如果你住在 Mississauga：中奖的只能是这 100 份之一，你的条件概率变成 1/100＝0.01。",
+              "en": "If you live in Mississauga, the probability that you won is 1 in 100."
+            },
+            {
+              "zh": "如果你住在 Brampton：你不可能是中奖者，概率是 0。",
+              "en": "If you live in Brampton, it is 0."
+            }
+          ],
+          "answer": {
+            "zh": "条件概率只看“给定的那些命题”，别的信息不算。下一节的归纳力度，就是“给定前提”时结论的条件概率。",
+            "en": "Conditional probability counts only the given propositions; inductive force is the conditional probability of the conclusion given the premises."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "条件概率像外卖 App 里加筛选条件：不筛选时有 2,000 家店，加上“只看 Mississauga”就只剩 100 家。你关心的那家被选中的机会，要在筛完的名单里算。",
+          "limit": "筛选是在数数；可像“第一次参选的候选人”那样没有频率可数时，概率仍然是“合理预期的程度”（p.8）。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "以为概率一定是数出来的比例或频率：p.8 的候选人例子没有频率可依据，40% 照样可以合理。"
+            },
+            {
+              "zh": "条件概率的定义里有 and given no other relevant information：只算指定的命题，别的信息不算。第 5 节几道题的答案就靠这一点。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Your bus has been late on 30 of the last 100 mornings, so the probability that it's late tomorrow is about 0.3.\" On the three interpretations of probability (p.8), this probability rests on:",
+            "zh": "（本站练习，依据 p.8）“公交过去 100 个早上迟到了 30 次，所以明天迟到的概率大约是 0.3。”按三种解释，这个概率依据的是："
+          },
+          "options": [
+            {
+              "en": "A proportion",
+              "zh": "比例"
+            },
+            {
+              "en": "A frequency",
+              "zh": "频率"
+            },
+            {
+              "en": "Neither a proportion nor a frequency",
+              "zh": "既不是比例也不是频率"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B：这正是 p.8 Frequency（频率）的原例：过去发生的次数占多少。A 比例是 Instagram 抽奖那种：在一个确定的总数里随机抽（1 in 2,000）。C 是第一次参选的候选人那种：没有频率可依据。",
+            "en": "B: it is p.8's own frequency example."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "An Instagram giveaway draws one winner at random from 2,000 entries, and 100 of the entries came from Mississauga. Given that the winner lives in Mississauga, what is the probability that you won if you live in Mississauga?",
+            "zh": "（本站练习，依据 p.9）Instagram 抽奖从 2,000 份报名中随机抽 1 个中奖者，其中 100 份来自 Mississauga。已知中奖者住在 Mississauga。如果你也住在 Mississauga，你中奖的概率是多少？"
+          },
+          "options": [
+            {
+              "en": "1 in 2,000",
+              "zh": "2,000 分之一"
+            },
+            {
+              "en": "100 in 2,000",
+              "zh": "2,000 分之 100"
+            },
+            {
+              "en": "1 in 100",
+              "zh": "100 分之一"
+            },
+            {
+              "en": "0",
+              "zh": "0（不可能中奖）"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C（p.9 原例）。给定“中奖者住在 Mississauga”，可能中奖的只剩这 100 份，你是其中一份，所以是 1/100。A 是没加条件时的概率。B（100/2,000，即 1/20）是“中奖者来自 Mississauga”这件事事先的概率，不是你中奖的概率。D 是你住在 Brampton 时的答案。",
+            "en": "C: given the condition, only the 100 Mississauga entries can win. A ignores the condition; B is the prior chance that the winner is from Mississauga; D is the Brampton case."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s04-inductive-force",
+      "title": {
+        "zh": "归纳力度：定义和程度（大于 1/2，还要说出有多强）",
+        "en": "Inductive force: the definition and its degrees"
+      },
+      "slides": "10-11",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "这是本讲最重要的定义。一句话：假如前提都是真的、你又不知道别的，那么预期结论“真”比预期它“假”更合理，这个论证就有归纳力度（**inductive force**，形容词 **inductively forceful**）。它是和第 4 讲演绎有效（**deductive validity**）并列的第二个“好论证”标准。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.10）",
+            "en": "Course wording (p.10)"
+          },
+          "items": [
+            {
+              "en": "An argument is inductively forceful when it isn't deductively valid, but the conditional probability of its conclusion relative to its premises is greater than 1/2.",
+              "zh": "一个论证不是演绎有效的，但它的结论相对于前提的条件概率大于 1/2 时，它就有归纳力度。"
+            },
+            {
+              "en": "Less formally: If the premises were true, and you knew nothing else about the subject, it would be more reasonable to expect the conclusion to be true than false.",
+              "zh": "不那么正式地说：假如前提都是真的，而你对这件事别的什么都不知道，那么预期结论为真比预期它为假更合理。"
+            },
+            {
+              "en": "Some books say inductive strength or cogency; they mean the same thing.",
+              "zh": "有些书说 inductive strength（归纳强度）或 cogency，意思一样。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲，定义有三块：① isn't deductively valid：有效的论证不叫“有力度”，它属于另一类；② conditional probability of its conclusion relative to its premises：只“给定前提”来算结论的概率，别的信息不算（第 3 节）；③ greater than 1/2：严格大于一半，正好 1/2 不够。"
+        },
+        {
+          "type": "analogy",
+          "zh": "p.5 的说法就是下注：只知道前提，你愿不愿意押结论为真？觉得赢面过半、愿意押，就有力度。就像游戏抽卡：只知道“这个卡池大部分是金卡”，你会押下一张是金卡。",
+          "limit": "真下注还要看赔率；力度只看给定前提时结论的概率有没有过半、高出多少。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "给定前提时结论的条件概率",
+            "p.11 的标签",
+            "例子"
+          ],
+          "rows": [
+            [
+              "0 到 1/2（正好 1/2 也算这里）",
+              "no inductive force 没有归纳力度",
+              "p.18 拉面店：“有些人”食物中毒了，所以我也会"
+            ],
+            [
+              "大于 1/2、小于 1",
+              "inductively forceful 有归纳力度：要说多强",
+              "p.11 Drake：16/30 ≈ 0.53，勉强；p.6 Olivia：almost everyone，接近 1，很强"
+            ],
+            [
+              "等于 1",
+              "deductively valid 演绎有效：极限情况",
+              "p.31：All cacti rot if watered daily. So my new cactus will rot if I water it daily."
+            ]
+          ],
+          "caption": {
+            "zh": "p.11 的刻度条：0 到 1/2 是 no inductive force，1/2 到 1 是 inductively forceful，1 这个端点是 deductively valid。",
+            "en": "The scale on p.11."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.11）",
+            "en": "Course wording (p.11)"
+          },
+          "items": [
+            {
+              "en": "Validity is all-or-nothing—one argument can't be more valid than another. Force is a matter of degree, and validity is the limiting case, where the conditional probability is 1.",
+              "zh": "有效是全有或全无的：一个论证不可能比另一个“更有效”。力度有程度之分；有效是它的极限情况，这时条件概率等于 1。"
+            },
+            {
+              "en": "Sixteen of the thirty songs on your playlist are by Drake, so the next song on shuffle will be by Drake. That's forceful, but barely. Say how forceful an argument is, not just that it is.",
+              "zh": "你的歌单 30 首里有 16 首是 Drake 的，所以随机播放的下一首是 Drake 的。这有力度，但很勉强。要说出一个论证有多强，而不只是说它有力度。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "算一算 Drake 的例子（p.11）",
+            "en": "Working through the Drake example (p.11)"
+          },
+          "steps": [
+            {
+              "zh": "随机播放（**shuffle**）时每首歌被放到的机会一样（本站的理解），所以下一首是 Drake 的概率＝16 ÷ 30。",
+              "en": "On shuffle each song is equally likely, so the probability is 16/30."
+            },
+            {
+              "zh": "16 ÷ 30 ≈ 0.53，比 1/2＝0.5 只大一点点。",
+              "en": "16/30 ≈ 0.53, just above 0.5."
+            },
+            {
+              "zh": "所以有力度，但很勉强。考试要写“forceful, but barely”，不能只写“forceful”。",
+              "en": "So it is forceful, but barely."
+            }
+          ],
+          "answer": {
+            "zh": "16/30 ≈ 0.53，刚过 1/2：forceful, but barely。",
+            "en": "16/30 ≈ 0.53, just above 1/2: forceful, but barely."
+          }
+        },
+        {
+          "type": "exam",
+          "items": [
+            {
+              "en": "This argument is not deductively valid: its premises could be true while its conclusion is false.",
+              "zh": "这个论证不是演绎有效的：前提可能为真而结论为假。"
+            },
+            {
+              "en": "But it is inductively forceful: if the premises were true, and you knew nothing else about the subject, it would be more reasonable to expect the conclusion to be true than false.",
+              "zh": "但它有归纳力度：假如前提都真、你对这件事别的都不知道，预期结论为真比预期它为假更合理（p.10 的原话改成了答题句）。"
+            },
+            {
+              "en": "It is strongly forceful, because almost every case covered by the premise supports the conclusion.",
+              "zh": "它的力度很强，因为前提涉及的几乎每个情况都支持结论。"
+            },
+            {
+              "en": "It is forceful, but barely, because the probability is only a little above 1/2.",
+              "zh": "它有力度，但很勉强（p.11：forceful, but barely），因为概率只比 1/2 高一点。"
+            }
+          ],
+          "label": {
+            "zh": "本站整理的答题句（用课件的词，不是课件原话）",
+            "en": "Our answer sentences in the course's terms (not slide quotes)"
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Distinguish deductive validity from inductive force, and deductive soundness from inductive soundness.",
+            "zh": "（Part B 风格）区分演绎有效与归纳力度、演绎可靠与归纳可靠。"
+          },
+          "answer": {
+            "en": "An argument is deductively valid when it would be impossible for all its premises to be true and its conclusion false; validity is all-or-nothing. An argument is inductively forceful when it isn't valid, but the conditional probability of its conclusion relative to its premises is greater than 1/2; force comes in degrees, and validity is the limiting case, where that probability is 1. A deductively sound argument is valid and all its premises are true, so its conclusion must be true. An inductively sound argument is forceful and all its premises are actually true, but its conclusion can still be false, because probable isn't guaranteed. For example, 'Olivia bought Swift tickets; almost everyone who buys them knows one of her songs; so, probably, Olivia does' is forceful but not valid, since Olivia might be one of the few exceptions.",
+            "zh": "得分点：① 有效的定义：不可能前提全真而结论假（第 4 讲 p.25），全有或全无；② 力度的定义：不是有效的，但给定前提时结论的条件概率大于 1/2（p.10），有程度之分，有效是概率为 1 的极限（p.11）；③ 演绎可靠＝有效＋前提全真，结论必真（第 4 讲 p.9）；④ 归纳可靠＝有力度＋前提实际全真，结论仍可能假（p.4）；⑤ 举一个例子（Olivia）会更稳。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "力度要“大于 1/2”：正好 1/2 不算有力度。"
+            },
+            {
+              "zh": "不能说“更有效”：有效是全有或全无；只有力度分强弱。"
+            },
+            {
+              "zh": "力度和有效一样只问“假如前提真”，不管前提现实中真不真；前提真不真是可靠性（soundness）的事。"
+            },
+            {
+              "zh": "只写“it is forceful”会丢分：p.11 要求说出有多强（Say how forceful）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Sixteen of the thirty songs on your playlist are by Drake, so the next song on shuffle will be by Drake.\" How should you describe this argument?",
+            "zh": "（本站练习，依据 p.11）“你的歌单 30 首里有 16 首是 Drake 的，所以随机播放的下一首是 Drake 的。”应该怎样描述这个论证？"
+          },
+          "options": [
+            {
+              "en": "Forceful, but barely",
+              "zh": "有力度，但很勉强"
+            },
+            {
+              "en": "Strongly forceful",
+              "zh": "力度很强"
+            },
+            {
+              "en": "Not forceful, since 16 of 30 is close to one half",
+              "zh": "没有力度，因为 16/30 接近一半"
+            },
+            {
+              "en": "Deductively valid",
+              "zh": "演绎有效"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A（p.11 原话：That's forceful, but barely）。16/30 ≈ 0.53，大于 1/2，所以有力度，但只高一点点。B 错：0.53 离 1 还很远，谈不上很强。C 错：只要大于 1/2 就有力度，“接近一半”只说明力度弱。D 错：另外 14 首不是 Drake 的，下一首完全可能不是 Drake，前提真、结论假是可能的，所以无效。",
+            "en": "A: 16/30 ≈ 0.53 is just above 1/2."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s05-force-depends-on-premises",
+      "title": {
+        "zh": "力度只看前提：p.12–16 五道课堂题",
+        "en": "Force depends only on the premises: the five questions on pp.12-16"
+      },
+      "slides": "12-16",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "这五道题考的是同一个道理。归纳力度是条件概率（**conditional probability**），只“给定前提”来算（p.9：given no other relevant information）。所以：① 你知道的新信息不改变原论证的力度，它会组成一个新论证；② 力度只问“假如前提真”，前提现实中是假的也不影响力度；③ 你最后该相信什么，要用上你知道的全部信息。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Almost everyone wearing a Jays cap at the Rogers Centre is a Jays fan. The man next to me is wearing one. So he's a Jays fan.\" You notice he just cheered a Yankees home run. What does the cheering do to the argument's inductive force?",
+            "zh": "（课件 p.12 Question）“在 Rogers Centre 戴 Jays 帽子的人几乎都是 Jays 球迷。我旁边这个人戴着一顶。所以他是 Jays 球迷。”你注意到他刚才为 Yankees 的全垒打欢呼。这个欢呼对这个论证的归纳力度有什么影响？"
+          },
+          "options": [
+            {
+              "en": "Nothing—the argument is as forceful as it was",
+              "zh": "没有影响：论证和原来一样有力度"
+            },
+            {
+              "en": "It lowers it, though the argument is still forceful",
+              "zh": "降低了力度，但论证仍有力度"
+            },
+            {
+              "en": "It lowers it below 1/2, so the argument is no longer forceful",
+              "zh": "把力度降到 1/2 以下，论证不再有力度"
+            },
+            {
+              "en": "It depends on how sure you are that he's a Yankees fan",
+              "zh": "取决于你有多确定他是 Yankees 球迷"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A（本站按课件定义推出的答案；这题有判断成分，下面说清楚）。力度是结论“相对于前提”的条件概率（p.10），而条件概率只算给定的命题，given no other relevant information（p.9）；p.10 的白话版也说 you knew nothing else about the subject。欢呼不是这个论证的前提，所以原论证的力度不变：几乎所有戴 Jays 帽子的人都是 Jays 球迷，前提仍然让“他是 Jays 球迷”很可能为真。B、C 把欢呼算进了力度：把“他为 Yankees 的全垒打欢呼”加成新前提，得到的是另一个论证，那个新论证的力度才会降低（可能降到 1/2 以下）。D 把力度说成取决于你有多确定，可力度只看前提，不看你的心理。判断成分在于：如果把“力度”理解成“你掌握全部信息后对结论有多大信心”，就会选 B 或 C；但那是“你现在该相信什么”的问题（p.16 那道题问的就是这个），不是原论证的力度。",
+            "en": "A. Force is the conditional probability of the conclusion relative to the premises, given no other relevant information (p.9-10). The cheering is not a premise, so the argument is as forceful as it was; adding it as a premise would make a new, weaker argument. Judgement call: B or C follow only if 'force' is read as your confidence given everything you know, which is what p.16 asks about."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"My bus is late on one morning in ten. When it snows, it's late on four mornings in ten. It's snowing this morning. So my bus will be on time.\" This argument is:",
+            "zh": "（课件 p.13 Question）“我的公交十个早上有一个迟到。下雪时，十个早上有四个迟到。今天早上在下雪。所以我的公交会准时。”这个论证："
+          },
+          "options": [
+            {
+              "en": "Not forceful—snow makes a late bus four times as likely",
+              "zh": "没有力度：下雪让迟到的可能变成四倍"
+            },
+            {
+              "en": "Not forceful—other mornings tell you nothing about this one",
+              "zh": "没有力度：别的早上说明不了今天"
+            },
+            {
+              "en": "Strongly forceful—it's on time on nine mornings in ten",
+              "zh": "力度很强：十个早上有九个准时"
+            },
+            {
+              "en": "Weakly forceful—it's on time on six snowy mornings in ten",
+              "zh": "力度较弱：下雪的十个早上有六个准时"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。条件概率要给定全部前提，其中包括“今天在下雪”，所以要用下雪天的数字：迟到 4/10，准时 6/10＝0.6，大于 1/2，有力度但不强。C 只用了“十个早上一个迟到”的总体数字（准时 0.9），把下雪这个前提丢了。A 说的“四倍”没错（从 0.1 变成 0.4），但 0.4 仍然小于 1/2：迟到“比以前更可能”不等于“比准时更可能”。B 错：p.8 说频率正是概率常见的依据。",
+            "en": "D: given all the premises, including the snow, the probability of being on time is 6/10 = 0.6, above 1/2 but not by much."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Almost all Canadian provinces border the Pacific Ocean. Manitoba is a Canadian province. So Manitoba borders the Pacific.\" This argument is:",
+            "zh": "（课件 p.14 Question）“加拿大几乎所有的省都靠太平洋。Manitoba 是加拿大的一个省。所以 Manitoba 靠太平洋。”这个论证："
+          },
+          "options": [
+            {
+              "en": "Deductively valid",
+              "zh": "演绎有效"
+            },
+            {
+              "en": "Inductively forceful",
+              "zh": "有归纳力度"
+            },
+            {
+              "en": "Neither—the first premise is false",
+              "zh": "都不是：第一个前提是假的"
+            },
+            {
+              "en": "Neither—the conclusion is false",
+              "zh": "都不是：结论是假的"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。力度和有效一样，只问“假如前提都真”：如果几乎所有省都靠太平洋、Manitoba 又是一个省，那么预期 Manitoba 靠太平洋是合理的，条件概率很高。A 错：almost all 留下了例外，Manitoba 可能正是那个例外，所以无效。C 错：第一个前提在现实中是假的（C 说的就是这一点），但假前提只让论证不可靠（unsound），不影响力度。D 错：结论在现实中也是假的，可力度只看“假如前提都真”；而且结论假本身连可靠性都推翻不了，归纳可靠的论证也可以有假结论（p.4）。这个论证不可靠，是因为第一个前提假，不是因为结论假。",
+            "en": "B. Force, like validity, asks what would follow if the premises were true. A false premise makes the argument unsound, not unforceful (C); a false conclusion does not affect force either, and even an inductively sound argument can have a false conclusion (D, p.4)."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "(1) \"Most people in Mississauga drive to work. Sam lives in Mississauga. So Sam drives to work.\" (2) \"Most Mississauga residents who work in downtown Toronto don't drive there. Sam is one of them. So Sam doesn't drive to work.\" Could both arguments be inductively sound at once?",
+            "zh": "（课件 p.15 Question）(1)“Mississauga 的大多数人开车上班。Sam 住在 Mississauga。所以 Sam 开车上班。”(2)“在多伦多市中心上班的 Mississauga 居民大多数不开车去。Sam 是其中之一。所以 Sam 不开车上班。”这两个论证能同时都是归纳可靠的吗？"
+          },
+          "options": [
+            {
+              "en": "No—their conclusions contradict each other",
+              "zh": "不能：它们的结论互相矛盾"
+            },
+            {
+              "en": "No—one of the four premises must be false",
+              "zh": "不能：四个前提里一定有一个是假的"
+            },
+            {
+              "en": "Yes—all four premises can be true",
+              "zh": "能：四个前提可以同时为真"
+            },
+            {
+              "en": "Yes—but only until you learn which conclusion is false",
+              "zh": "能：但只到你知道哪个结论是假的为止"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。归纳可靠＝有力度＋前提实际全真（p.4）。两个论证都用 most，都有力度；四个前提也可以同时为真：Mississauga 大多数人开车，但其中去市中心上班的那一小群人大多数不开车，Sam 正好属于这一小群。A 错：归纳可靠的论证可以有假的结论（p.4），结论相反不妨碍两个都可靠；只有演绎可靠才不行（第 4 讲 p.9：There can't be sound arguments on both sides of an issue）。B 错：大群体和其中的小群体可以不一样，不必有哪个前提为假。D 错：知道某个结论是假的，既不改变力度，也不改变前提的真假，可靠就还是可靠。",
+            "en": "C. Inductively sound arguments can have false conclusions, and all four premises can be true together, so both can be sound at once."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "You know that all four premises are true, and nothing else about Sam. What should you believe about Sam?",
+            "zh": "（课件 p.16 Question，接上一题）你知道这四个前提都为真，关于 Sam 别的什么都不知道。你应该相信 Sam 怎样？"
+          },
+          "options": [
+            {
+              "en": "Sam drives—(1) rests on the larger group",
+              "zh": "Sam 开车：(1) 依据的群体更大"
+            },
+            {
+              "en": "Sam doesn't drive—(2) uses everything you know about Sam",
+              "zh": "Sam 不开车：(2) 用上了你对 Sam 知道的一切"
+            },
+            {
+              "en": "Neither—two sound arguments cancel out",
+              "zh": "两个都不信：两个可靠的论证互相抵消"
+            },
+            {
+              "en": "Either—both are sound, so you may accept either conclusion",
+              "zh": "信哪个都行：两个都可靠，接受哪个结论都可以"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。(2) 的前提已经包含 (1) 关于 Sam 的信息（他住在 Mississauga），还多了一条：他在市中心上班。论证 (1) 的力度是在“没有其他相关信息”时算的；可你明明知道这条相关信息，所以该用信息更完整的 (2)：Sam 很可能不开车。A 错：群体大不等于更相关，(1) 漏掉了你知道的信息。C 错：两个论证不是势均力敌，(2) 的依据更具体。D 错：两个结论互相矛盾，不能都信，也不能随便挑。",
+            "en": "B. Argument (2) uses everything you know about Sam, including the fact that (1) leaves out."
+          }
+        },
+        {
+          "type": "exam",
+          "items": [
+            {
+              "en": "Inductive force is the conditional probability of the conclusion relative to the premises, given no other relevant information. New information doesn't change the force of the original argument; adding it as a premise gives a new argument.",
+              "zh": "归纳力度是结论相对于前提的条件概率，不算其他相关信息（p.9–10）。新信息不改变原论证的力度；把它加成前提，就得到一个新论证（p.12）。"
+            },
+            {
+              "en": "An inductively sound argument can have a false conclusion, so two inductively sound arguments can have conclusions that contradict each other. There can't be deductively sound arguments on both sides of an issue.",
+              "zh": "归纳可靠的论证可以有假结论（p.4），所以两个归纳可靠的论证可以结论互相矛盾（p.15）。演绎可靠的论证不可能在一个问题的两边都有（第 4 讲 p.9）。"
+            },
+            {
+              "en": "When two forceful arguments conflict, believe the conclusion of the one that uses everything you know.",
+              "zh": "两个有力度的论证冲突时，相信用上了你全部已知信息的那一个的结论（p.16 选项 B 的说法：uses everything you know）。"
+            }
+          ],
+          "label": {
+            "zh": "本站整理的答题句（用课件的词，不是课件原话）",
+            "en": "Our answer sentences in the course's terms (not slide quotes)"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "新信息不改变原论证的力度；把它加进来就是一个新论证（p.12）。"
+            },
+            {
+              "zh": "两个归纳可靠的论证可以结论相反（p.15）；两个演绎可靠的论证不行（第 4 讲 p.9）。"
+            },
+            {
+              "zh": "两个有力度的论证冲突时，信用上全部已知信息的那个（p.16），不是信群体更大的那个。"
+            },
+            {
+              "zh": "前提是假的，不会让论证“没有力度”，只会让它“不可靠”（p.14）。"
+            },
+            {
+              "zh": "条件概率要给定全部前提：有更具体的前提（今天下雪），就用更具体的数字（p.13）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06-quantifiers",
+      "title": {
+        "zh": "力度的三个标志之一：量词（all / most / some）与补全量词",
+        "en": "Indicators of force (1): quantifiers and supplying missing quantifiers"
+      },
+      "slides": "17-21",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "怎么一眼看出一个论证在靠归纳力度？p.17 给了三个标志（**indicators of inductive force**）：① 量词（**quantifiers**）；② 前提里的概率（**probability in the premises**，第 7 节）；③ 累积事实（**cumulative facts**，第 8 节）。这一节讲量词：告诉你“有多少”的词。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.17–18）",
+            "en": "Course wording (p.17–18)"
+          },
+          "items": [
+            {
+              "en": "Three indicators of inductive force in arguments: Quantifiers; Probability in the premises; Cumulative facts.",
+              "zh": "论证中归纳力度的三个标志：量词；前提里的概率；累积事实。（p.17）"
+            },
+            {
+              "en": "All A are B: Every one. The same as \"no A is not B.\"",
+              "zh": "All A are B（所有 A 都是 B）：每一个都是。等于“没有一个 A 不是 B”。（p.18）"
+            },
+            {
+              "en": "Most A are B: More than half.",
+              "zh": "Most A are B（大多数 A 是 B）：超过一半。（p.18）"
+            },
+            {
+              "en": "Some A are B: At least one, and perhaps all.",
+              "zh": "Some A are B（有些 A 是 B）：至少一个，也可能全部。（p.18）"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.18 拉面店的例子",
+            "en": "The ramen example (p.18)"
+          },
+          "steps": [
+            {
+              "zh": "P1）Some people who ate at the new ramen place got food poisoning.（有些在新拉面店吃过的人食物中毒了。）\n--------\nC）If I eat at the new ramen place, I'll get food poisoning.（如果我去那家拉面店吃，我会食物中毒。）",
+              "en": "P1) Some people who ate at the new ramen place got food poisoning.\n--------\nC) If I eat at the new ramen place, I'll get food poisoning."
+            },
+            {
+              "zh": "some 只保证“至少一个”：几千个食客里只有三个人生病，P1 也是真的。",
+              "en": "P1 is true if three diners out of thousands got sick."
+            },
+            {
+              "zh": "那样的话，我中毒的概率很小，远低于 1/2。",
+              "en": "Then the conditional probability of the conclusion is tiny."
+            }
+          ],
+          "answer": {
+            "zh": "Not forceful（没有力度）。",
+            "en": "Not forceful."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "群里说“有些同学期中挂了”：可能只有 2 个人，也可能全班都挂了（some 包括 all）。说“大多数同学挂了”才表示超过一半。所以光凭“有些人挂了”，推不出“我也会挂”。",
+          "limit": "日常聊天里“有些”常暗示“不是全部”；课上重构时 some 只表示至少一个、也许全部（p.18）。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Some of the Raptors' home games this season sold out. So some of their home games didn't sell out.\" Reading \"some\" as we do in reconstruction, this argument is:",
+            "zh": "（课件 p.20 Question）“Raptors 这个赛季有些主场比赛门票售罄。所以有些主场比赛没有售罄。”按重构时对 some 的读法，这个论证："
+          },
+          "options": [
+            {
+              "en": "Valid—\"some\" means \"some, but not all\"",
+              "zh": "有效：some 的意思是“有些但不是全部”"
+            },
+            {
+              "en": "Valid—the speaker would have said \"all\" if all of them had",
+              "zh": "有效：如果全都售罄，说话人会说“全部”"
+            },
+            {
+              "en": "Invalid—the premise might be false",
+              "zh": "无效：前提可能是假的"
+            },
+            {
+              "en": "Invalid—the premise would still be true if every game sold out",
+              "zh": "无效：就算每场都售罄，前提仍然为真"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。重构时 some＝至少一个，也许全部（p.18）。“每一场都售罄”时前提仍然为真，结论（有些没售罄）却是假的：前提真、结论假可能发生，所以无效。A、B 用的是日常说话的暗示（“有些”听起来像“不是全部”），不是重构时的读法；B 还在猜说话人会怎么说，而不是看前提本身说了什么。C 错：有效性只问“假如前提都真，结论是否必真”（第 4 讲 p.25 的定义），前提现实中可能为假，不会让论证无效。",
+            "en": "D. In reconstruction 'some' means at least one, and perhaps all, so the premise is compatible with every game selling out."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "补全缺失的量词（**Supplying Missing Quantifiers**，p.19）。很多说法根本不写量词。读成“所有”（all），一个反例（**counterexample**）就能推翻；读成“大多数”（most），一个反例推不翻（第 3 讲 p.19 也说：反例推翻得了硬概括，推不翻软概括）。所以补哪个量词，决定了论证好不好。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.19）",
+            "en": "Course wording (p.19)"
+          },
+          "items": [
+            {
+              "en": "Doctors keep saying that teenagers who spend hours on social media sleep badly. That's ridiculous. My sister is on TikTok five hours a day, and she sleeps fine.",
+              "zh": "医生一直说，每天花好几个小时刷社交媒体的青少年睡不好。这太荒唐了。我姐妹每天刷 TikTok 五个小时，睡得好好的。"
+            },
+            {
+              "en": "Read as all such teenagers sleep badly, the doctors' claim is refuted by one counterexample.",
+              "zh": "如果读成“所有这样的青少年都睡不好”，医生的说法一个反例就能推翻。"
+            },
+            {
+              "en": "But the doctors almost certainly meant that most do, or that heavy users are more likely than others to sleep badly.",
+              "zh": "但医生几乎肯定是说“大多数”睡不好，或者说重度使用者比别人更容易睡不好。"
+            },
+            {
+              "en": "Supply the strongest quantifier the arguer could plausibly have intended.",
+              "zh": "补上说话人可能想表达的量词里最强的那一个（在合理范围内最强）。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "“最强的量词”怎么理解：在说话人合理可能想表达的意思里取最强的那个。医生几乎肯定不是说“所有”（p.19：almost certainly meant that most do），所以合理范围内最强的是“大多数”。这和第 4 讲 p.6 的宽容原则（**principle of charity**）一致：选对方可能想表达的最好的论证。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Reconstruct the argument in this passage in standard form, then evaluate it: \"Doctors keep saying that teenagers who spend hours on social media sleep badly. That's ridiculous. My sister is on TikTok five hours a day, and she sleeps fine.\" (p.19)",
+            "zh": "（Part C 风格）把 p.19 这段话重构成标准形式，再评价它。"
+          },
+          "answer": {
+            "en": "P1) My sister is on TikTok five hours a day.\nP2) My sister sleeps fine.\nP3) Implicit: My sister is a teenager.\nP4) Implicit: TikTok is social media.\n--------\nC) The doctors' claim that teenagers who spend hours on social media sleep badly is false.\nEvaluation: The doctors' claim has no quantifier. Read as 'all such teenagers sleep badly,' it is refuted by one counterexample, so the argument would be valid. But we should supply the strongest quantifier the doctors could plausibly have intended: they almost certainly meant that most such teenagers sleep badly, or that heavy users are more likely than others to sleep badly. On that reading, one teenager who sleeps fine is compatible with their claim, so the argument is neither valid nor inductively forceful, even if all its premises are true. By the program for assessment, we stop there: the argument refutes only the 'all' version, which the doctors did not hold, and gives no good reason to reject their claim.",
+            "zh": "得分点：① 标准形式：两个明说的前提＋隐含前提（P3) Implicit:，标签照第 6 讲 p.11 的写法）＋结论（That's ridiculous＝医生的说法是错的）；② 指出关键：医生的话没写量词，读成 all，一个反例就推翻，论证有效（第 3 讲 p.19：反例推翻得了硬概括）；③ 按 p.19 补上医生合理可能想说的最强量词：most，或“重度使用者更容易睡不好”；④ 结论：这样读，一个睡得好的人和医生的说法并不矛盾，论证既无效也没有力度（按 p.40 的流程：Neither valid nor forceful. Stop.），推翻不了医生的说法；⑤ 加分：它只推翻了医生没说过的 all 版本。第 9 讲 p.30 把“攻击比对方立场更弱的版本”叫稻草人（**straw man**），这里可以联系起来（本站的联系）。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "重构时 some＝至少一个，也许全部（p.18）；不要当成“有些但不是全部”。"
+            },
+            {
+              "zh": "most＝超过一半：一个反例推不翻 most；all 或 never 一个反例就推翻。"
+            },
+            {
+              "zh": "说法没写量词时，不要自动读成 all：补上说话人合理可能想说的最强量词（p.19）。"
+            },
+            {
+              "zh": "“最强的量词”不是越强越好：说话人不可能想表达的强量词（医生说 all）不能补。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Your landlord has answered two of your last twenty repair requests, and you're writing a complaint. The strongest claim you can defend is that your landlord:",
+            "zh": "（课件 p.21 Question）你最近 20 次报修，房东只回复了 2 次。你要写投诉信。你能站得住脚的最强说法是：房东……"
+          },
+          "options": [
+            {
+              "en": "Leaves some of your requests unanswered",
+              "zh": "有些报修没回复"
+            },
+            {
+              "en": "Leaves most of your requests unanswered",
+              "zh": "大多数报修没回复"
+            },
+            {
+              "en": "Rarely answers your requests",
+              "zh": "很少回复你的报修"
+            },
+            {
+              "en": "Never answers your requests",
+              "zh": "从来不回复你的报修"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C（本站推出的答案，有一点判断成分）。20 次回了 2 次，没回 18 次（90%），回复率只有 10%。D 最强，但被那 2 次回复推翻：never 是硬概括，一个反例就倒（第 3 讲 p.19）。C 的 rarely 也是课上说的量词（第 3 讲 p.17：表示 how often 的量词）；10% 明显算“很少”，站得住。C 比 B 强：“很少回复”就意味着“大多数没回”，反过来不一定（回了 40% 也是“大多数没回”，但不算“很少”）。A 最弱：some 只说至少一次没回。rarely 有点模糊，但 2/20 是清楚的“很少”。",
+            "en": "C. 'Never' is refuted by the two answers; 'rarely' (2 of 20) is defensible and stronger than 'most unanswered' or 'some unanswered'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07-probability-in-the-premises",
+      "title": {
+        "zh": "力度的标志之二：前提里的概率；单个可能 ≠ 合起来可能",
+        "en": "Indicators of force (2): probability in the premises, and how probabilities combine"
+      },
+      "slides": "22-26",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第二个标志：前提里有概率词。p.22 把同一件事写成两个论证：左边的 probably 在第二个前提里，右边的 probably 在第一个前提里，那是一个条件句（**conditional**：“如果……那么……”的句子）。两个都只能推出：很可能（probably）能回家过感恩节（**Thanksgiving**）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.22）",
+            "en": "Course wording (p.22)"
+          },
+          "items": [
+            {
+              "en": "P1) If my flight isn't cancelled, I'll be home for Thanksgiving.\nP2) Probably, my flight won't be cancelled.\n--------\nC) Probably, I'll be home for Thanksgiving.",
+              "zh": "P1）如果航班不取消，我就能回家过感恩节。\nP2）Probably，我的航班不会取消。\n--------\nC）Probably，我能回家过感恩节。"
+            },
+            {
+              "en": "P1) If my flight isn't cancelled then, probably, I'll be home for Thanksgiving.\nP2) My flight won't be cancelled.\n--------\nC) Probably, I'll be home for Thanksgiving.",
+              "zh": "P1）如果航班不取消，那么 probably 我能回家过感恩节。\nP2）我的航班不会取消。\n--------\nC）Probably，我能回家过感恩节。"
+            },
+            {
+              "en": "\"Probably,\" \"likely,\" \"it's unlikely that,\" and \"there's a good chance that\" in the premises make the argument inductive and the conclusion probable (at best).",
+              "zh": "前提里出现 probably（很可能）、likely（可能）、it's unlikely that（不太可能）、there's a good chance that（很有可能）时，论证就是归纳的，结论最多是“很可能”。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "对比第 2 节：结论前的 probably 只是标记（**marker**），删掉论证不变（p.6）；前提里的 probably 是前提内容的一部分。把左边 P2 的 probably 删掉，论证就成了第 4 讲 p.34 的 modus ponens（如果 P 那么 Q；P；所以 Q），变成有效的：那已经是另一个论证了。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"If the roads are clear, I'll be at work by nine. Probably, the roads are clear. So, probably, I'll be at work by nine.\" Which \"probably\" can be deleted without changing the argument?",
+            "zh": "（课件 p.23 Question）“如果路上不堵，我九点前能到公司。Probably，路上不堵。所以，probably，我九点前能到公司。”删掉哪一个 probably，论证不会改变？"
+          },
+          "options": [
+            {
+              "en": "The first one, in the premise",
+              "zh": "第一个，前提里的"
+            },
+            {
+              "en": "The second one, before the conclusion",
+              "zh": "第二个，结论前面的"
+            },
+            {
+              "en": "Either one",
+              "zh": "哪个都行"
+            },
+            {
+              "en": "Neither one",
+              "zh": "哪个都不行"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。结论前的 probably 不是结论的一部分，只是标记，表示重构的人判断论证有归纳力度；删掉它论证不变（p.6）。前提里的 probably 是前提的内容（p.22）：删掉后前提从“路很可能不堵”变成“路不堵”，论证变成有效的 modus ponens，已经是另一个论证了。所以 A、C 错。D 错：第二个可以删。",
+            "en": "B. The 'probably' before a conclusion is only a marker (p.6); the one in the premise is part of what the premise says (p.22)."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.24）",
+            "en": "Course wording (p.24)"
+          },
+          "items": [
+            {
+              "en": "P1) If the film wins at TIFF, it'll probably get an Oscar nomination.\nP2) If it's nominated for an Oscar, it'll probably win an Oscar.\n--------\nC) If the film wins at TIFF, it'll probably win an Oscar.",
+              "zh": "P1）如果这部电影在 TIFF（一个电影节）获奖，它很可能获得 Oscar 提名。\nP2）如果它获得 Oscar 提名，它很可能赢得 Oscar。\n--------\nC）如果这部电影在 TIFF 获奖，它很可能赢得 Oscar。"
+            },
+            {
+              "en": "Not forceful. If the probability in each premise is 0.55, then the conditional probability of the conclusion is 0.55 × 0.55 ≈ 0.30, below one half.",
+              "zh": "没有力度。如果每个前提里的概率是 0.55，结论的条件概率就是 0.55 × 0.55 ≈ 0.30，低于一半。"
+            },
+            {
+              "en": "Drop \"probably\" from either conditional and the argument becomes forceful.",
+              "zh": "把任何一个条件句里的 probably 去掉，论证就有力度了。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.25）",
+            "en": "Course wording (p.25)"
+          },
+          "items": [
+            {
+              "en": "P1) Priya is unlikely to have overslept.\nP2) Priya's train is unlikely to have been delayed.\nP3) If neither happened, she made it to her job interview on time.\n--------\nC) Probably, Priya made it to her job interview on time.",
+              "zh": "P1）Priya 不太可能睡过头。\nP2）Priya 的火车不太可能晚点。\nP3）如果两件事都没发生，她就准时赶上了面试。\n--------\nC）Probably，Priya 准时赶上了面试。"
+            },
+            {
+              "en": "Not forceful. If the probability of each mishap is 0.4, then the probability of neither happening is 0.6 × 0.6 = 0.36, below one half.",
+              "zh": "没有力度。如果每件意外的概率是 0.4，两件都不发生的概率就是 0.6 × 0.6＝0.36，低于一半。"
+            },
+            {
+              "en": "What you need is a premise about the disjunction: That it's unlikely she overslept or her train was delayed. Several small risks can add up to a large one.",
+              "zh": "你需要的是一个关于析取（用“或者 or”连起来的句子）的前提：“她睡过头或者火车晚点”不太可能。几个小风险可以加起来变成一个大风险。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "把 p.24、p.25 的数字算一遍",
+            "en": "Recomputing the numbers on pp.24-25"
+          },
+          "steps": [
+            {
+              "zh": "TIFF → 提名：0.55；提名 → 获奖：0.55。要从 TIFF 一路走到获奖，两步都得成功。",
+              "en": "TIFF to nomination: 0.55; nomination to a win: 0.55. Both steps must happen."
+            },
+            {
+              "zh": "0.55 × 0.55＝0.3025 ≈ 0.30，低于 0.5，所以没有力度。两个前提各自“很可能”，合起来却“不太可能”：Individually Likely, Collectively Unlikely。",
+              "en": "0.55 × 0.55 = 0.3025 ≈ 0.30, below 0.5: not forceful."
+            },
+            {
+              "zh": "如果其中一步是确定的（去掉一个 probably），结论的概率就是 1 × 0.55＝0.55，高于 0.5，有力度。",
+              "en": "If one step is certain, the probability is 1 × 0.55 = 0.55, above 0.5: forceful."
+            },
+            {
+              "zh": "Priya：睡过头的概率 0.4，火车晚点的概率 0.4，都“不太可能”。不睡过头＝1 − 0.4＝0.6；火车不晚点＝0.6。",
+              "en": "Priya: each mishap has probability 0.4, so each 'not' is 0.6."
+            },
+            {
+              "zh": "两件都没发生：0.6 × 0.6＝0.36，低于 0.5，所以“她很可能准时”没有力度。",
+              "en": "Neither happening: 0.6 × 0.6 = 0.36, below 0.5: not forceful."
+            },
+            {
+              "zh": "反过来看：至少一件意外发生的概率是 1 − 0.36＝0.64，大于 1/2。单个都不太可能，合起来却很可能：这就是 p.25 的标题 Individually Unlikely, Collectively Likely（几个小风险加起来成了大风险）。",
+              "en": "So the probability that at least one mishap happens is 1 − 0.36 = 0.64, above 1/2: individually unlikely, collectively likely."
+            }
+          ],
+          "answer": {
+            "zh": "0.55 × 0.55 ≈ 0.30；0.6 × 0.6＝0.36；都低于 1/2，两个论证都没有力度。",
+            "en": "0.30 and 0.36 are both below 1/2, so neither argument is forceful."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：p.24、p.25 直接把两个概率相乘，这样算默认两件事互不影响（概率论叫独立，**independent**）；课件没有写出这个假定。p.26 的 (c) 也一样（默认周六下不下雨不影响周日）。考试照课件的算法写就行。"
+        },
+        {
+          "type": "analogy",
+          "zh": "点外卖：商家出餐慢的概率是 0.4，骑手迟到的概率也是 0.4，单看都“不太可能”。可两件都不发生（准时送到）的概率只有 0.6 × 0.6＝0.36，反而更可能至少出一件岔子。小风险会叠加。",
+          "limit": "这样相乘要假定两件事互不影响；现实中它们可能一起受影响（比如下大雨，出餐和送餐都会慢）。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Explain, with numbers, how an argument whose premises are each probable can fail to be inductively forceful, and say how such an argument could be fixed.",
+            "zh": "（Part B 风格）用数字说明：为什么每个前提都“很可能”，论证却可能没有归纳力度？怎样补救？"
+          },
+          "answer": {
+            "en": "Probabilities in the premises combine, so a conclusion can be much less probable than any single premise: individually likely, collectively unlikely. In the TIFF example, 'if the film wins at TIFF, it'll probably get an Oscar nomination' and 'if it's nominated for an Oscar, it'll probably win an Oscar' do not make it probable that a TIFF winner will win an Oscar: if the probability in each premise is 0.55, the conditional probability of the conclusion is 0.55 × 0.55 ≈ 0.30, below one half, so the argument is not forceful. Dropping 'probably' from either conditional would make it forceful. The reverse also happens: individually unlikely, collectively likely. If Priya's oversleeping and her train's delay each have probability 0.4, the probability that neither happens is 0.6 × 0.6 = 0.36, so the argument for 'Probably, Priya made it to her job interview on time' is not forceful: several small risks can add up to a large one. To fix that argument, we need a premise about the disjunction: that it's unlikely she overslept or her train was delayed.",
+            "zh": "得分点：① 原则：前提里的概率会叠加（相乘），结论可能比每个前提都更不可能（Individually Likely, Collectively Unlikely，p.24）；② 数字：0.55 × 0.55 ≈ 0.30，低于 1/2，没有力度；③ 补救：去掉任一条件句里的 probably 就有力度；④ 反方向（Individually Unlikely, Collectively Likely，p.25）：两件意外各 0.4，一件都不发生只有 0.6 × 0.6＝0.36（至少发生一件是 0.64），所以“Priya 很可能准时”没有力度；补救办法是加一个关于析取的前提：“她睡过头或火车晚点”不太可能。乘法默认两件事互不影响，这是课件外的说明（见上面的补充），答题时照课件的算法写。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "结论前的 probably 可以删（标记）；前提里的 probably 不能删（内容）。"
+            },
+            {
+              "zh": "两步都“很可能”的链条，概率要相乘：0.55 × 0.55 ≈ 0.30，低于 1/2。"
+            },
+            {
+              "zh": "几件都“不太可能”的意外，要算“一件都不发生”的概率：0.6 × 0.6＝0.36，可能低于 1/2。"
+            },
+            {
+              "zh": "补救 Priya 那种论证，要的是关于“或者”的前提（unlikely that A or B），不是再多加几个“不太可能”。"
+            },
+            {
+              "zh": "前提有概率词时，结论最多是“很可能”（probable at best），不会是确定的。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "(a) \"If parking downtown gets more expensive, probably fewer people will drive there. If fewer people drive there, traffic will ease. So if parking gets more expensive, traffic will probably ease.\" (b) The same, with \"probably\" in both conditionals. (c) \"It's unlikely to rain on Saturday. It's unlikely to rain on Sunday. So, probably, it won't rain this weekend.\" Which of these arguments are inductively forceful?",
+            "zh": "（课件 p.26 Question）(a)“如果市中心停车变贵，很可能开车去的人会变少。如果开车去的人变少，交通就会缓解。所以如果停车变贵，交通很可能会缓解。”(b) 同上，但两个条件句里都有 probably。(c)“周六不太可能下雨。周日不太可能下雨。所以，probably，这个周末不会下雨。”哪些论证有归纳力度？"
+          },
+          "options": [
+            {
+              "en": "(a) only",
+              "zh": "只有 (a)"
+            },
+            {
+              "en": "(a) and (b)",
+              "zh": "(a) 和 (b)"
+            },
+            {
+              "en": "(a) and (c)",
+              "zh": "(a) 和 (c)"
+            },
+            {
+              "en": "None of them",
+              "zh": "都没有"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。(a) 只有一个条件句带 probably，另一步是确定的，正是 p.24 说的“去掉一个 probably 就有力度”：结论的概率至少是那一步的概率，大于 1/2。(b) 两个条件句都带 probably，就是 p.24 的 TIFF 结构：每步 0.55 时只剩 0.55 × 0.55 ≈ 0.30，没有力度。(c) 是 p.25 Priya 的结构：每天下雨的概率若是 0.4，两天都不下雨只有 0.6 × 0.6＝0.36（同样默认两天互不影响），没有力度；要的是“周六或周日下雨”不太可能这种关于析取的前提。所以 B、C、D 都错。(b)、(c) 有一点判断成分：具体数字好的话也能过半（(b) 每步 0.9 时 0.9 × 0.9＝0.81；(c) 每天下雨的概率只有 0.1 时，两天都不下雨是 0.9 × 0.9＝0.81）；但前提只说 probably、unlikely（只保证大于或小于 1/2），保证不了结论过半，所以按 p.24、p.25 判为没有力度。",
+            "en": "A. (a) has only one probable link; (b) chains two (0.55 × 0.55 ≈ 0.30); (c) combines two small risks (0.6 × 0.6 = 0.36)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s08-cumulative-facts",
+      "title": {
+        "zh": "力度的标志之三：累积事实（几件事实合起来支持结论）",
+        "en": "Indicators of force (3): cumulative facts that support a conclusion jointly"
+      },
+      "slides": "27-28",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第三个标志：累积事实（**cumulative facts**）。前提里可以既没有量词，也没有 probably，只是摆出几件事实（p.27 的 Jess 论证就是这样）。每件单看都很弱，合起来却让结论很可能为真。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.27）",
+            "en": "Course wording (p.27)"
+          },
+          "items": [
+            {
+              "en": "P1) Jess knew the pad thai was in the fridge.\nP2) Jess was home the afternoon it disappeared.\nP3) Jess had skipped lunch that day.\nP4) A reliable neighbour saw Jess eating pad thai on the balcony that afternoon.\n--------\nC) Probably, Jess ate the leftover pad thai.",
+              "zh": "P1）Jess 知道冰箱里有泰式炒河粉（pad thai）。\nP2）炒河粉不见的那天下午，Jess 在家。\nP3）Jess 那天没吃午饭。\nP4）一位可靠的邻居看见 Jess 那天下午在阳台上吃泰式炒河粉。\n--------\nC）Probably，剩下的泰式炒河粉是 Jess 吃的。"
+            },
+            {
+              "en": "The premises support the conclusion jointly.",
+              "zh": "这些前提是合起来支持结论的。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "p.27 右边画了一张论证图（**argument map**）：P1、P2、P3、P4 四个圈先用一条横杠连在一起，再用一个箭头指向 C。第 2 讲 p.34 说过：横杠把一起支持结论的前提连起来，箭头指向它们支持的东西。所以这张图的意思是：四个前提合起来（**jointly**）支持结论。"
+        },
+        {
+          "type": "analogy",
+          "zh": "侦探破案就是这样：嫌疑人有动机、案发时在附近、鞋印也对得上。单独一条都不够，几条合起来才有说服力。",
+          "limit": "破案还要排除其他嫌疑人，那是第 11 节最佳解释推论（IBE）的规则 3；p.37 用的正是同一个 Jess 的例子。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "累积事实不需要量词或 probably：这正是它被列为单独一个标志的原因。"
+            },
+            {
+              "zh": "评价时不要一个前提一个前提地拆开看：力度来自合起来（jointly）。"
+            },
+            {
+              "zh": "“合起来有力度”不等于“任何一件都够”（p.28 选项 D 的陷阱）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"My roommate's boots are by the door, her keys are on the hook, and her bedroom light is on. So she's home.\" This argument is:",
+            "zh": "（课件 p.28 Question）“室友的靴子在门口，钥匙挂在钩子上，她卧室的灯亮着。所以她在家。”这个论证："
+          },
+          "options": [
+            {
+              "en": "Not forceful—each fact is easy to explain if she's out",
+              "zh": "没有力度：她就算出门了，每件事也很容易解释"
+            },
+            {
+              "en": "Not forceful—it has no quantifier and no \"probably\"",
+              "zh": "没有力度：它没有量词，也没有 probably"
+            },
+            {
+              "en": "Forceful—the three facts support the conclusion jointly",
+              "zh": "有力度：三件事合起来支持结论"
+            },
+            {
+              "en": "Forceful—any one of the three facts would be enough",
+              "zh": "有力度：三件事任何一件都足够"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C：这是累积事实（p.27）。每件事单看都能用“她出门了”解释（换了别的鞋、带了备用钥匙、忘了关灯），所以 A 说的单看确实成立；但三件同时出现，用“她出门了”来解释就要好几个巧合，“她在家”更可能，所以合起来有力度。A 错在只一件一件地看。B 错：累积事实本身就是第三个标志，不需要量词或 probably；而且结论前的 probably 只是重构时加的标记。D 错：单独一件不够，力度来自“合起来”。具体有多强要看你对室友的了解（比如她有没有两双靴子），这里有判断成分，但按课件的分类答案是 C。",
+            "en": "C: cumulative facts support a conclusion jointly, even though each alone is weak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09-inductive-inference",
+      "title": {
+        "zh": "归纳推论：定义、两个方向、两种标准（deduction / induction 的两种用法）",
+        "en": "Inductive inference: the definition, two directions and two standards"
+      },
+      "slides": "29-31",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "先认识三个词：总体（**population**）＝你关心的全部对象，比如所有仙人掌（cacti）；样本（**sample**）＝其中你观察过的那一部分；概括（**generalization**）＝关于一类东西的一般说法，比如“大多数仙人掌天天浇水会烂”。归纳推论（**inductive inference**）就是从样本出发，把结论推到样本之外。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.29–30）",
+            "en": "Course wording (p.29–30)"
+          },
+          "items": [
+            {
+              "en": "Inductive Inference: An inference that isn't deductively valid, whose premises include a generalization about a sample of a population, and whose conclusion extends it beyond that sample.",
+              "zh": "归纳推论：一种不是演绎有效的推论，它的前提包含关于某个总体的一个样本的概括，它的结论把这个概括推到样本之外。（p.29）"
+            },
+            {
+              "en": "Deductive: from the general to the particular. Inductive: from the particular to the general.",
+              "zh": "演绎：从一般到个别。归纳：从个别到一般。（p.30）"
+            },
+            {
+              "en": "A deductive argument applies a generalization to a case. An inductive argument draws a generalization from cases.",
+              "zh": "演绎论证把一个概括用到一个个案上；归纳论证从一些个案中得出一个概括。（p.30）"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲 p.29 的定义：① isn't deductively valid：归纳推论不是有效的；② premises include a generalization about a sample：前提里有“我观察过的那些怎样怎样”；③ conclusion extends it beyond that sample：结论说到了没观察过的东西。p.30 的图：演绎是一大框（概括）往下指向一个点（个案）；归纳是几个点（个案）往上指向一大框（概括）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Deductively Valid 演绎有效",
+            "Inductively Forceful 有归纳力度"
+          ],
+          "rows": [
+            [
+              "Deductive 演绎（general to particular 一般到个别）",
+              "All cacti rot if watered daily. So my new cactus will rot if I water it daily.（所有仙人掌天天浇水都会烂，所以我的新仙人掌天天浇也会烂）",
+              "Most cacti rot if watered daily. So, probably, my new cactus will rot if I water it daily.（大多数会烂，所以我的新仙人掌很可能会烂）"
+            ],
+            [
+              "Inductive 归纳（particular to general 个别到一般）",
+              "Never. The premises say nothing about the cacti not yet observed.（永远不可能有效：前提没说到还没观察的仙人掌）",
+              "Every cactus I've watered daily has rotted. So, probably, all cacti rot if watered daily.（我天天浇过的仙人掌都烂了，所以很可能所有仙人掌天天浇都会烂）"
+            ]
+          ],
+          "caption": {
+            "zh": "p.31 Two Directions, Two Standards：行是方向（第一种用法），列是标准（第二种用法）。",
+            "en": "Two directions, two standards (p.31)."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "warn",
+          "zh": "p.31 的警告：deduction 和 induction 这两个词有两种用法。① 方向：一般到个别 / 个别到一般（p.30）；② 标准：演绎有效 / 归纳力度（p.10）。两种不一定对得上：“大多数仙人掌会烂，所以我的新仙人掌很可能会烂”，方向是演绎的（一般到个别），标准却是归纳力度。做题先看题目说的是哪一种。",
+          "en": "Warning! The words \"deduction\" and \"induction\" are used in both senses! (p.31)"
+        },
+        {
+          "type": "analogy",
+          "zh": "食堂：“这家食堂所有菜都辣，所以今天这道菜辣”是一般到个别；“我吃过的五道菜都辣，所以这家食堂的菜都辣”是个别到一般。后一种永远保证不了：你没吃过的菜可能不辣。",
+          "limit": "方向只是一个问题；论证好不好还要看标准：有效、有力度，还是都不是。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "个别到一般的论证永远不可能有效（p.31：Never），因为前提没说到还没观察的情况。"
+            },
+            {
+              "zh": "一般到个别的论证可以有效（用 all），也可以只是有力度（用 most）。"
+            },
+            {
+              "zh": "p.29 的 inductive inference 按“从样本往外推”定义；inductively forceful 是按条件概率定义的标准。两个 inductive 不是一回事。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Most cacti rot if watered daily. So, probably, my new cactus will rot if I water it daily.\" Which description fits this argument (p.31)?",
+            "zh": "（本站练习，依据 p.31）“大多数仙人掌天天浇水都会烂。所以，我的新仙人掌天天浇水很可能会烂。”下面哪个描述符合这个论证？"
+          },
+          "options": [
+            {
+              "en": "General to particular, and inductively forceful",
+              "zh": "一般到个别，有归纳力度"
+            },
+            {
+              "en": "Particular to general, and inductively forceful",
+              "zh": "个别到一般，有归纳力度"
+            },
+            {
+              "en": "General to particular, and deductively valid",
+              "zh": "一般到个别，演绎有效"
+            },
+            {
+              "en": "Particular to general, and never valid",
+              "zh": "个别到一般，永远不可能有效"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。前提是关于仙人掌整体的概括（most cacti），结论是一个个案（我的新仙人掌），方向是一般到个别，也就是 p.31 第一种用法的“演绎”；但前提只说 most，新仙人掌可能是例外，所以不是有效的，而是有归纳力度：p.31 表格右上那一格。B、D 把方向弄反了。C 错：用 all 才是有效的（表格左上那一格）。",
+            "en": "A: it applies a generalization to a case (general to particular), but 'most' makes it forceful, not valid."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10-kinds-of-inductive-inference",
+      "title": {
+        "zh": "四种归纳推论、代表性样本与三个图式",
+        "en": "Kinds of inductive inference, representative samples and the three schemata"
+      },
+      "slides": "32-36",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.32 的三角图：上面是总体（**Population**，all the Fs，所有的 F）；左下是观察过的样本（**Sample observed**）；右下是还没观察的样本（**Sample not yet observed**）。箭头 1 从总体指向没观察的样本；箭头 2 从观察过的样本指向总体；箭头 3 从观察过的样本指向没观察的样本。第 4 种不在图上：最佳解释推论（**inference to the best explanation**）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "种类 Kind",
+            "课件标注",
+            "课件例子（p.32）"
+          ],
+          "rows": [
+            [
+              "1. 总体到样本 Population to sample",
+              "deductive/inductive：用 all 是演绎的，用 most 是归纳的",
+              "All/most Swift ticket-buyers know her songs, so Olivia does."
+            ],
+            [
+              "2. 样本到总体 Sample to population",
+              "inductive",
+              "Every cactus I watered daily rotted, so cacti rot if watered daily."
+            ],
+            [
+              "3. 样本到样本 Sample to sample",
+              "inductive",
+              "Every cactus I watered daily rotted, so my new one will."
+            ],
+            [
+              "4. 最佳解释推论 Inference to the best explanation",
+              "inductive",
+              "From a set of facts to the hypothesis that best explains them."
+            ]
+          ],
+          "caption": {
+            "zh": "四种归纳推论（p.32）。只有第 1 种在用 all 时才是有效的；其余三种最多有力度。",
+            "en": "Kinds of inductive inference (p.32)."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Every episode of this podcast so far has run over an hour. So next week's episode will run over an hour.\" This inference is:",
+            "zh": "（课件 p.33 Question）“这个播客到现在为止的每一集都超过一小时。所以下周那一集也会超过一小时。”这个推论是："
+          },
+          "options": [
+            {
+              "en": "Population to sample, and valid",
+              "zh": "总体到样本，有效"
+            },
+            {
+              "en": "Population to sample, and forceful at best",
+              "zh": "总体到样本，最多有力度"
+            },
+            {
+              "en": "Sample to sample, and valid",
+              "zh": "样本到样本，有效"
+            },
+            {
+              "en": "Sample to sample, and forceful at best",
+              "zh": "样本到样本，最多有力度"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。“到现在为止的每一集”是观察过的样本，“下周那一集”是还没观察的新个案，所以是样本到样本（p.32 第 3 种，和“我的新仙人掌”同一个结构）。前提只说了已经播出的那些集，对还没播出的那一集什么也没保证，所以永远不可能有效（p.31：Never），最多（at best）有力度。A、B 错：前提不是关于整个总体的概括，而是关于已经观察到的样本。C 错：样本到样本不可能有效。",
+            "en": "D: from the episodes observed so far to a new one; the premises say nothing about unobserved episodes, so it is forceful at best."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.34）",
+            "en": "Course wording (p.34)"
+          },
+          "items": [
+            {
+              "en": "Representative Sample: A sample relevantly similar to the population it's drawn from, so that what holds in the sample can be expected to hold in the population.",
+              "zh": "代表性样本：在相关方面和它所来自的总体相似的样本，所以在样本里成立的，可以预期在总体里也成立。"
+            },
+            {
+              "en": "Every Canadian I've met speaks French; so all Canadians speak French. This is a bad inference because the sample is unrepresentative.",
+              "zh": "我见过的加拿大人都说法语，所以所有加拿大人都说法语。这是一个坏推论，因为样本没有代表性。"
+            },
+            {
+              "en": "Judging inductive force here isn't purely a matter of logic: It depends on what you know about the subject matter.",
+              "zh": "在这里判断归纳力度不完全是逻辑问题：它取决于你对这个题材了解多少。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲 relevantly similar（在相关方面相似）：只要在跟问题有关的方面像总体就行。问“说不说法语”，相关的是这些人来自哪里、在什么环境里生活；你见过的加拿大人如果都来自同一个地方或圈子（这是本站举的情况），样本就没有代表性。所以判断样本要懂题材；这和判断有效性不同，后者不需要题材知识（第 4 讲 p.27）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.35）",
+            "en": "Course wording (p.35)"
+          },
+          "items": [
+            {
+              "en": "1. Population to sample\nTo a member\nP1) X% of Fs are G.\nP2) This is an F.\n--------\nC) The probability is .X that this F is G.",
+              "zh": "1. 总体到样本（Population to sample）\n推到一个成员（To a member）\nP1）X% 的 F 是 G。\nP2）这是一个 F。\n--------\nC）这个 F 是 G 的概率是 .X。"
+            },
+            {
+              "en": "2. Sample to population\nTo a generalization\nP1) X% of the observed sample of Fs are G.\nP2) The sample is representative with respect to G.\n--------\nC) X% of Fs are G.",
+              "zh": "2. 样本到总体（Sample to population）\n推到一个概括（To a generalization）\nP1）观察到的 F 样本中 X% 是 G。\nP2）这个样本在 G 方面有代表性。\n--------\nC）X% 的 F 是 G。"
+            },
+            {
+              "en": "3. Sample to sample\nTo a new case\nP1) X% of the observed sample of Fs are G.\nP2) The sample is representative with respect to G.\n--------\nC) The probability is .X that this F is G.",
+              "zh": "3. 样本到样本（Sample to sample）\n推到一个新个案（To a new case）\nP1）观察到的 F 样本中 X% 是 G。\nP2）这个样本在 G 方面有代表性。\n--------\nC）这个 F 是 G 的概率是 .X。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "把图式填上数字（本站的假设例子）",
+            "en": "Filling in the schemata (our own hypothetical example)"
+          },
+          "steps": [
+            {
+              "zh": "符号：F＝一类东西，G＝一个性质，X＝百分比。.X 就是 0.X：70% 写成 .70（即 0.7）。",
+              "en": "F is a kind of thing, G a property, X a percentage; '.X' means 0.X, so 70% gives .70."
+            },
+            {
+              "zh": "假设你随机问了 200 个 UTM 学生，其中 70% 坐公交上学。F＝UTM 学生，G＝坐公交上学，X＝70。",
+              "en": "Suppose you ask 200 randomly chosen UTM students and 70% of them take the bus to campus."
+            },
+            {
+              "zh": "图式 2（样本到总体）：\nP1）观察到的 UTM 学生样本中 70% 坐公交。\nP2）这个样本在“坐不坐公交”上有代表性。\n--------\nC）70% 的 UTM 学生坐公交。",
+              "en": "Schema 2:\nP1) 70% of the observed sample of UTM students take the bus.\nP2) The sample is representative with respect to taking the bus.\n--------\nC) 70% of UTM students take the bus."
+            },
+            {
+              "zh": "图式 3（样本到样本）：\nP1）观察到的 UTM 学生样本中 70% 坐公交。\nP2）这个样本在“坐不坐公交”上有代表性。\n--------\nC）你明天在校园里遇到的那个学生坐公交的概率是 .70。",
+              "en": "Schema 3:\nP1) 70% of the observed sample of UTM students take the bus.\nP2) The sample is representative with respect to taking the bus.\n--------\nC) The probability is .70 that this student takes the bus."
+            },
+            {
+              "zh": "图式 1（总体到样本）：\nP1）70% 的 UTM 学生坐公交。\nP2）这是一个 UTM 学生。\n--------\nC）这个学生坐公交的概率是 .70。",
+              "en": "Schema 1:\nP1) 70% of UTM students take the bus.\nP2) This is a UTM student.\n--------\nC) The probability is .70 that this student takes the bus."
+            }
+          ],
+          "answer": {
+            "zh": "图式 2、3 都要 P2）代表性这一条：样本得能代表总体；图式 1 不需要，因为它的前提已经是关于整个总体的。",
+            "en": "Schemata 2 and 3 need the representativeness premise; schema 1 already starts from the whole population."
+          }
+        },
+        {
+          "type": "widget",
+          "name": "concept-sorter",
+          "config": {
+            "title": {
+              "zh": "这是哪一种归纳推论？",
+              "en": "Which kind of inductive inference?"
+            },
+            "prompt": {
+              "zh": "按 p.32 的四种分类，给每个推论归类（例子都来自本讲课件）。",
+              "en": "Sort each inference into one of the four kinds on p.32."
+            },
+            "categories": [
+              {
+                "id": "population-to-sample",
+                "label": {
+                  "zh": "总体到样本",
+                  "en": "Population to sample"
+                }
+              },
+              {
+                "id": "sample-to-population",
+                "label": {
+                  "zh": "样本到总体",
+                  "en": "Sample to population"
+                }
+              },
+              {
+                "id": "sample-to-sample",
+                "label": {
+                  "zh": "样本到样本",
+                  "en": "Sample to sample"
+                }
+              },
+              {
+                "id": "best-explanation",
+                "label": {
+                  "zh": "最佳解释推论",
+                  "en": "Inference to the best explanation"
+                }
+              }
+            ],
+            "items": [
+              {
+                "text": {
+                  "en": "Most Swift ticket-buyers know her songs, so Olivia does.",
+                  "zh": "大多数买 Swift 门票的人会唱她的歌，所以 Olivia 也会。"
+                },
+                "answer": "population-to-sample",
+                "why": {
+                  "zh": "从关于整个总体的概括推到其中一个成员（p.32 第 1 种的原例）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Every cactus I watered daily rotted, so cacti rot if watered daily.",
+                  "zh": "我天天浇水的仙人掌都烂了，所以仙人掌天天浇水都会烂。"
+                },
+                "answer": "sample-to-population",
+                "why": {
+                  "zh": "从观察过的仙人掌推到所有仙人掌（p.32 第 2 种的原例）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Every cactus I watered daily rotted, so my new one will.",
+                  "zh": "我天天浇水的仙人掌都烂了，所以我的新仙人掌也会烂。"
+                },
+                "answer": "sample-to-sample",
+                "why": {
+                  "zh": "从观察过的仙人掌推到一棵还没观察的新仙人掌（p.32 第 3 种的原例）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "The pad thai is gone, and a neighbour saw Jess eating some. That Jess ate it explains both facts better than any rival does. So, probably, Jess ate it.",
+                  "zh": "炒河粉不见了，邻居看见 Jess 在吃。“Jess 吃了”比任何对手都更好地解释这两件事。所以很可能是 Jess 吃的。"
+                },
+                "answer": "best-explanation",
+                "why": {
+                  "zh": "从事实推到最能解释它们的假说（p.37）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Every Canadian I've met speaks French; so all Canadians speak French.",
+                  "zh": "我见过的加拿大人都说法语，所以所有加拿大人都说法语。"
+                },
+                "answer": "sample-to-population",
+                "why": {
+                  "zh": "从见过的加拿大人推到所有加拿大人；而且样本没有代表性，是坏推论（p.34）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Every episode of this podcast so far has run over an hour. So next week's episode will run over an hour.",
+                  "zh": "这个播客到现在每一集都超过一小时，所以下周那一集也会。"
+                },
+                "answer": "sample-to-sample",
+                "why": {
+                  "zh": "从已经播出的几集推到下周新的一集（p.33）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "A random survey found that 80% of 300 NHL players started skating before age four, so about 80% of NHL players did.",
+                  "zh": "随机调查的 300 名 NHL 球员中 80% 四岁前开始滑冰，所以大约 80% 的 NHL 球员如此。"
+                },
+                "answer": "sample-to-population",
+                "why": {
+                  "zh": "从随机样本推到整个 NHL 球员总体（p.36）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Almost everyone wearing a Jays cap at the Rogers Centre is a Jays fan. The man next to me is wearing one. So he's a Jays fan.",
+                  "zh": "在 Rogers Centre 戴 Jays 帽子的人几乎都是 Jays 球迷。我旁边这个人戴着一顶，所以他是 Jays 球迷。"
+                },
+                "answer": "population-to-sample",
+                "why": {
+                  "zh": "从关于“戴 Jays 帽子的人”这个总体的概括，推到其中一个人（p.12）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "The tracking page says \"delivered,\" but there's nothing at your door. So the package was stolen.",
+                  "zh": "物流页面显示“已送达”，但门口什么也没有。所以包裹被偷了。"
+                },
+                "answer": "best-explanation",
+                "why": {
+                  "zh": "从事实推到你认为最能解释它们的假说：包裹被偷了（p.39）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Most people in Mississauga drive to work. Sam lives in Mississauga. So Sam drives to work.",
+                  "zh": "Mississauga 的大多数人开车上班。Sam 住在 Mississauga。所以 Sam 开车上班。"
+                },
+                "answer": "population-to-sample",
+                "why": {
+                  "zh": "从关于 Mississauga 人这个总体的概括推到一个成员 Sam（p.15）。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“到现在为止的每一个……所以下一个……”是样本到样本，不是总体到样本：前提说的是观察过的样本，不是整个总体。"
+            },
+            {
+              "zh": "样本到总体、样本到样本永远不可能有效，最多有力度（forceful at best）。"
+            },
+            {
+              "zh": "样本只代表它所来自的总体：NHL 球员的样本推不到所有冰球运动员。"
+            },
+            {
+              "zh": "样本有没有代表性要靠题材知识判断，不是纯逻辑（p.34）。"
+            },
+            {
+              "zh": "只有总体到样本、而且前提用 all 时，推论才是有效的（p.32 标的是 deductive/inductive）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "A survey of 300 NHL players, chosen at random, found that 80% of them started skating before age four. Which conclusion does the survey best support?",
+            "zh": "（课件 p.36 Question）一项调查随机选了 300 名 NHL 球员，发现其中 80% 在四岁前开始滑冰。这项调查最能支持哪个结论？"
+          },
+          "options": [
+            {
+              "en": "About 80% of NHL players started skating before age four",
+              "zh": "大约 80% 的 NHL 球员四岁前开始滑冰"
+            },
+            {
+              "en": "About 80% of hockey players started skating before age four",
+              "zh": "大约 80% 的冰球运动员四岁前开始滑冰"
+            },
+            {
+              "en": "Starting before age four makes a player likelier to reach the NHL",
+              "zh": "四岁前开始滑冰让球员更可能进 NHL"
+            },
+            {
+              "en": "Nothing—300 players is too small a sample to generalize from",
+              "zh": "什么都支持不了：300 人的样本太小，不能概括"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A：样本到总体（图式 2）。样本是从 NHL 球员里随机抽的，它代表的总体就是 NHL 球员（代表性样本要和它“所来自的总体”相似，p.34）。B 错：样本不是从所有冰球运动员里抽的；NHL 球员是顶尖职业球员，在“几岁开始练”这一点上很可能和一般冰球运动员不一样，所以对“所有冰球运动员”没有代表性。C 错：这是因果说法，调查里没有没进 NHL 的人可以比较，无从知道早开始的人是不是更容易进 NHL（第 8 讲专门讲相关与因果）。D 错：300 个随机抽取的球员，没有理由认为它没有代表性，也不是第 10 讲 p.14 那种只有 4 条评价的小样本。",
+            "en": "A: the random sample represents the population it was drawn from, NHL players. B changes the population; C is a causal claim with no comparison group; D: 300 randomly chosen players is not a tiny sample."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：随机抽样（**random sampling**）是让样本有代表性的常用办法；样本越大，抽样误差越小。第 8 讲 p.29 的误差范围（**margin of error**）只管抽样误差，不管样本有没有代表性（那一页注明见第 5 讲）；第 10 讲 p.14 讲小样本波动更大。"
+        }
+      ]
+    },
+    {
+      "id": "s11-inference-to-the-best-explanation",
+      "title": {
+        "zh": "最佳解释推论（IBE）和评价它的三条规则",
+        "en": "Inference to the best explanation (IBE) and the three rules for evaluating it"
+      },
+      "slides": "37-39",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第四种归纳推论：最佳解释推论（**Inference to the Best Explanation, IBE**）。手里有几件事实，找一个能把它们都解释得最好的假说（**hypothesis**：先提出来、还没证实的说法），然后推出这个假说很可能是真的。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.37）",
+            "en": "Course wording (p.37)"
+          },
+          "items": [
+            {
+              "en": "Inference to the Best Explanation: An inference from some facts to the hypothesis that best explains them.",
+              "zh": "最佳解释推论：从一些事实推到最能解释它们的假说的推论。"
+            },
+            {
+              "en": "P1) The pad thai is gone, and a neighbour saw Jess eating some.\nP2) That Jess ate it explains both facts better than any rival does.\n--------\nC) Probably, Jess ate the leftover pad thai.",
+              "zh": "P1）泰式炒河粉不见了，而且邻居看见 Jess 在吃。\nP2）“Jess 吃了”比任何对手解释都更好地解释了这两件事。\n--------\nC）Probably，剩下的泰式炒河粉是 Jess 吃的。"
+            },
+            {
+              "en": "P1 states the evidence (facts to be explained). P2 compares explanations.",
+              "zh": "P1 陈述证据（需要被解释的事实）。P2 比较各种解释。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "IBE 的标准形式分工固定：P1 只摆证据；P2 是一句比较：这个假说比所有对手解释（**rival explanations**）都好。它和第 2 讲的解释（**explanation**）不同：解释是把事实当作已知、说它的原因（第 2 讲 p.12）；IBE 是论证，要证明的结论正是那个假说。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.38）",
+            "en": "Course wording (p.38)"
+          },
+          "items": [
+            {
+              "en": "Three rules for evaluating IBE arguments:\n1. The evidence must be true.\n2. All of the evidence should be considered.\n3. The best rival explanations need to be considered.",
+              "zh": "评价 IBE 论证的三条规则：\n1. 证据必须是真的。\n2. 应该考虑全部证据。\n3. 需要考虑最好的对手解释。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "你发烧、咳嗽，室友上周刚得了流感。最好的解释：你也得了流感。照三条规则检查：体温计准不准（证据真吗）？有没有漏掉别的证据（比如你最近还接触过谁）？最强的对手解释（普通感冒、过敏）排除了吗？",
+          "limit": "医生还能验血拿到更多证据；但 IBE 永远只能推出“很可能”，不能保证。"
+        },
+        {
+          "type": "exam",
+          "items": [
+            {
+              "en": "This is an inference to the best explanation: P1 states the evidence, and P2 says that the hypothesis explains it better than any rival does.",
+              "zh": "这是一个最佳解释推论：P1 陈述证据，P2 说这个假说比任何对手都更好地解释了证据。"
+            },
+            {
+              "en": "To evaluate it, we ask whether the evidence is true, whether all of the evidence has been considered, and whether the best rival explanations have been considered.",
+              "zh": "评价它要问：证据是否为真，是否考虑了全部证据，是否考虑了最好的对手解释。"
+            },
+            {
+              "en": "It is not a good objection that the conclusion is not certain: an inductive argument never guarantees its conclusion.",
+              "zh": "说结论不确定，不算好的反驳：归纳论证本来就不保证结论。"
+            }
+          ],
+          "label": {
+            "zh": "本站整理的答题句（用课件的词，不是课件原话）",
+            "en": "Our answer sentences in the course's terms (not slide quotes)"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“你不能百分之百确定”从来不是对归纳论证的好反驳（p.39 的选项 D）。"
+            },
+            {
+              "zh": "IBE 的 P2 是比较句（better than any rival），重构时别漏掉。"
+            },
+            {
+              "zh": "规则 3 要考虑的是最好的对手解释，不是随便想出来的离奇解释。"
+            },
+            {
+              "zh": "IBE 是论证（结论是假说，要被证明）；第 2 讲的 explanation 不是论证（事实已被接受，只说原因）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Your order's tracking page says \"delivered,\" but there's nothing at your door. You conclude that the package was stolen. Which of these is not a good objection to that inference?",
+            "zh": "（课件 p.39 Question）你订单的物流页面显示“已送达”，但门口什么也没有。你断定包裹被偷了。下面哪一项不是对这个推论的好反驳？"
+          },
+          "options": [
+            {
+              "en": "The tracking page is sometimes wrong about deliveries",
+              "zh": "物流页面有时会把送达状态弄错"
+            },
+            {
+              "en": "You haven't looked at the courier's delivery photo",
+              "zh": "你还没看快递员拍的送达照片"
+            },
+            {
+              "en": "A neighbour may have taken the package in for you",
+              "zh": "可能是邻居帮你把包裹收进去了"
+            },
+            {
+              "en": "You can't be certain that the package was stolen",
+              "zh": "你不能确定包裹是被偷了"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。“被偷了”是一个 IBE：从“显示已送达＋门口没有”推到“被偷了”这个解释。A、B、C 分别对应 p.38 的三条规则：A 质疑证据是不是真的（规则 1：页面可能弄错）；B 指出还有证据没考虑（规则 2：送达照片）；C 提出一个对手解释（规则 3：邻居代收）。D 不是好反驳：IBE 是归纳推论，本来就只推出“很可能”，从不保证确定。拿“不能确定”去反驳，等于反驳一切归纳论证。",
+            "en": "D. A, B and C apply the three rules (true evidence, all the evidence, rival explanations); an inductive inference never claims certainty."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s12-assessing-arguments",
+      "title": {
+        "zh": "评估论证的流程；宁要可靠，不要只有效；本讲总结",
+        "en": "A program for assessment, preferring soundness to validity, and the summary"
+      },
+      "slides": "40-43",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "演绎和归纳的评估怎样合在一起？p.40 给了一个流程图（**A Program for Assessment**）：先重构成标准形式，再问逻辑（有效吗？有力度吗？），最后问事实（前提都真吗？）。下面的树形图把它画了出来。"
+        },
+        {
+          "type": "tree",
+          "root": {
+            "label": "Reconstruct in standard form. 先重构成标准形式",
+            "shape": "node",
+            "children": [
+              {
+                "label": "Valid? 有效吗",
+                "shape": "node",
+                "children": [
+                  {
+                    "label": "All premises true? 前提全真吗",
+                    "shape": "node",
+                    "edge": "Yes",
+                    "children": [
+                      {
+                        "label": "Deductively sound 演绎可靠",
+                        "shape": "leaf",
+                        "edge": "Yes"
+                      },
+                      {
+                        "label": "Valid but unsound 有效但不可靠",
+                        "shape": "leaf",
+                        "edge": "No"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Forceful? 有力度吗",
+                    "shape": "node",
+                    "edge": "No",
+                    "children": [
+                      {
+                        "label": "Say how forceful. Write \"probably\" in the conclusion. 说出有多强，结论里写 probably",
+                        "shape": "node",
+                        "edge": "Yes",
+                        "children": [
+                          {
+                            "label": "All premises true? 前提全真吗",
+                            "shape": "node",
+                            "children": [
+                              {
+                                "label": "Inductively sound 归纳可靠",
+                                "shape": "leaf",
+                                "edge": "Yes"
+                              },
+                              {
+                                "label": "Neither kind of sound 两种都不可靠",
+                                "shape": "leaf",
+                                "edge": "No"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Neither valid nor forceful. Stop. 停",
+                        "shape": "leaf",
+                        "edge": "No"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "caption": {
+            "zh": "p.40 的流程图画成树：从上往下走，每个问题按 Yes / No 分叉。",
+            "en": "The program for assessment on p.40, drawn as a tree."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.40）",
+            "en": "Course wording (p.40)"
+          },
+          "items": [
+            {
+              "en": "Reconstruct in standard form. → Valid? Yes → All premises true? Yes: Deductively sound. No: Valid but unsound.\nValid? No → Forceful? Yes → Say how forceful. Write \"probably\" in the conclusion. → All premises true? Yes: Inductively sound. No: Neither kind of sound.\nForceful? No → Neither valid nor forceful. Stop.",
+              "zh": "（流程图上的原话，按箭头顺序读）先重构成标准形式 → 有效吗？是 → 前提全真吗？是：演绎可靠；否：有效但不可靠。\n有效吗？否 → 有力度吗？是 → 说出有多强，在结论里写 probably → 前提全真吗？是：归纳可靠；否：两种都不可靠。\n有力度吗？否 → 既无效也没有力度，停。"
+            },
+            {
+              "en": "You often can't answer the question about the premises: They can be about facts you'd need to look up, or that only an expert could settle.",
+              "zh": "关于前提真不真的问题，你常常回答不了：它们可能涉及要去查的事实，或者只有专家才能判定的事实。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.41）",
+            "en": "Course wording (p.41)"
+          },
+          "items": [
+            {
+              "en": "If your reconstruction comes out valid but unsound, try a weaker premise before you deliver that verdict.",
+              "zh": "如果你的重构得出“有效但不可靠”，先试试换一个弱一点的前提，再下这个结论。"
+            },
+            {
+              "en": "\"Everyone who buys Swift tickets knows the words to one of her songs\" → valid, deductively unsound argument.",
+              "zh": "“每个买 Swift 门票的人都会唱她的一首歌”→ 有效、但演绎上不可靠的论证。"
+            },
+            {
+              "en": "\"Almost everyone who buys Swift tickets...\" → forceful, inductively sound argument.",
+              "zh": "“几乎每个买 Swift 门票的人……”→ 有力度、归纳可靠的论证。"
+            },
+            {
+              "en": "An inductively sound argument is worth more than a valid, unsound one.",
+              "zh": "一个归纳可靠的论证，比一个有效但不可靠的论证更有价值。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "为什么归纳可靠更值钱？第 4 讲 p.10：论证不可靠，你对它的结论就什么也没学到（If an argument is unsound, you've learned nothing about its conclusion）。归纳可靠的论证至少让结论很可能为真。这也符合第 4 讲 p.6 的宽容原则（**principle of charity**）：选对方可能想表达的最好的论证。"
+        },
+        {
+          "type": "exam",
+          "items": [
+            {
+              "en": "First, the argument is not valid, because its premises could be true while its conclusion is false: for example, ...",
+              "zh": "第一，论证无效，因为前提可能真而结论假：比如……（写出一个这样的情况）。"
+            },
+            {
+              "en": "Second, it is strongly (or only weakly) forceful, because ...; so I write \"probably\" in the conclusion.",
+              "zh": "第二，它力度很强（或很弱），因为……；所以我在结论前写 probably。"
+            },
+            {
+              "en": "Third, its premises are true (or premise 2 is false, or we would need to look it up), so it is (or is not) inductively sound.",
+              "zh": "第三，前提都为真（或 P2 是假的，或要查证才知道），所以它是（或不是）归纳可靠的。"
+            },
+            {
+              "en": "If a valid reconstruction needs a false premise, I try a weaker premise, because an inductively sound argument is worth more than a valid, unsound one.",
+              "zh": "如果有效的重构要用一个假前提，我就换一个弱一点的前提，因为归纳可靠的论证比有效但不可靠的论证更有价值。"
+            }
+          ],
+          "label": {
+            "zh": "本站整理的 Part C 评价句式（用课件的词，不是课件原话）",
+            "en": "Our Part C assessment frame in the course's terms (not slide quotes)"
+          }
+        },
+        {
+          "type": "widget",
+          "name": "concept-sorter",
+          "config": {
+            "title": {
+              "zh": "有效、有力度，还是都不是？",
+              "en": "Valid, forceful, or neither?"
+            },
+            "prompt": {
+              "zh": "用流程图的前两问给本讲的论证分类（只看逻辑，先不管前提真不真）。",
+              "en": "Sort each argument from this lecture by the first two questions of the program: logic only, not the truth of the premises."
+            },
+            "categories": [
+              {
+                "id": "valid",
+                "label": {
+                  "zh": "演绎有效",
+                  "en": "Deductively valid"
+                }
+              },
+              {
+                "id": "forceful",
+                "label": {
+                  "zh": "有归纳力度",
+                  "en": "Inductively forceful"
+                }
+              },
+              {
+                "id": "neither",
+                "label": {
+                  "zh": "既无效也没有力度",
+                  "en": "Neither valid nor forceful"
+                }
+              }
+            ],
+            "items": [
+              {
+                "text": {
+                  "en": "All cacti rot if watered daily. So my new cactus will rot if I water it daily.",
+                  "zh": "所有仙人掌天天浇水都会烂。所以我的新仙人掌天天浇也会烂。"
+                },
+                "answer": "valid",
+                "why": {
+                  "zh": "用 all：前提真时结论不可能假（p.31 表格左上那一格）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Every cactus I've watered daily has rotted. So, probably, all cacti rot if watered daily.",
+                  "zh": "我天天浇过的仙人掌都烂了。所以很可能所有仙人掌天天浇都会烂。"
+                },
+                "answer": "forceful",
+                "why": {
+                  "zh": "个别到一般，永远不可能有效，但 p.31 把它放在“有力度”那一格。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Some people who ate at the new ramen place got food poisoning. So if I eat at the new ramen place, I'll get food poisoning.",
+                  "zh": "有些在新拉面店吃过的人食物中毒了。所以如果我去吃，我会食物中毒。"
+                },
+                "answer": "neither",
+                "why": {
+                  "zh": "some 可能只是几千人里的三个，p.18 说 Not forceful。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Sixteen of the thirty songs on your playlist are by Drake, so the next song on shuffle will be by Drake.",
+                  "zh": "歌单 30 首里 16 首是 Drake 的，所以随机播放的下一首是 Drake 的。"
+                },
+                "answer": "forceful",
+                "why": {
+                  "zh": "16/30 ≈ 0.53，大于 1/2：有力度，但很勉强（p.11）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "If the film wins at TIFF, it'll probably get an Oscar nomination. If it's nominated for an Oscar, it'll probably win an Oscar. So if the film wins at TIFF, it'll probably win an Oscar.",
+                  "zh": "如果电影在 TIFF 获奖，它很可能获得 Oscar 提名。如果获得提名，它很可能赢得 Oscar。所以如果它在 TIFF 获奖，它很可能赢得 Oscar。"
+                },
+                "answer": "neither",
+                "why": {
+                  "zh": "0.55 × 0.55 ≈ 0.30，低于 1/2，p.24 说 Not forceful。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Priya is unlikely to have overslept. Priya's train is unlikely to have been delayed. If neither happened, she made it to her job interview on time. So, probably, she made it on time.",
+                  "zh": "Priya 不太可能睡过头。她的火车不太可能晚点。如果两件都没发生，她就准时赶上了面试。所以她很可能准时赶上了。"
+                },
+                "answer": "neither",
+                "why": {
+                  "zh": "0.6 × 0.6＝0.36，低于 1/2，p.25 说 Not forceful。"
+                }
+              },
+              {
+                "text": {
+                  "en": "Almost all Canadian provinces border the Pacific Ocean. Manitoba is a Canadian province. So Manitoba borders the Pacific.",
+                  "zh": "加拿大几乎所有的省都靠太平洋。Manitoba 是加拿大的一个省。所以 Manitoba 靠太平洋。"
+                },
+                "answer": "forceful",
+                "why": {
+                  "zh": "假如前提都真，结论很可能真；前提是假的只影响可靠性（p.14，本站的答案）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "My bus is late on one morning in ten. When it snows, it's late on four mornings in ten. It's snowing this morning. So my bus will be on time.",
+                  "zh": "公交十个早上有一个迟到；下雪时十个早上有四个迟到。今天在下雪。所以公交会准时。"
+                },
+                "answer": "forceful",
+                "why": {
+                  "zh": "下雪天准时 6/10＝0.6，大于 1/2，力度较弱（p.13，本站的答案）。"
+                }
+              },
+              {
+                "text": {
+                  "en": "If my flight isn't cancelled, I'll be home for Thanksgiving. My flight won't be cancelled. So I'll be home for Thanksgiving.",
+                  "zh": "如果航班不取消，我就能回家过感恩节。航班不会取消。所以我能回家过感恩节。"
+                },
+                "answer": "valid",
+                "why": {
+                  "zh": "这是把 p.22 前提里的 probably 去掉后的论证，就是 modus ponens（第 4 讲 p.34），有效。"
+                }
+              },
+              {
+                "text": {
+                  "en": "We're eating on Queen Street, and almost every restaurant there takes cards. So I won't need cash.",
+                  "zh": "我们去 Queen Street 吃饭，那里几乎每家餐厅都能刷卡。所以我不用带现金。"
+                },
+                "answer": "forceful",
+                "why": {
+                  "zh": "almost every：力度很强；前提也真，所以归纳可靠（p.42，本站的答案）。"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.43 Summary，本讲总结）",
+            "en": "Course wording (p.43, Summary)"
+          },
+          "items": [
+            {
+              "en": "An argument is inductively forceful when it isn't valid, but the conditional probability (degree of rational expectation) of its conclusion given its premises is greater than 1/2.",
+              "zh": "一个论证不是有效的，但给定前提时结论的条件概率（合理预期的程度）大于 1/2，它就有归纳力度。"
+            },
+            {
+              "en": "Appeals to inductive force are indicated by explicit \"probably\"s, quantifiers, and multiple facts that support the conclusion jointly.",
+              "zh": "诉诸归纳力度的标志：明确写出的 probably、量词、合起来支持结论的多个事实。"
+            },
+            {
+              "en": "An inductive inference extrapolates from a sample. Its force depends on how representative the sample is, which is a question about the subject matter.",
+              "zh": "归纳推论从样本往外推。它的力度取决于样本有多大代表性，而这是一个关于题材的问题。"
+            },
+            {
+              "en": "An argument is inductively sound when it's forceful with true premises. Unlike a deductively sound argument, it can have a false conclusion.",
+              "zh": "一个论证有力度并且前提为真，它就是归纳可靠的。和演绎可靠的论证不同，它可以有假的结论。"
+            }
+          ]
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "评估顺序：先逻辑（有效？有力度？），再事实（前提真？）。既无效又没力度就停（Stop），不用再查前提。"
+            },
+            {
+              "zh": "有力度时要“说多强”，并在结论前写 probably（p.40）。"
+            },
+            {
+              "zh": "前提真不真你常常判断不了（要查资料或问专家，p.40）：可以写明“取决于 P2 是否为真”。"
+            },
+            {
+              "zh": "重构出有效但不可靠时，先试弱一点的前提（p.41），不要急着下结论。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "A friend says, \"We're eating on Queen Street, so I won't need cash.\" Almost every restaurant there takes cards, but a few are cash-only. Reconstructed charitably, your friend's argument is:",
+            "zh": "（课件 p.42 Question）朋友说：“我们去 Queen Street 吃饭，所以我不用带现金。”那里几乎每家餐厅都能刷卡，但有几家只收现金。按宽容原则重构，朋友的论证是："
+          },
+          "options": [
+            {
+              "en": "Deductively sound",
+              "zh": "演绎可靠"
+            },
+            {
+              "en": "Valid but unsound",
+              "zh": "有效但不可靠"
+            },
+            {
+              "en": "Inductively sound",
+              "zh": "归纳可靠"
+            },
+            {
+              "en": "Neither valid nor forceful",
+              "zh": "既无效也没有力度"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。朋友没说出口的前提要补上。补成“Queen Street 每家餐厅都能刷卡”，论证有效，但这个前提是假的（有几家只收现金），结果是有效但不可靠（B）。p.41 说：得出有效但不可靠时，先试弱一点的前提。补成“Queen Street 几乎每家餐厅都能刷卡”：前提是真的，论证有力度而且很强，所以归纳可靠。宽容原则要选更好的那个重构，所以是 C。A 错：能让它有效的前提是“每家都能刷卡”，而这个前提是假的，所以得不到演绎可靠。D 错：补上 almost every 之后论证有力度。",
+            "en": "C. With 'every restaurant takes cards' the argument is valid but unsound; the weaker, true premise 'almost every restaurant takes cards' makes it forceful and inductively sound, which charity prefers."
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "把 Queen Street 的论证走一遍流程图（Part C 的写法）",
+            "en": "Running the Queen Street argument through the program"
+          },
+          "steps": [
+            {
+              "zh": "重构（Implicit 标签照第 6 讲 p.11 的写法）：\nP1) We're eating on Queen Street.\nP2) Implicit: Almost every restaurant on Queen Street takes cards.\n--------\nC) Probably, I won't need cash.",
+              "en": "P1) We're eating on Queen Street.\nP2) Implicit: Almost every restaurant on Queen Street takes cards.\n--------\nC) Probably, I won't need cash."
+            },
+            {
+              "zh": "Valid? No：我们可能正好去了那几家只收现金的店。",
+              "en": "Valid? No: we might eat at one of the few cash-only places."
+            },
+            {
+              "zh": "Forceful? Yes，而且很强：几乎每家都能刷卡，需要现金的可能性很小。所以结论前写 Probably。",
+              "en": "Forceful? Yes, strongly: almost every restaurant takes cards."
+            },
+            {
+              "zh": "All premises true? Yes：题目说那里几乎每家都能刷卡，你们也确实去 Queen Street。",
+              "en": "All premises true? Yes, as the question tells us."
+            }
+          ],
+          "answer": {
+            "zh": "归纳可靠（inductively sound），而且力度很强。",
+            "en": "Inductively sound, and strongly forceful."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "后面几讲接着用本讲的概念：第 6 讲 p.33 的复习表把有效 / 有力度、演绎可靠 / 归纳可靠并排对比；第 8 讲 p.5 说因果论证的前提如果只是“几乎总是”或“不太可能”，论证就是归纳的；第 9 讲 p.6 的形式谬误（**formal fallacy**）定义里就有 neither valid nor inductively forceful。"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "en": "An argument is inductively forceful when it isn't deductively valid, but the conditional probability of its conclusion relative to its premises is greater than 1/2.",
+      "zh": "论证不是有效的，但给定前提时结论的条件概率大于 1/2，就有归纳力度。"
+    },
+    {
+      "en": "Validity is all-or-nothing, but force is a matter of degree, and validity is the limiting case, where the conditional probability is 1; say how forceful an argument is.",
+      "zh": "有效全有或全无；力度有程度，有效是条件概率为 1 的极限。要说出论证有多强。"
+    },
+    {
+      "en": "An argument is inductively sound when it's inductively forceful and all of its premises are actually true; unlike a deductively sound argument, it can have a false conclusion.",
+      "zh": "有力度＋前提实际全真＝归纳可靠；和演绎可靠不同，它的结论可能是假的。"
+    },
+    {
+      "en": "Force depends only on the premises: new information makes a new argument, and when forceful arguments conflict, believe the one that uses everything you know.",
+      "zh": "力度只看前提：新信息组成新论证；有力度的论证冲突时，信用上全部已知信息的那一个。"
+    },
+    {
+      "en": "Three indicators of inductive force: quantifiers ('some' means at least one, and perhaps all), probability in the premises, which can combine (0.55 × 0.55 ≈ 0.30; 0.6 × 0.6 = 0.36), and cumulative facts that support the conclusion jointly.",
+      "zh": "三个标志：量词（some＝至少一个、也许全部）；前提里的概率，会叠加（0.55 × 0.55 ≈ 0.30；0.6 × 0.6＝0.36）；合起来支持结论的累积事实。"
+    },
+    {
+      "en": "An inductive inference extrapolates from a sample; its force depends on how representative the sample is, which is a question about the subject matter.",
+      "zh": "归纳推论从样本往外推；力度取决于样本有多大代表性，这要靠题材知识判断。"
+    },
+    {
+      "en": "Evaluate an inference to the best explanation by three rules: the evidence must be true, all of the evidence should be considered, and the best rival explanations need to be considered.",
+      "zh": "评价最佳解释推论的三条规则：证据要真，证据要全，要考虑最好的对手解释。"
+    },
+    {
+      "en": "To assess an argument, reconstruct it, ask whether it is valid or forceful, then whether all its premises are true; if it comes out valid but unsound, try a weaker premise.",
+      "zh": "评估：先重构，再问有效或有力度，最后问前提真不真；得出有效但不可靠时，先试弱一点的前提。"
+    }
+  ],
+  "examFocus": [
+    {
+      "en": "Define inductive force and inductive soundness, and contrast them with validity and deductive soundness.",
+      "zh": "Part B 简答类题：定义加区分；一定写出“大于 1/2”和“结论可以是假的”。",
+      "sectionId": "s04-inductive-force"
+    },
+    {
+      "en": "Decide whether new information or false premises change an argument's force or its soundness.",
+      "zh": "选择题陷阱：新信息不改变原论证的力度；假前提只影响可靠性（p.12–16）。",
+      "sectionId": "s05-force-depends-on-premises"
+    },
+    {
+      "en": "Read quantifiers as the course does, and supply missing quantifiers charitably.",
+      "zh": "some＝至少一个也许全部；补全量词：说话人合理可能想说的最强量词（p.18–21）。",
+      "sectionId": "s06-quantifiers"
+    },
+    {
+      "en": "Work out how probabilities in the premises combine and say whether the argument is forceful.",
+      "zh": "会算也会解释：单个可能不等于合起来可能（p.24–26）。",
+      "sectionId": "s07-probability-in-the-premises"
+    },
+    {
+      "en": "Classify an inference by kind, and say whether it can be valid.",
+      "zh": "看前提说的是整个总体还是观察过的样本；样本类推论最多有力度（p.32–36）。",
+      "sectionId": "s10-kinds-of-inductive-inference"
+    },
+    {
+      "en": "Evaluate an IBE with the three rules, and recognise that 'you can't be certain' is not a good objection.",
+      "zh": "三条规则对应三类好反驳（p.38–39）。",
+      "sectionId": "s11-inference-to-the-best-explanation"
+    },
+    {
+      "en": "Run an argument through the program for assessment, and prefer an inductively sound reconstruction to a valid, unsound one.",
+      "zh": "Part C 评价的骨架：valid? forceful? premises true?（p.40–42）。",
+      "sectionId": "s12-assessing-arguments"
+    }
+  ]
+}

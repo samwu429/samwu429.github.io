@@ -1,0 +1,2495 @@
+{
+  "id": "final04",
+  "kind": "final",
+  "number": 4,
+  "title": {
+    "en": "Lecture 4: Deductive Validity",
+    "zh": "第 4 讲 演绎有效性"
+  },
+  "sources": [
+    {
+      "file": "2026C_PHL239_4_Deduction.pdf",
+      "pages": 45
+    }
+  ],
+  "estimatedMinutes": 40,
+  "oneLiner": {
+    "zh": "第 4 讲开始“评价论证”：先用宽容原则把论证重构成最好的版本，再问两件事——结论跟得上吗（有效性）？前提是真的吗？两样都过关，论证就是可靠的。中间还教了条件句（if…then、unless、only if）、四种有效形式，以及怎样用反例证明一个论证无效。",
+    "en": "Lecture 4 starts assessing arguments: reconstruct charitably, then ask whether the conclusion follows (validity) and whether the premises are true (a valid argument with true premises is sound); it also teaches conditionals, four valid forms and refutation by counterexample."
+  },
+  "outcomes": [
+    {
+      "en": "Apply the principle of charity, and its limit, when you reconstruct an argument.",
+      "zh": "重构论证时会用宽容原则，也知道它的界限在哪里。"
+    },
+    {
+      "en": "Define deductive validity and deductive soundness in the course's words, and say what follows when an argument fails.",
+      "zh": "能用课程原话定义演绎有效和演绎可靠，并说出论证失败时能推出什么、推不出什么。"
+    },
+    {
+      "en": "Rewrite 'unless' and 'only if' sentences as 'if… then…' conditionals and name the antecedent and the consequent.",
+      "zh": "能把 unless、only if 句子改写成 if…then 条件句，并指出前件和后件。"
+    },
+    {
+      "en": "Judge validity by supposing the premises true, recognize the four valid forms, and show invalidity with a counterexample.",
+      "zh": "会用“假设前提全真”判断有效性，认得四种有效形式，会用反例证明无效。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01-assessing-arguments",
+      "title": {
+        "zh": "第 4 讲做什么：评价论证的两个问题",
+        "en": "What Lecture 4 does: the two questions of assessment"
+      },
+      "slides": "1-3",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "来源：第 4 讲课件 p.1–3（2026 年 9 月 29 日）。前几讲学的是认出论证（**argument**），并把它写成标准形式（**standard form**）。第 4 讲开始第三件事：评价论证（**assessing arguments**），也就是判断这个论证好不好。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "页码说明：本单元每个 p.N 和每节标的课件页码，都是幻灯片右下角印的页码。没印页码的页（课堂题 Question 页和少数几页）取前后两页之间的那个号，比如 p.7 和 p.9 之间的 Question 就是 p.8；分节标题页没有页码，引用时写它后面第一张内容页的页码。所以 PDF 阅读器里的页数会大一些，例如印着 25 的 Deductive Validity 是 PDF 第 30 页。另外，本讲的 RAT 在课件里只有一张分节标题页，没有印题目；选择题练习就是 15 道课堂题，本单元全部做成了小测验。"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "argument",
+              "zh": "论证",
+              "hint": "一组命题，其中一个（结论）被表述为由其他命题（前提）支持（第 2 讲 p.8）。"
+            },
+            {
+              "en": "premise / conclusion",
+              "zh": "前提 / 结论",
+              "hint": "前提是当理由的那几句话；结论是论证想让你接受的那句话。"
+            },
+            {
+              "en": "inference bar",
+              "zh": "推理线",
+              "hint": "标准形式里最后一个前提和结论之间的那条横线（第 2 讲 p.19）；本站写成一行 --------。"
+            },
+            {
+              "en": "validity",
+              "zh": "有效性",
+              "hint": "假如前提都是真的，结论就必须是真的；不看前提实际上真不真。"
+            },
+            {
+              "en": "soundness",
+              "zh": "可靠性",
+              "hint": "有效，而且前提都是真的；可靠论证的结论一定真。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.3）",
+            "en": "Course wording (p.3)"
+          },
+          "items": [
+            {
+              "en": "Today, we start assessing arguments. Once an argument is charitably reconstructed, we ask two questions about it.",
+              "zh": "今天开始评价论证。论证被宽容地（charitably）重构好以后，我们问它两个问题。"
+            },
+            {
+              "en": "Does the conclusion follow? If the premises were true, would the conclusion have to be true? This is validity, and it doesn't depend on whether the premises are actually true.",
+              "zh": "结论跟得上吗？假如前提都是真的，结论是不是必须是真的？这就是有效性（validity），它不取决于前提实际上真不真。"
+            },
+            {
+              "en": "Are the premises true? A valid argument with true premises is sound, and its conclusion must be true.",
+              "zh": "前提是真的吗？前提都真的有效论证就是可靠的（sound），它的结论一定是真的。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "把论证想成手机导航。第一个问题（有效性）问的是：路线规划本身对不对——只要起点输对了，就一定能到目的地。第二个问题问的是：你输入的起点是不是你真正站的地方。两样都对（可靠），就一定到对的地方；路线对但起点输错了，导航照样“正确地”把你带到错的地方。",
+          "limit": "现实里的导航还会遇到堵车、封路；有效性只是一句纯粹的“如果前提都真，结论就必然真”，只管前提和结论之间的联系。"
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "评价一个论证的顺序（p.3、p.9）",
+            "en": "The order of assessment (pp.3, 9)"
+          },
+          "items": [
+            {
+              "en": "Reconstruct the argument charitably, in standard form.",
+              "zh": "先宽容地重构，写成标准形式。"
+            },
+            {
+              "en": "Does the conclusion follow? Is it valid? Logic answers this.",
+              "zh": "结论跟得上吗？也就是有效吗（validity）？由逻辑（logic）回答。"
+            },
+            {
+              "en": "Are the premises true? Epistemology answers this.",
+              "zh": "前提是真的吗？由认识论（epistemology）回答。"
+            },
+            {
+              "en": "A valid argument with true premises is sound, and its conclusion must be true.",
+              "zh": "有效 + 前提全真 = 可靠（sound）：结论一定真。"
+            }
+          ]
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "有效（valid）不等于真（true）：有效性只看前提和结论之间的联系，前提可以是假的（p.3：it doesn't depend on whether the premises are actually true）。",
+              "en": "Valid does not mean true."
+            },
+            {
+              "zh": "先重构，再评价：没把论证宽容地重构好就去评价，评价的可能是一个对方根本没说过的论证。",
+              "en": "Reconstruct charitably before you evaluate."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "In Lecture 4, which question asks about validity?",
+            "zh": "（本站自编）在第 4 讲里，哪个问题问的是有效性？"
+          },
+          "options": [
+            {
+              "en": "Are the premises true?",
+              "zh": "前提是真的吗？"
+            },
+            {
+              "en": "If the premises were true, would the conclusion have to be true?",
+              "zh": "假如前提都真，结论是否必须真？"
+            },
+            {
+              "en": "Did the arguer state every premise out loud?",
+              "zh": "论证者是不是把每个前提都说出来了？"
+            },
+            {
+              "en": "Do most people accept the conclusion?",
+              "zh": "大多数人接受这个结论吗？"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "B 是 p.3 对有效性的说法：假如前提都真，结论是不是必须真。A 问的是前提真不真，那是评价的第二个问题（可靠性 soundness 要用到它）。C 不是有效性问题：重构时本来就可以补上对方没说出口的前提（p.4）。D 和有效性无关：有效性看前提和结论的联系，不看有多少人相信。",
+            "en": "Validity asks whether the conclusion would have to be true if the premises were true."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02-principle-of-charity",
+      "title": {
+        "zh": "重构与宽容原则：选对方可能想表达的最好版本",
+        "en": "Reconstruction and the principle of charity"
+      },
+      "slides": "4-8",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "重构（**reconstruct**）一个论证，不是照抄原话，而是要解释它。p.4 说重构有两项任务：一是澄清（**clarify**）对方实际说了什么；二是补充（**supplement**），把没说出来、但对方默认的部分写明。能有好几种重构时选哪一个？p.6 的宽容原则（**principle of charity**）回答这个问题。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.4–5）",
+            "en": "Course wording (pp.4-5)"
+          },
+          "items": [
+            {
+              "en": "Reconstructing an argument involves two tasks: Clarify what the arguer actually said. Supplement it, making explicit what was left implicit.",
+              "zh": "重构论证包括两项任务：澄清论证者实际说了什么；补充它，把隐含的部分明确写出来。"
+            },
+            {
+              "en": "Your reconstruction doesn't have to use the arguer's sentences, and it may contain premises the arguer never uttered.",
+              "zh": "你的重构不必用论证者的原句，而且可以包含论证者从没说出口的前提。"
+            },
+            {
+              "en": "Facts about the context are part of your evidence for what the argument is.",
+              "zh": "语境（context）中的事实，是你判断“这个论证到底是什么”的证据之一。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.4 的例子：表亲在科技行业工作",
+            "en": "p.4: my cousin works in tech"
+          },
+          "steps": [
+            {
+              "zh": "原话：My cousin works in tech, so I bet they can fix my laptop.（我表亲在科技行业工作，所以我打赌他们能修好我的笔记本。）"
+            },
+            {
+              "zh": "澄清：works in tech（在科技行业）太宽，要缩小成 works in IT support（做 IT 支持）。"
+            },
+            {
+              "zh": "补充：加上一个没说出口的前提：People in IT support can fix laptops.（做 IT 支持的人会修笔记本。）"
+            },
+            {
+              "zh": "写成标准形式（这是本站的写法；隐含前提像第 6 讲 p.11、第 9 讲 p.13 那样标 Implicit）：",
+              "en": "P1) My cousin works in IT support.\nP2) Implicit: People in IT support can fix laptops.\n--------\nC) My cousin can fix my laptop."
+            }
+          ],
+          "answer": {
+            "zh": "两项任务都用上了：澄清（tech → IT support）和补充（P2）。P2 是对方从没说出口的前提，这正是 p.4 说的两个后果之一。",
+            "en": "Both tasks are needed: clarify 'tech' as 'IT support', and supply the unstated premise."
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.5：同一句话，在两个城市是两个论证",
+            "en": "p.5: the same words, two different arguments"
+          },
+          "steps": [
+            {
+              "zh": "原话：It's 30 degrees out, so let's go to the beach.（外面 30 度，我们去海滩吧。）"
+            },
+            {
+              "zh": "在 Mississauga 说：合理（Sensible）。说话人指的是摄氏 30 度（30 degrees Celsius）。"
+            },
+            {
+              "zh": "在 Buffalo 说：让人困惑（Puzzling）。说话人指的是华氏 30 度（30 degrees Fahrenheit）。"
+            },
+            {
+              "zh": "结论：字一样，论证却不一样。语境里的事实（在哪儿说的）是你判断论证内容的证据。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：Buffalo 是美国的城市，美国日常用华氏度；30°F 约等于 −1°C，所以在那儿说“30 度了，去海滩吧”让人困惑。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.6）",
+            "en": "Course wording (p.6)"
+          },
+          "items": [
+            {
+              "en": "The Principle of Charity: When more than one reconstruction is available, choose the one that represents the argument as the best argument the arguer could plausibly have intended.",
+              "zh": "宽容原则：当有不止一种重构可选时，选那个把论证表现为“论证者可能想表达的最好的论证”的版本。"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": {
+            "zh": "p.6：为什么不挑更弱、更好驳倒的版本？",
+            "en": "p.6: why not take the weaker version?"
+          },
+          "items": [
+            {
+              "en": "Refuting a bad argument for a claim doesn't help you evaluate the claim.",
+              "zh": "驳倒一个烂论证，不能帮你判断它的结论对不对。例：有人说“对手队徽很丑，所以 Jays 今晚会赢”——驳倒这句话，你还是不知道该押哪队。"
+            },
+            {
+              "en": "We expect others to evaluate our arguments charitably. Be consistent.",
+              "zh": "我们希望别人宽容地评价我们的论证，所以自己对别人也要一样（一致）。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "微信里同学说：“明天别带伞了，天气预报说晴。”你不会故意理解成“他认为天气预报永远准”再去怼他，而会按最合理的意思理解：“预报说晴，所以明天很可能不下雨，不用带伞。”这就是宽容原则：按对方最可能想表达的最好版本来理解。",
+          "limit": "宽容不是替他把论证改好：他根本没想到的理由，你不能硬塞进去（见下面 p.7 的界限）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.7）",
+            "en": "Course wording (p.7)"
+          },
+          "items": [
+            {
+              "en": "Charity has limits: In reconstruction, don't go beyond what you can reasonably expect the arguer to have had in mind. Past that point, you're making your own argument rather than interpreting theirs.",
+              "zh": "宽容有界限：重构时，不要超出你能合理预期论证者心里想到的东西。超过这一点，你就是在造你自己的论证，而不是解释他的论证。"
+            },
+            {
+              "en": "If your question is 'How well did this person argue?,' stay within this limit.",
+              "zh": "如果你的问题是“这个人论证得怎么样？”，就待在这个界限之内。"
+            },
+            {
+              "en": "If your question is 'Is the conclusion true?,' you can change the argument, but say that's what you're doing.",
+              "zh": "如果你的问题是“结论是真的吗？”，你可以改动论证，但要说明你在这么做。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Don't do the reading. Nothing from it was on last year's exam.\"\nWhich premise does charity require you to add?",
+            "zh": "（课件 p.8 课堂题）“别读阅读材料了。去年的考试一点都没考它。”宽容原则要求你补上哪个前提？"
+          },
+          "options": [
+            {
+              "en": "Last year's exam was easy",
+              "zh": "去年的考试很简单"
+            },
+            {
+              "en": "This year's exam covers the same material as last year's",
+              "zh": "今年的考试和去年考的内容一样"
+            },
+            {
+              "en": "The reading is short",
+              "zh": "阅读材料很短"
+            },
+            {
+              "en": "Nothing—the argument is already valid",
+              "zh": "什么都不用补——论证已经有效了"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。前提说的是“去年的考试”，结论说的是“现在别读”，中间缺一座桥：今年考的和去年一样。补上 B，前提才连得上结论，这也是对方最可能心里想着的前提。A 和 C 连不上：考试简单、材料短，都推不出“今年不考它”（材料短反而像是该读的理由）。D 错：只有原来那个前提时，完全可能“去年没考、今年却考”，所以论证还不有效。（本站补充：要从“今年不考”推出“别读”，严格说还默认了“只需要读考试会考的内容”；但选项里能连起前提和结论的只有 B。）",
+            "en": "B bridges last year's exam and this year's, and it is what the arguer most plausibly had in mind. A and C don't connect the premise to the conclusion; without B the argument is not valid, so D is wrong."
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Reconstruct this argument in standard form, using the principle of charity, and then evaluate it: \"My cousin works in tech, so I bet they can fix my laptop.\" (Lecture 4, p.4)",
+            "zh": "用宽容原则把这个论证写成标准形式（补出隐含前提），再评价它：“我表亲在科技行业工作，所以我打赌他们能修好我的笔记本。”"
+          },
+          "answer": {
+            "en": "P1) My cousin works in IT support.\nP2) Implicit: People in IT support can fix laptops.\n--------\nC) My cousin can fix my laptop.\nReconstruction has two tasks: I clarified 'works in tech' by narrowing it to 'works in IT support', and I supplemented the argument with the unstated premise P2. By the principle of charity, this is the best argument the arguer could plausibly have intended, and it does not go beyond what they could reasonably have had in mind. The argument is valid: if P1 and P2 were true, the conclusion would have to be true (its form is x is an F; all F are G; so x is a G). But P2 is doubtful: as a claim about everyone in IT support it is probably false, since some IT support staff only handle software or accounts. So, as reconstructed, the argument is valid but probably unsound, and an unsound argument tells us nothing about its conclusion: my cousin may still be able to fix my laptop. Following Lecture 5, p.41, I would try a weaker premise before giving that verdict: with 'Almost everyone in IT support can fix laptops', the argument is no longer valid but it is inductively forceful, so the conclusion becomes 'Probably, my cousin can fix my laptop', which fits 'I bet'. If P1 and this weaker P2 are true, the argument is inductively sound (Lecture 5, p.40).",
+            "zh": "得分点：① 标准形式：P1)、P2)、C) 一行一个，最后一个前提和结论之间画横线（本站写成 --------），隐含前提标 Implicit；② 说出重构的两项任务：澄清（tech → IT support）+ 补充（P2），这就是 p.4 的两项任务；选这个版本是宽容原则（p.6），也没超出对方合理可能想到的（p.7）；③ 评价逻辑：形式是 x is an F; All F are G; so x is a G，有效（p.33）；④ 评价前提：P2 读成“所有做 IT 支持的人”多半是假的（“多半”是本站的判断）→ 有效但多半不可靠；⑤ 不可靠不等于结论假（p.10）。加分：第 5 讲 p.41 的 Prefer Soundness to Validity——先试较弱的前提（Almost everyone…），论证不再有效，但有归纳力度（inductive force），结论写成 Probably…，也更符合“I bet”；P1 和这个较弱的 P2 都真的话，判语就是 Inductively sound（第 5 讲 p.40）。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "宽容不等于替对方编一个更好的论证：超出“对方合理可能想到的”，就是你自己的论证了（p.7）。",
+              "en": "Charity stops at what the arguer could reasonably have had in mind."
+            },
+            {
+              "zh": "重构可以不用原句，也可以加对方没说出口的前提（p.4）；这不算歪曲，反而是该做的。",
+              "en": "A reconstruction may use new sentences and unstated premises."
+            },
+            {
+              "zh": "反过来，故意挑弱的版本去驳，就接近稻草人（**straw man**，第 9 讲 p.30：攻击一个比对方真实立场更弱的立场）。考试问 charity，就答“选对方可能想表达的最好版本”。",
+              "en": "Picking the weakest version to attack is close to a straw man."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03-deductive-soundness",
+      "title": {
+        "zh": "演绎可靠：有效 + 前提全真",
+        "en": "Deductive soundness: valid with all premises true"
+      },
+      "slides": "9",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "评价论证的第二个问题是“前提真不真”。把两个问题合起来，就得到演绎可靠（**deductive soundness**）。一句话：可靠 = 有效（**valid**）+ 所有前提都真，两个条件缺一个都不行。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.9）",
+            "en": "Course wording (p.9)"
+          },
+          "items": [
+            {
+              "en": "Deductive Soundness: An argument is deductively sound when (i) all of its premises are true and (ii) it's logically valid (the premises guarantee the conclusion). Otherwise it's deductively unsound.",
+              "zh": "演绎可靠：满足两个条件时，论证是演绎可靠的：（i）它的所有前提都是真的；（ii）它在逻辑上有效（前提保证结论）。否则，它就是演绎不可靠的。"
+            },
+            {
+              "en": "A sound argument's conclusion must be true. There's no such thing as a sound argument with a false conclusion.",
+              "zh": "可靠论证的结论必定是真的。不存在结论为假的可靠论证。"
+            },
+            {
+              "en": "Assessment therefore has steps. Are the premises true? Epistemology answers this. Is it valid? Logic answers this.",
+              "zh": "所以评价分步骤。前提真吗？由认识论（epistemology）回答。有效吗？由逻辑（logic）回答。"
+            },
+            {
+              "en": "There can't be sound arguments on both sides of an issue.",
+              "zh": "一个问题的正反两方，不可能都有可靠的论证。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "deductively sound",
+              "zh": "演绎可靠",
+              "hint": "所有前提都真 + 有效；结论一定真。"
+            },
+            {
+              "en": "deductively unsound",
+              "zh": "演绎不可靠",
+              "hint": "至少一个前提是假的，或者论证无效（或两样都有）。"
+            },
+            {
+              "en": "epistemology",
+              "zh": "认识论",
+              "hint": "研究“我们怎么知道什么是真的”；这里负责判断前提真不真。"
+            },
+            {
+              "en": "logic",
+              "zh": "逻辑",
+              "hint": "研究“结论是否跟得上前提”；这里负责判断有效性。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：① all：只要有一个前提是假的，就不可靠，哪怕别的前提都真；② logically valid：前提“保证”结论，p.25 会正式定义；③ 为什么正反两方不可能都可靠？可靠论证的结论一定真，而正方和反方的结论互相矛盾，不可能同时为真，所以最多只有一方的论证可靠。"
+        },
+        {
+          "type": "analogy",
+          "zh": "可靠论证像“食材全新鲜 + 菜谱正确”：食材（前提）都是好的，做法（推理）又对，做出来的菜（结论）就一定没问题。只要有一样食材坏了，或者菜谱本身有错，就不能保证菜没问题。",
+          "limit": "菜做坏了不一定能吃出来，菜做好了也可能靠运气；可靠论证没有运气成分：前提真 + 有效，结论就“必须”真。另外，不可靠的论证结论也不一定假（见下一节）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "所有前提都真？ All premises true?",
+            "有效？ Valid?",
+            "结果 Verdict"
+          ],
+          "rows": [
+            [
+              "是 Yes",
+              "是 Yes",
+              "演绎可靠 Deductively sound：结论一定真"
+            ],
+            [
+              "否 No（至少一个假）",
+              "是 Yes",
+              "演绎不可靠 Deductively unsound（第 5 讲 p.40：Valid but unsound）"
+            ],
+            [
+              "是 Yes",
+              "否 No",
+              "演绎不可靠 Deductively unsound（第 5 讲 p.40：有归纳力度 → Inductively sound；没有 → Neither valid nor forceful）"
+            ],
+            [
+              "否 No",
+              "否 No",
+              "演绎不可靠 Deductively unsound（第 5 讲 p.40：有归纳力度 → Neither kind of sound；没有 → Neither valid nor forceful）"
+            ]
+          ],
+          "caption": {
+            "zh": "演绎可靠要两个条件同时满足（p.9）；其余三种都是演绎不可靠。括号里是第 5 讲 p.40 评价程序的判语，期末下结论用那五个词。",
+            "en": "Deductive soundness needs both conditions (p.9); the brackets give the Lecture 5, p.40 verdicts."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "前提全真还不够：前提全真但无效，照样不是演绎可靠（p.24 的 Argument B 每句话都真，却无效）。这样的论证如果有归纳力度，第 5 讲叫它归纳可靠（**inductively sound**，第 5 讲 p.4）。",
+              "en": "True premises are not enough for deductive soundness: the argument must also be valid."
+            },
+            {
+              "zh": "有效也不够：有效但有一个前提假，就不可靠（p.24 的 Argument A）。",
+              "en": "Validity is not enough: every premise must also be true."
+            },
+            {
+              "zh": "可靠论证的结论“必须”真；有效论证的结论可以是假的（只要有前提假）。别把两者说反。",
+              "en": "A sound argument's conclusion must be true; a valid one's need not be."
+            },
+            {
+              "zh": "第 5 讲还有归纳可靠（**inductive soundness**，第 5 讲 p.4），那种论证的结论可能是假的；第 4 讲说的 soundness 都是演绎的。",
+              "en": "Lecture 5's inductive soundness is different: its conclusion may be false."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which statement about deductive soundness is correct?",
+            "zh": "（本站自编）关于演绎可靠，哪句话是对的？"
+          },
+          "options": [
+            {
+              "en": "A sound argument can have a false conclusion.",
+              "zh": "可靠论证的结论可以是假的。"
+            },
+            {
+              "en": "Any argument whose premises are all true is sound.",
+              "zh": "只要前提都真，论证就是可靠的。"
+            },
+            {
+              "en": "There can be sound arguments on both sides of an issue.",
+              "zh": "一个问题的正反两方都可以有可靠论证。"
+            },
+            {
+              "en": "A sound argument's conclusion must be true.",
+              "zh": "可靠论证的结论一定是真的。"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "D 是 p.9 原话。A 正好反了：不存在结论为假的可靠论证。B 少了一个条件：还必须有效（p.24 的 Argument B 前提都真，却无效，所以不是演绎可靠）。C 错：p.9 说正反两方不可能都有可靠论证，因为两个互相矛盾的结论不能同时为真。",
+            "en": "Sound = valid + all premises true, so its conclusion must be true."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s04-what-follows-when-an-argument-fails",
+      "title": {
+        "zh": "论证失败时能推出什么（三道课堂题）",
+        "en": "What follows when an argument fails"
+      },
+      "slides": "10-13",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "如果一个论证不可靠（**unsound**），关于它的结论你能推出什么？p.10 的回答很“冷”：什么都推不出。这一页加上后面三道课堂题（p.11–13）是选择题里最容易混的地方，一定要分清。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.10）",
+            "en": "Course wording (p.10)"
+          },
+          "items": [
+            {
+              "en": "If an argument is unsound, you've learned nothing about its conclusion.",
+              "zh": "如果一个论证不可靠，你对它的结论一无所知。"
+            },
+            {
+              "en": "If you know the conclusion is false, you know the argument is unsound. If you also know it's valid, you know at least one premise is false (though not which).",
+              "zh": "如果你知道结论是假的，你就知道论证不可靠。如果你还知道它有效，你就知道至少有一个前提是假的（但不知道是哪一个）。"
+            },
+            {
+              "en": "If you know the conclusion is false and the argument is invalid, you know nothing about the premises.",
+              "zh": "如果你知道结论是假的、而论证无效，你对前提一无所知。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.10 的例子：丑队徽",
+            "en": "p.10: the ugly logo"
+          },
+          "steps": [
+            {
+              "zh": "论证：The other team has an ugly logo, so the Jays will win.（对手队徽很丑，所以 Jays 会赢。）"
+            },
+            {
+              "zh": "这是个烂论证：队徽丑不丑，和比赛输赢没关系。"
+            },
+            {
+              "zh": "但它烂，不代表 Jays 会输。p.10：它既不给你理由期待 Jays 赢，也不给你理由期待 Jays 输（no reason at all to expect the Jays to win or to lose）。"
+            }
+          ],
+          "answer": {
+            "zh": "论证失败 → 结论“没被证明”，不是“被证明是假的”。",
+            "en": "A failed argument leaves its conclusion open; it does not show that it is false."
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            "你知道的 What you know",
+            "能推出 What follows",
+            "为什么 Why"
+          ],
+          "rows": [
+            [
+              "论证不可靠 Unsound",
+              "关于结论：什么都推不出 Nothing about the conclusion",
+              "结论可能真，也可能假（p.10）"
+            ],
+            [
+              "结论假 Conclusion false",
+              "论证不是演绎可靠的 The argument is deductively unsound",
+              "演绎可靠论证的结论必定真（p.9）；第 5 讲 p.4：归纳可靠的论证，结论可以是假的"
+            ],
+            [
+              "结论假 + 有效 Conclusion false + valid",
+              "至少一个前提假，但不知道是哪个 At least one premise is false",
+              "有效论证不可能“前提全真、结论假”（p.26）"
+            ],
+            [
+              "结论假 + 无效 Conclusion false + invalid",
+              "关于前提：什么都推不出 Nothing about the premises",
+              "无效 = 前提全真、结论假是可能的（p.25 定义的反面），所以结论假时，前提真假都有可能"
+            ]
+          ],
+          "caption": {
+            "zh": "只有“有效 + 结论假”能推出“至少一个前提假”。",
+            "en": "Only 'valid + false conclusion' tells you that at least one premise is false."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "把有效论证想成一台“保真机”：放进去的前提全是真的，出来的结论就一定是真的。现在出来的结论是假的，说明放进去的东西里至少有一个是假的——但机器不会告诉你是哪一个。无效的机器本来就不保真：出来的是假的，你没法倒推放进去的是什么。",
+          "limit": "“机器”只是比喻：有效性不是一个先后发生的过程，而是前提和结论之间的一种关系。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Councillor Lee shows that Councillor Park's argument that the new LRT will reduce traffic is invalid and has false premises.\nWhat follows about Councillor Park's conclusion?",
+            "zh": "（课件 p.11 课堂题）Lee 议员证明了：Park 议员“新的轻轨（LRT）会减少交通拥堵”的论证无效，而且前提是假的。关于 Park 的结论，能推出什么？"
+          },
+          "options": [
+            {
+              "en": "It's false—the LRT won't reduce traffic",
+              "zh": "结论是假的——轻轨不会减少拥堵"
+            },
+            {
+              "en": "It's probably false",
+              "zh": "结论大概是假的"
+            },
+            {
+              "en": "Nothing at all",
+              "zh": "什么都推不出"
+            },
+            {
+              "en": "It's true, but for other reasons",
+              "zh": "结论是真的，只是理由不同"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。无效又有假前提，论证当然不可靠；p.10：论证不可靠，你对它的结论一无所知。A 是最常见的陷阱：论证烂不等于结论假，轻轨照样可能减少拥堵。B 也错：烂论证连“大概”的方向都不给（像丑队徽的例子，既不支持赢，也不支持输）。D 也没有根据：我们同样不知道结论是真的。",
+            "en": "An unsound argument tells you nothing about its conclusion: it may be true or false."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "An argument is valid, and its conclusion is false.\nWhat follows about its premises?",
+            "zh": "（课件 p.12 课堂题）一个论证有效，而且它的结论是假的。关于它的前提，能推出什么？"
+          },
+          "options": [
+            {
+              "en": "They're all false",
+              "zh": "前提全都是假的"
+            },
+            {
+              "en": "At least one is false",
+              "zh": "至少有一个是假的"
+            },
+            {
+              "en": "Nothing follows",
+              "zh": "什么都推不出"
+            },
+            {
+              "en": "They're all true",
+              "zh": "前提全都是真的"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B（p.10 原话：at least one premise is false, though not which）。有效 = 不可能前提全真而结论假；现在结论假，前提就不可能全真，所以至少一个假。A 说过头了：p.26 的表里，有效论证可以“有的前提真、有的假，结论假”。C 错：这里确实能推出东西。D 正好是有效性排除的那一种（前提全真 + 结论假）。",
+            "en": "A valid argument can't have all true premises and a false conclusion, so at least one premise is false, though not necessarily all of them."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "An argument is invalid, and its conclusion is false.\nWhat follows about its premises?",
+            "zh": "（课件 p.13 课堂题）一个论证无效，而且它的结论是假的。关于它的前提，能推出什么？"
+          },
+          "options": [
+            {
+              "en": "They're all false",
+              "zh": "前提全都是假的"
+            },
+            {
+              "en": "At least one is false",
+              "zh": "至少有一个是假的"
+            },
+            {
+              "en": "Nothing follows",
+              "zh": "什么都推不出"
+            },
+            {
+              "en": "They're all true",
+              "zh": "前提全都是真的"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C（p.10：结论假 + 无效 → 对前提一无所知）。无效论证的前提和结论之间没有“保真”的联系，所以结论假时，前提可能全真、可能全假、也可能有真有假。例：p.36 的 All cats are mammals（真）、Clifford is a mammal（真），所以 Clifford is a cat（假）——前提全真、结论假、论证无效。所以 A、B、D 都推不出。和上一题对比：只差 valid / invalid 一个词，答案就从 B 变成 C。",
+            "en": "With an invalid argument, a false conclusion fits any truth-values of the premises, so nothing follows."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "论证烂 ≠ 结论假（p.10；p.11 的课堂题专门考这一点）。",
+              "en": "A bad argument does not make its conclusion false."
+            },
+            {
+              "zh": "“有效 + 结论假”只能推出“至少一个前提假”：推不出“全部假”，也推不出“是哪一个”。",
+              "en": "Valid + false conclusion: at least one premise is false, not all, and not which."
+            },
+            {
+              "zh": "“无效 + 结论假”什么都推不出；别把上一条套到无效论证上。",
+              "en": "Invalid + false conclusion: nothing follows about the premises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s05-truth-value",
+      "title": {
+        "zh": "真值：每个命题恰好一个；真不等于相信",
+        "en": "Truth-value: exactly one per proposition; truth isn't belief"
+      },
+      "slides": "14-16",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "有效性的定义里全是“真”和“假”，所以 p.14 先说清楚“真”是什么意思。命题（**proposition**：一个陈述句在某个场合表达的事实内容，第 2 讲 p.6）都有一个真值（**truth-value**）：要么真，要么假。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.14）",
+            "en": "Course wording (p.14)"
+          },
+          "items": [
+            {
+              "en": "Truth-Value: The truth or falsity of a proposition. Every proposition has exactly one.",
+              "zh": "真值：一个命题的真或假。每个命题恰好有一个真值。"
+            },
+            {
+              "en": "The logician's use of 'true' isn't mysterious. To say 'It is true that the CN Tower is in Toronto' is to say no more than 'The CN Tower is in Toronto.'",
+              "zh": "逻辑学家说的“真”并不神秘：说“CN Tower 在多伦多是真的”，和说“CN Tower 在多伦多”是一回事，没有多说什么。"
+            },
+            {
+              "en": "Truth isn't belief. If Sam says 'That's true' or 'That's true for me,' that shows what Sam believes. Whether the CN Tower is in Toronto doesn't depend on Sam.",
+              "zh": "真不等于相信。Sam 说“那是真的”或“那对我来说是真的”，只说明 Sam 相信什么。CN Tower 在不在多伦多，不取决于 Sam。"
+            },
+            {
+              "en": "The word is still useful: It lets you assert propositions without stating them, as in 'Everything my doctor told me was true.'",
+              "zh": "“真”这个词还是有用：它让你不用一句句复述就能断言一批命题，比如“医生跟我说的每句话都是真的”。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "外卖 App 显示“已送达”，你也相信外卖已经在门口了。可外卖到底在不在门口，要看门口，不看你信不信。Sam 说“对我来说是真的”，就像你说“我相信它送到了”：只告诉别人你信什么，不会让外卖出现在门口。",
+          "limit": "外卖的例子是关于事实的；p.16 还说，规范性主张（比如“开车发短信是错的”）在本课的意义上也算有真假，但这并没有回答“道德主张是否客观”。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Your friend insists the Jays won the 2025 World Series. \"That's true for me,\" they say.\nWhat does \"That's true for me\" tell you?",
+            "zh": "（课件 p.15 课堂题）你朋友坚持说 Jays 赢了 2025 年的 World Series，还说“这对我来说是真的”。“这对我来说是真的”告诉了你什么？"
+          },
+          "options": [
+            {
+              "en": "The claim is true for your friend but false for you",
+              "zh": "这个说法对朋友是真的，对你是假的"
+            },
+            {
+              "en": "The claim has no truth-value",
+              "zh": "这个说法没有真值"
+            },
+            {
+              "en": "Your friend believes the Jays won",
+              "zh": "朋友相信 Jays 赢了"
+            },
+            {
+              "en": "Your friend has evidence you don't",
+              "zh": "朋友有你没有的证据"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。p.14：Sam 说 That's true for me，只说明 Sam 相信什么；真不等于相信。A 错：每个命题恰好有一个真值，不会“对他真、对你假”；谁赢了比赛不取决于你朋友。B 错：“Jays 赢了 2025 年的 World Series”是一个命题，有真值（真或假）。D 错：这句话没提任何证据，只表达了信念。注意：答这题不需要知道 Jays 到底赢没赢。",
+            "en": "'That's true for me' only shows what your friend believes. Truth isn't belief, and every proposition has exactly one truth-value."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "p.16 区分两类主张（本站的概括，课件只给了例子）。描述性主张（**descriptive claim**）说事情是怎样的；规范性主张（**prescriptive claim**）说应该怎样、什么是对错。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "描述性 Descriptive（p.16）",
+            "规范性 Prescriptive（p.16）"
+          ],
+          "rows": [
+            [
+              "Pearson Airport is in Mississauga.",
+              "It's wrong to text while driving."
+            ],
+            [
+              "Drake is from Toronto.",
+              "Social media apps should verify users' ages."
+            ],
+            [
+              "Canada has ten provinces.",
+              "Canada needs more affordable housing."
+            ]
+          ],
+          "caption": {
+            "zh": "两类主张都能被同意或反对，所以都算有真假。",
+            "en": "Both kinds of claim count as true or false."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.16）",
+            "en": "Course wording (p.16)"
+          },
+          "items": [
+            {
+              "en": "Both kinds of claim can be agreed or disagreed with, so both count as true or false in our sense. This doesn't settle whether moral claims are objective.",
+              "zh": "两类主张都可以被同意或反对，所以在我们的意义上都算有真假。但这并没有解决道德主张是否客观的问题。"
+            }
+          ]
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“对我来说是真的”= 说话人相信它，不是“真值因人而异”（p.14）。",
+              "en": "'True for me' reports a belief."
+            },
+            {
+              "zh": "规范性主张（含 should、wrong）在本课里也有真假（p.16），所以结论是道德主张的论证也可以有效（p.28 课堂题的 C 选项是错的）。第 9 讲 p.10 再补一句：只有描述性前提时推不出规范性结论；前提里要有规范性的前提，论证才可能有效。",
+              "en": "Prescriptive claims count as true or false, so an argument with a moral conclusion can be valid (Lecture 9, p.10: it needs a prescriptive premise)."
+            },
+            {
+              "zh": "真假属于命题，有效属于论证（p.25）。别说“这个前提有效”或“这个论证是真的”。",
+              "en": "Propositions are true or false; arguments are valid or invalid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06-conditional-propositions",
+      "title": {
+        "zh": "条件句：前件、后件，充分条件与必要条件",
+        "en": "Conditionals: antecedent, consequent, sufficient and necessary conditions"
+      },
+      "slides": "17-18",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "条件句（**conditional**）通常写成“如果……那么……”（if… then…）。p.17 的定义有三个要点：它是一个命题；它由两个命题组成；它说其中一个的真“保证”（ensure）另一个的真。逻辑里写成箭头：P → Q。负责保证的 P 叫前件（**antecedent**），被保证的 Q 叫后件（**consequent**）（p.18）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.17、p.18）",
+            "en": "Course wording (pp.17-18)"
+          },
+          "items": [
+            {
+              "en": "Conditional: A single proposition made of two propositions (e.g., P and Q), joined so that the truth of one is said to ensure the truth of the other. Usually written 'if… then…' and represented by a right arrow in logic (→).",
+              "zh": "条件句：由两个命题（比如 P 和 Q）组成的单个命题，两者被连在一起，说其中一个的真保证另一个的真。通常写成 if…then…（如果……那么……），逻辑里用右箭头（→）表示。"
+            },
+            {
+              "en": "Antecedent: The proposition whose truth is said to ensure the other. In P → Q, the antecedent is P.",
+              "zh": "前件：它的真被说成能保证另一个为真的那个命题。在 P → Q 里，前件是 P。"
+            },
+            {
+              "en": "Consequent: The proposition whose truth is ensured. In P → Q, the consequent is Q.",
+              "zh": "后件：它的真被保证的那个命题。在 P → Q 里，后件是 Q。"
+            },
+            {
+              "en": "A conditional is one proposition, so it's true or false.",
+              "zh": "条件句是一个命题，所以它有真假。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "conditional (P → Q)",
+              "zh": "条件句",
+              "hint": "“如果 P，那么 Q”；整句是一个命题。"
+            },
+            {
+              "en": "antecedent",
+              "zh": "前件",
+              "hint": "负责“保证”的那一半（P）；不一定写在句子前面。"
+            },
+            {
+              "en": "consequent",
+              "zh": "后件",
+              "hint": "被保证的那一半（Q）。"
+            },
+            {
+              "en": "iff (if and only if)",
+              "zh": "当且仅当",
+              "hint": "两个方向同时成立：If P then Q，并且 If Q then P。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "p.17 的句子 Sentence",
+            "读成 If P, then Q"
+          ],
+          "rows": [
+            [
+              "If it's a loonie, then it's a coin.",
+              "标准写法：P = it's a loonie（前件），Q = it's a coin（后件）"
+            ],
+            [
+              "It's a loonie only if it's a coin.",
+              "only if 后面的是后件：If it's a loonie, then it's a coin"
+            ],
+            [
+              "It's not a loonie unless it's a coin.",
+              "unless = if not：If it's not a coin, then it's not a loonie——不是硬币的东西都不是 loonie，和原句说的是同一件事"
+            ],
+            [
+              "Either it's not a loonie, or it's a coin.",
+              "要么不是 loonie，要么是硬币：所以只要是 loonie，就一定是硬币"
+            ]
+          ],
+          "caption": {
+            "zh": "p.17：这四句表达的是同一个条件句（loonie 是加拿大的一元硬币）。",
+            "en": "p.17: all of these express the same conditional."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "前件不一定写在前面。p.18：It's a coin if it's a loonie 这句里，前件是 it's a loonie（紧跟在 if 后面），后件是 it's a coin。找前件看“谁保证谁”，不看谁先出现。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.17、p.18）",
+            "en": "Course wording (pp.17-18)"
+          },
+          "items": [
+            {
+              "en": "Sometimes the antecedent comes first (previous slide), and other times it comes second ('It's a coin if it's a loonie').",
+              "zh": "前件有时在前（上一页的例子），有时在后（“It's a coin if it's a loonie”）。"
+            },
+            {
+              "en": "Reversing which proposition is the antecedent changes the claim. 'If it's a coin, then it's a loonie' is a different proposition (and a false one).",
+              "zh": "把哪个命题当前件反过来，说法就变了。“如果是硬币，那么是 loonie”是另一个命题（而且是假的）。"
+            },
+            {
+              "en": "'P if and only if (iff) Q' asserts both directions at once (recall definitions).",
+              "zh": "“P 当且仅当 Q”同时断言两个方向（回想第 3 讲讲的定义）。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "条件句什么时候真、什么时候假？课件只给了 ensure 定义：条件句说一个命题的真“保证”另一个的真；它是一个命题，所以有真假（p.17）。p.18 还给了一个假的条件句：If it's a coin, then it's a loonie。课件没有画真值表（**truth table**）。"
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：本站从 ensure 定义多推一步：前件真、后件却假，这个“保证”就落空了，条件句是假的。比如一枚 quarter（25 分硬币）是硬币，却不是 loonie，所以 If it's a coin, then it's a loonie 是假的（第 9 讲 p.8 也用 quarter 当反例）。前件为假时条件句算真还是算假，课件没讲；答题只用课件的 ensure 定义。"
+        },
+        {
+          "type": "text",
+          "zh": "p.17 让你“回想定义”：第 3 讲 p.4 讲过充分条件（**sufficient condition**）和必要条件（**necessary condition**），并说 if 引出充分条件，only if 引出必要条件。本站把两讲连起来：在 If P, then Q 里，P 是 Q 的充分条件，Q 是 P 的必要条件。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（第 3 讲 p.4）",
+            "en": "Course wording (Lecture 3, p.4)"
+          },
+          "items": [
+            {
+              "en": "Sufficient ('if'): What is enough to make it an X.",
+              "zh": "充分条件（对应 if）：足以让它成为 X 的东西。"
+            },
+            {
+              "en": "Necessary ('only if'): What a thing must satisfy to be an X.",
+              "zh": "必要条件（对应 only if）：一个东西要成为 X 必须满足的东西。"
+            },
+            {
+              "en": "Someone is a widow if and only if (iff) (a) she's a woman, (b) her spouse has died, and (c) she hasn't remarried. Being a woman is necessary but not sufficient. Being Celine Dion is sufficient but not necessary.",
+              "zh": "一个人是 widow（寡妇），当且仅当 (a) 她是女性，(b) 她的配偶已去世，(c) 她没有再婚。是女性是必要条件，但不充分；是 Celine Dion 就足够（充分），但不是必要的。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "中文正好有一对现成的说法：“只要 P，就 Q”= If P, then Q（P 是充分条件）；“只有 Q，才 P”= P only if Q（Q 是必要条件）。例：只要是 loonie，就是硬币；只有是硬币，才可能是 loonie。两句说的是同一个条件句。",
+          "limit": "日常中文说话不严格，“只要……就……”和“只有……才……”常被混用，有时还暗含反方向。考试时按课件规则逐字翻译，不要靠语感。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "前件 = 紧跟在 if 后面的那一半，不管它在句首还是句尾。但 only if 后面的是后件！",
+              "en": "The antecedent follows 'if', but the clause after 'only if' is the consequent."
+            },
+            {
+              "zh": "前后件一反过来，就是另一个命题（p.18），真假可能不同。",
+              "en": "Reversing the conditional changes the claim."
+            },
+            {
+              "zh": "iff 是两个方向；单独一个 if 只有一个方向。",
+              "en": "'Iff' asserts both directions; 'if' asserts one."
+            },
+            {
+              "zh": "P → Q：P 充分，Q 必要。别说成“P 是 Q 的必要条件”。",
+              "en": "In P → Q, P is sufficient for Q and Q is necessary for P."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which sentence expresses the same conditional as 'If it's a loonie, then it's a coin'?",
+            "zh": "（本站自编，用 p.17–18 的例子）哪句话和“If it's a loonie, then it's a coin”表达的是同一个条件句？"
+          },
+          "options": [
+            {
+              "en": "It's a coin only if it's a loonie.",
+              "zh": "只有是 loonie，才是硬币。"
+            },
+            {
+              "en": "It's a loonie only if it's a coin.",
+              "zh": "只有是硬币，才是 loonie。"
+            },
+            {
+              "en": "If it's a coin, then it's a loonie.",
+              "zh": "如果是硬币，那么是 loonie。"
+            },
+            {
+              "en": "It's a loonie unless it's a coin.",
+              "zh": "除非是硬币，否则是 loonie。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "B 是 p.17 列出的同义句：P only if Q = If P then Q。A 读出来是 If it's a coin, then it's a loonie，前后件反了。C 就是 p.18 说的“另一个（而且是假的）命题”。D：unless = if not，读成 If it's not a coin, then it's a loonie，完全是另一回事；p.17 的写法是 It's NOT a loonie unless it's a coin。",
+            "en": "'P only if Q' means 'If P then Q', so B matches. A and C reverse the conditional, and D means 'If it's not a coin, then it's a loonie'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07-unless-only-if-and-assertion",
+      "title": {
+        "zh": "unless、only if，以及条件句不断言前件和后件",
+        "en": "'Unless', 'only if', and what a conditional asserts"
+      },
+      "slides": "19-23",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.19 教两个最容易翻错的词：unless 和 only if。p.20 再提醒：条件句不是论证，它既不断言（**assert**：说它是真的）前件，也不断言后件。p.21–23 三道课堂题就考这三点。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.19）",
+            "en": "Course wording (p.19)"
+          },
+          "items": [
+            {
+              "en": "'Unless' means 'if not.' 'P unless Q' is 'If not-Q, then P.'",
+              "zh": "unless 的意思是 if not（如果不）。“P unless Q”就是“如果非 Q，那么 P”。"
+            },
+            {
+              "en": "You'll be late unless you run. = If you don't run, you'll be late.",
+              "zh": "除非你跑，否则你会迟到 = 如果你不跑，你会迟到。"
+            },
+            {
+              "en": "Note: It does not say that running will get you there on time.",
+              "zh": "注意：它没有说跑了就能准时到。"
+            },
+            {
+              "en": "'P only if Q' means 'If P then Q.' The 'if' still precedes the condition, but in this case the condition is the consequent.",
+              "zh": "“P only if Q”的意思是“如果 P，那么 Q”。if 仍然放在条件前面，但这里这个条件是后件。"
+            },
+            {
+              "en": "You can vote only if you're a citizen. = If you can vote, you're a citizen.",
+              "zh": "只有是公民才能投票 = 如果你能投票，你就是公民。"
+            },
+            {
+              "en": "Note: It does not commit the speaker to 'If you're a citizen, you can vote.' You also have to be at least 18.",
+              "zh": "注意：说话人没有承诺“如果你是公民，你就能投票”。你还得年满 18 岁。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expr": "P unless Q  =  If not-Q, then P",
+          "zh": "把 unless 换成 if not：unless 后面那句变成否定，放进 if 里；另一句是 then 部分。",
+          "en": "'Unless' means 'if not'."
+        },
+        {
+          "type": "formula",
+          "expr": "P only if Q  =  If P, then Q",
+          "zh": "only if 后面的那句是后件（then 部分）；only if 前面的那句是前件。",
+          "en": "The clause after 'only if' is the consequent."
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "一步步翻译 p.19 的两个例子",
+            "en": "Translating p.19's two examples step by step"
+          },
+          "steps": [
+            {
+              "zh": "unless 例：You'll be late unless you run. P = you'll be late，Q = you run。"
+            },
+            {
+              "zh": "套 If not-Q, then P：If you don't run, you'll be late.（如果你不跑，你会迟到。）"
+            },
+            {
+              "zh": "它没说的（p.19 的 Note）：跑了就能准时到。跑了也可能迟到。"
+            },
+            {
+              "zh": "only if 例：You can vote only if you're a citizen. P = you can vote，Q = you're a citizen。"
+            },
+            {
+              "zh": "套 If P, then Q：If you can vote, you're a citizen.（能投票的人都是公民。）"
+            },
+            {
+              "zh": "它没说的（p.19 的 Note）：If you're a citizen, you can vote。是公民还不够，还得年满 18 岁。用第 3 讲的词说：公民身份是投票的必要条件（**necessary condition**），不是充分条件（**sufficient condition**）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"The bridge will hold unless the river rises another metre.\"\nThis is equivalent to:",
+            "zh": "（课件 p.21 课堂题）“除非河水再涨一米，否则桥能撑住。”这句话等价于："
+          },
+          "options": [
+            {
+              "en": "If the river rises another metre, the bridge will not hold",
+              "zh": "如果河水再涨一米，桥就撑不住"
+            },
+            {
+              "en": "If the river doesn't rise another metre, the bridge will hold",
+              "zh": "如果河水不再涨一米，桥就能撑住"
+            },
+            {
+              "en": "The bridge will hold only if the river rises another metre",
+              "zh": "只有河水再涨一米，桥才能撑住"
+            },
+            {
+              "en": "The river will not rise another metre",
+              "zh": "河水不会再涨一米"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。P = the bridge will hold，Q = the river rises another metre；P unless Q = If not-Q, then P = 如果河水不再涨一米，桥就能撑住。A 是最大的陷阱：它说“涨了桥就撑不住”，但 unless 句没说这个——就像 p.19 的 You'll be late unless you run 没说跑了就能准时。C 读出来是 If the bridge will hold, the river rises another metre，意思全变了。D 正好是这个条件句的前件（the river doesn't rise another metre），可条件句既不断言前件，也不断言后件（p.20），所以 D 不等价。",
+            "en": "'P unless Q' is 'If not-Q, then P': if the river doesn't rise another metre, the bridge will hold. It says nothing about what happens if the river does rise (A), and it does not assert that the river won't rise (D)."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"The grant is renewed only if the annual report is filed by March.\"\nThis is equivalent to:",
+            "zh": "（课件 p.22 课堂题）“只有年度报告在三月前提交，经费才会续批。”这句话等价于："
+          },
+          "options": [
+            {
+              "en": "If the report is filed by March, the grant is renewed",
+              "zh": "如果报告在三月前提交，经费就会续批"
+            },
+            {
+              "en": "If the grant is renewed, the report was filed by March",
+              "zh": "如果经费续批了，报告就是在三月前提交的"
+            },
+            {
+              "en": "Both A and B",
+              "zh": "A 和 B 都是"
+            },
+            {
+              "en": "Neither",
+              "zh": "都不是"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。P only if Q = If P, then Q：P = the grant is renewed，Q = the report is filed by March，所以是“如果经费续批了，那么报告是三月前交的”。A 把方向反了：按时交报告只是必要条件，不保证续批（就像 p.19：是公民不保证能投票，还得满 18 岁）。C 错，因为 A 不等价；D 错，因为 B 等价。",
+            "en": "'P only if Q' means 'If P then Q'. Filing by March is necessary for renewal, not sufficient, so A does not follow."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.20）",
+            "en": "Course wording (p.20)"
+          },
+          "items": [
+            {
+              "en": "A conditional asserts neither its antecedent nor its consequent. It has one proposition where an argument needs at least two.",
+              "zh": "条件句既不断言它的前件，也不断言它的后件。它只有一个命题，而论证至少需要两个。"
+            },
+            {
+              "en": "Asserting a conditional usually implicates that the antecedent has some chance of coming true.",
+              "zh": "说出一个条件句，通常会暗示（implicate）前件有一定可能成真。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.20：Priya 和 Jen 的对话",
+            "en": "p.20: Priya and Jen"
+          },
+          "steps": [
+            {
+              "zh": "Priya：If Marcus doesn't pay tonight, we'll lose the concert tickets.（如果 Marcus 今晚不付钱，我们就会失去演唱会门票。）"
+            },
+            {
+              "zh": "Jen：你为什么说 Marcus 不会付？你对 Marcus 太苛刻了。"
+            },
+            {
+              "zh": "Priya：我没说 Marcus 不会付，我说的是“如果”他不付……Jen：那还不是一回事！"
+            },
+            {
+              "zh": "课件的判断：Priya 在技术上是对的（technically right）：她只断言了整个条件句，没有断言 Marcus won't pay。"
+            },
+            {
+              "zh": "但 Jen 也有一点道理：说条件句通常会暗示前件有可能成真——Priya 至少觉得 Marcus 有可能不付。这是暗示（第 2 讲 p.7 的 implicature），不是断言。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"If the Leafs win the Stanley Cup, there will be a parade in Toronto.\"\nWhat has the speaker asserted?",
+            "zh": "（课件 p.23 课堂题）“如果 Leafs 赢得 Stanley Cup，多伦多就会有游行。”说话人断言了什么？"
+          },
+          "options": [
+            {
+              "en": "That the Leafs will win the Stanley Cup",
+              "zh": "Leafs 会赢得 Stanley Cup"
+            },
+            {
+              "en": "That there will be a parade in Toronto",
+              "zh": "多伦多会有游行"
+            },
+            {
+              "en": "Both",
+              "zh": "两个都断言了"
+            },
+            {
+              "en": "Neither",
+              "zh": "两个都没断言"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。p.20：条件句既不断言前件（Leafs 会赢），也不断言后件（会有游行）；说话人只断言了整个条件句：如果赢了，就会游行。A、B、C 都把条件句的一半当成了断言。顺带一提：说这句话通常会暗示 Leafs 有一点夺冠的可能（p.20 的 implicate），但暗示不是断言。",
+            "en": "A conditional asserts neither its antecedent nor its consequent; the speaker asserts only the conditional itself."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "第 6 讲 p.5 会补一个对比：A conditional asserts neither of its parts. 'Since' asserts all three: The conditional, its antecedent, and its consequent. 也就是说，“Since P, Q”不是条件句，而是把 P 当理由给出 Q 的论证。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "unless 不等于“如果……就不”：P unless Q 只说“没有 Q 时 P”，不说“有 Q 时就不 P”（桥那题的 A 选项）。",
+              "en": "'P unless Q' does not say 'If Q, then not-P'."
+            },
+            {
+              "zh": "only if 后面是后件，不是前件：P only if Q = If P then Q，不是 If Q then P（经费那题的 A 选项）。",
+              "en": "'P only if Q' is 'If P then Q', not 'If Q then P'."
+            },
+            {
+              "zh": "条件句是一个命题，不是论证：它没有前提和结论，也不断言前件或后件（Leafs 那题）。",
+              "en": "A conditional is one proposition, not an argument, and asserts neither part."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08-deductive-validity",
+      "title": {
+        "zh": "演绎有效：不可能前提全真而结论假",
+        "en": "Deductive validity: impossible for true premises and a false conclusion"
+      },
+      "slides": "24-27",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "回到第一个问题：结论跟得上吗？这就是演绎有效性（**deductive validity**）。p.24 先拿两个论证对比，让你看到：有效不有效，和每句话实际真不真是两回事。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.24：Argument A 和 Argument B",
+            "en": "p.24: Argument A and Argument B"
+          },
+          "steps": [
+            {
+              "zh": "论证 A（Argument A）：",
+              "en": "P1) Aisha is on TikTok.\nP2) Everyone on TikTok is under 25.\n--------\nC) Aisha is under 25."
+            },
+            {
+              "zh": "A 的 P2 是假的（不是每个 TikTok 用户都不到 25 岁），但 A 有效：假如 P1、P2 都真，Aisha 就必须不到 25 岁。"
+            },
+            {
+              "zh": "论证 B（Argument B）：",
+              "en": "P1) Canada's flag shows a leaf.\nP2) All maple leaves are leaves.\n--------\nC) Canada's flag shows a maple leaf."
+            },
+            {
+              "zh": "B 的每一句碰巧都是真的，但 B 无效：设想国旗上画的是别的叶子（比如橡树叶），P1、P2 照样真，结论却假。前提没有“保证”结论。"
+            }
+          ],
+          "answer": {
+            "zh": "课件结论（p.24）：A 有效，B 无效——尽管 A 的 P2 是假的，而 B 的每个命题碰巧都是真的。有效看前提和结论之间的联系，不看每句话实际真不真。",
+            "en": "Something is right about A and wrong about B—even though P2 of A is false, and every proposition in B happens to be true: A is valid; B is invalid."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.25）",
+            "en": "Course wording (p.25)"
+          },
+          "items": [
+            {
+              "en": "Deductive Validity: An argument is valid iff it would be impossible for all its premises to be true and its conclusion false. Equivalently: If the premises were true, the conclusion would have to be true.",
+              "zh": "演绎有效：一个论证是有效的，当且仅当它不可能所有前提都真而结论为假。等价的说法：如果前提都是真的，结论就必须是真的。"
+            },
+            {
+              "en": "Validity is a matter of the connection between premises and conclusion, not of their actual truth-values. That's why B is invalid even though you know its conclusion is true.",
+              "zh": "有效性关乎前提和结论之间的联系，而不是它们实际的真值。所以 B 无效，尽管你知道它的结论是真的。"
+            },
+            {
+              "en": "Validity belongs to arguments, never to single propositions. A proposition is true or false, never valid; an argument is valid or invalid, never true.",
+              "zh": "有效性属于论证，从不属于单个命题。命题只有真或假，不会“有效”；论证只有有效或无效，不会“真”。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：① iff = if and only if（当且仅当），常用来下定义（第 3 讲 p.4 的 widow 定义就用了 iff）；② would be impossible：不是“现在碰巧没有”，而是“根本不可能”出现“前提全真、结论假”；③ all its premises：所有前提同时为真；④ If the premises were true 是假设：不管前提实际真不真，先假设它们都真。"
+        },
+        {
+          "type": "analogy",
+          "zh": "有效性像数学题的“推导过程对不对”：老师给你一个条件（“设 x = 5”），哪怕现实中这个条件不成立，只要你每一步都推得对，过程就满分。过程对，不代表结果符合现实：条件是假的，结果也可能是假的。",
+          "limit": "数学推导会算出具体数字；论证的有效性只问一件事：前提全真时，结论还能不能假。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "前提 Premises",
+            "结论 Conclusion",
+            "和有效性相容吗？ Compatible with validity?"
+          ],
+          "rows": [
+            [
+              "All true",
+              "True",
+              "Yes"
+            ],
+            [
+              "All false",
+              "False",
+              "Yes"
+            ],
+            [
+              "All false",
+              "True",
+              "Yes"
+            ],
+            [
+              "Some true, some false",
+              "True",
+              "Yes"
+            ],
+            [
+              "Some true, some false",
+              "False",
+              "Yes"
+            ],
+            [
+              "All true",
+              "False",
+              "No"
+            ]
+          ],
+          "caption": {
+            "zh": "p.26：有效论证可以有前五种组合；只有最后一行（前提全真、结论假）被有效性排除。",
+            "en": "p.26: Only the last row is ruled out by deductive validity."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.27）",
+            "en": "Course wording (p.27)"
+          },
+          "items": [
+            {
+              "en": "Ignore the actual truth-values and suppose that the premises are all true. In that case, could the conclusion still be false? If it couldn't, the argument is valid. If it could, the argument is invalid.",
+              "zh": "忽略实际真值，假设前提全都是真的。这时结论还可能是假的吗？不可能，论证就有效；可能，论证就无效。"
+            },
+            {
+              "en": "This is why judging validity requires no expertise in the subject matter (you don't need to know who uses TikTok).",
+              "zh": "所以判断有效性不需要这个话题的专业知识（你不需要知道谁在用 TikTok）。"
+            },
+            {
+              "en": "To show an argument invalid, describe a situation in which the premises hold and the conclusion fails.",
+              "zh": "要证明一个论证无效，就描述一个前提成立而结论不成立的情境。"
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "判断有效性的步骤（p.27）",
+            "en": "How to judge validity (p.27)"
+          },
+          "items": [
+            {
+              "en": "Ignore the actual truth-values.",
+              "zh": "先忘掉每句话实际真不真。"
+            },
+            {
+              "en": "Suppose that all the premises are true.",
+              "zh": "假设所有前提都真。"
+            },
+            {
+              "en": "Ask: could the conclusion still be false?",
+              "zh": "问：这时结论还可能是假的吗？"
+            },
+            {
+              "en": "Couldn't: valid. Could: invalid, so describe that situation.",
+              "zh": "不可能 → 有效；可能 → 无效，并把那个情境描述出来。"
+            }
+          ]
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Distinguish deductive validity from deductive soundness. Can a valid argument have a false conclusion? Can a sound argument? Use an example.",
+            "zh": "区分演绎有效和演绎可靠。有效论证的结论可以是假的吗？可靠论证呢？举例说明。"
+          },
+          "answer": {
+            "en": "An argument is valid iff it would be impossible for all its premises to be true and its conclusion false. Validity is a matter of the connection between premises and conclusion, not of their actual truth-values. An argument is deductively sound when (i) all of its premises are true and (ii) it's logically valid. So a valid argument can have a false conclusion, but then at least one of its premises is false. A deductively sound argument cannot: its conclusion must be true. Example:\nP1) Aisha is on TikTok.\nP2) Everyone on TikTok is under 25.\n--------\nC) Aisha is under 25.\nThis argument is valid, but P2 is false, so it is valid but unsound (the Lecture 5, p.40 verdict), and its conclusion may be true or false.",
+            "zh": "得分点：① 有效的定义（p.25 原话：impossible for all its premises to be true and its conclusion false）；② 演绎可靠 = 所有前提真 + 有效（p.9 原话）；③ 有效论证可以有假结论，但这时至少一个前提是假的（p.10、p.26）；④ 演绎可靠论证的结论一定真（p.9）；⑤ 举例：p.24 的 Argument A 有效，但 P2 假，所以判语是有效但不可靠（valid but unsound，第 5 讲 p.40）；写成标准形式时，最后一个前提和结论之间画横线。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "前提和结论都真 ≠ 有效：p.24 的 Argument B 句句真，却无效。",
+              "en": "All-true premises and conclusion do not make an argument valid."
+            },
+            {
+              "zh": "有前提是假的 ≠ 无效：Argument A 的 P2 是假的，它照样有效。",
+              "en": "A false premise does not make an argument invalid."
+            },
+            {
+              "zh": "有效只排除一种组合：前提全真 + 结论假（p.26）。",
+              "en": "Validity rules out only true premises with a false conclusion."
+            },
+            {
+              "zh": "不要写 true argument 或 valid premise：真假属于命题，有效属于论证（p.25）。",
+              "en": "Never call an argument true or a premise valid."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which combination of truth-values is ruled out for a valid argument?",
+            "zh": "（本站自编，用 p.26 的表）对一个有效论证来说，哪种真值组合是不可能的？"
+          },
+          "options": [
+            {
+              "en": "All premises false, conclusion true",
+              "zh": "前提全假，结论真"
+            },
+            {
+              "en": "All premises true, conclusion false",
+              "zh": "前提全真，结论假"
+            },
+            {
+              "en": "Some premises true and some false, conclusion false",
+              "zh": "前提有真有假，结论假"
+            },
+            {
+              "en": "All premises false, conclusion false",
+              "zh": "前提全假，结论假"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "B 是 p.26 表里唯一的 No：有效 = 不可能前提全真而结论假。A、C、D 在表里都是 Yes：只要前提里有假的，结论是真是假，有效性都不排除。",
+            "en": "Validity rules out only one combination: all true premises with a false conclusion."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09-judging-validity",
+      "title": {
+        "zh": "判断有效性：五道连着的课堂题",
+        "en": "Judging validity: five in-class questions"
+      },
+      "slides": "28-32",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.28–32 是五道连着的课堂题，专门练“有效性（**validity**）只看联系，不看实际真假”。做法都一样：忘掉实际真假，假设前提全真，问结论还能不能假。能假，就把那个情境说出来。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Here are four replies to someone's argument in a Reddit thread.\nWhich reply could be correct?",
+            "zh": "（课件 p.28 课堂题）下面是 Reddit 帖子里对某人论证的四条回复。哪条回复可能是对的？"
+          },
+          "options": [
+            {
+              "en": "\"Your second premise is invalid.\"",
+              "zh": "“你的第二个前提是无效的。”"
+            },
+            {
+              "en": "\"Your argument is true.\"",
+              "zh": "“你的论证是真的。”"
+            },
+            {
+              "en": "\"Your conclusion is moral, so your argument can't be valid.\"",
+              "zh": "“你的结论是道德主张，所以你的论证不可能有效。”"
+            },
+            {
+              "en": "\"Your argument is valid, but its conclusion is false.\"",
+              "zh": "“你的论证有效，但结论是假的。”"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D：有效论证可以有假结论，只要至少一个前提是假的（p.26 表里 Some true, some false / False 是 Yes）。A 错：前提是命题，命题只有真假，不会“无效”（p.25）。B 错：论证只有有效或无效，不会“真”（p.25）。C 错：有效性看前提和结论的联系，不看话题；规范性（道德）主张在本课里也有真假（p.16），所以道德结论的论证照样可以有效。注意第 9 讲 p.10：只有描述性前提时推不出规范性结论；但前提里有规范性的前提时，论证就可以有效，所以 C 说“不可能有效”还是错的。",
+            "en": "Only D uses the words correctly: a valid argument can have a false conclusion if a premise is false. Premises are true or false, never valid; arguments are valid or invalid, never true; and a moral conclusion doesn't stop an argument from being valid. (Lecture 9, p.10 adds that a prescriptive conclusion can't follow validly from descriptive premises alone; with a prescriptive premise it can.)"
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"All UTM students own a yacht. Every yacht owner is a millionaire. So all UTM students are millionaires.\"\nIs this argument valid?",
+            "zh": "（课件 p.29 课堂题）“所有 UTM 学生都有游艇。每个游艇主人都是百万富翁。所以所有 UTM 学生都是百万富翁。”这个论证有效吗？"
+          },
+          "options": [
+            {
+              "en": "Yes",
+              "zh": "有效"
+            },
+            {
+              "en": "No—the premises are false",
+              "zh": "无效——前提是假的"
+            },
+            {
+              "en": "No—the conclusion is false",
+              "zh": "无效——结论是假的"
+            },
+            {
+              "en": "There isn't enough information to say",
+              "zh": "信息不够，没法判断"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。假设两个前提都真：每个 UTM 学生都有游艇，每个游艇主人都是百万富翁——那每个 UTM 学生就必须是百万富翁，结论不可能假，所以有效。B、C 把“真假”和“有效”混在一起了：前提和结论实际上都是假的，但 p.26 说“前提全假、结论假”和有效性相容。D 错：判断有效性不需要知道实际情况（p.27）。这个论证有效，但因为前提假，所以不可靠。",
+            "en": "If both premises were true, the conclusion would have to be true, so the argument is valid (though unsound). False premises or a false conclusion don't make it invalid."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"No one on Canada's Olympic swim team smokes. Alex doesn't smoke. So Alex is on Canada's Olympic swim team.\"\nIs this argument valid?",
+            "zh": "（课件 p.30 课堂题）“加拿大奥运游泳队里没人抽烟。Alex 不抽烟。所以 Alex 在加拿大奥运游泳队里。”这个论证有效吗？"
+          },
+          "options": [
+            {
+              "en": "Yes",
+              "zh": "有效"
+            },
+            {
+              "en": "No",
+              "zh": "无效"
+            },
+            {
+              "en": "Only if Alex is in fact on the team",
+              "zh": "只有当 Alex 真的在队里时才有效"
+            },
+            {
+              "en": "There isn't enough information to say",
+              "zh": "信息不够，没法判断"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。描述一个情境：游泳队里确实没人抽烟，Alex 也确实不抽烟，但 Alex 只是一个不抽烟的普通学生，根本不在队里——前提全真、结论假，所以无效，A（Yes）错。C 是陷阱：有效性不看 Alex 实际在不在队里；就算他真在队里，结论也只是碰巧为真，前提并没有保证它（就像 p.24 的 Argument B）。D 错：不需要任何额外的事实就能判断。",
+            "en": "The premises could be true while Alex, a non-smoker, is not on the team, so the argument is invalid whatever the facts about Alex are."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"If a post breaks the rules, Instagram takes it down. Instagram took my post down. So my post broke the rules.\"\nWhich situation shows that this argument is invalid?",
+            "zh": "（课件 p.31 课堂题）“如果一条帖子违规，Instagram 就会把它删掉。Instagram 删了我的帖子。所以我的帖子违规了。”哪个情境能说明这个论证无效？"
+          },
+          "options": [
+            {
+              "en": "The post broke the rules, and Instagram took it down",
+              "zh": "帖子违规了，Instagram 删了它"
+            },
+            {
+              "en": "The post broke the rules, but Instagram left it up",
+              "zh": "帖子违规了，但 Instagram 没删"
+            },
+            {
+              "en": "The post was fine, but Instagram took it down by mistake",
+              "zh": "帖子没问题，但 Instagram 误删了"
+            },
+            {
+              "en": "The post was fine, and Instagram left it up",
+              "zh": "帖子没问题，Instagram 也没删"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。要说明无效，就要一个“前提都成立、结论不成立”的情境（p.27）。C 里：违规的帖子照样会被删（P1 仍然可以为真），我的帖子被删了（P2 真），但它没违规（结论假）。A 里结论是真的，说明不了无效。B 让两个前提都假了（违规的帖子没被删，P1 假；我的帖子没被删，P2 假）。D 里帖子没被删，P2 假。这个论证的形式是 If P then Q; Q; so P，第 9 讲 p.7 把它叫作肯定后件（affirming the consequent），是一种无效形式。",
+            "en": "C keeps both premises true (rule-breaking posts are taken down; mine was taken down) while the conclusion is false (mine was fine). A makes the conclusion true, and B and D make a premise false."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Some mammals can fly. Bats are mammals. So bats can fly.\"\nThis argument is:",
+            "zh": "（课件 p.32 课堂题）“有些哺乳动物会飞。蝙蝠是哺乳动物。所以蝙蝠会飞。”这个论证是："
+          },
+          "options": [
+            {
+              "en": "Valid and sound",
+              "zh": "有效且可靠"
+            },
+            {
+              "en": "Valid but unsound",
+              "zh": "有效但不可靠"
+            },
+            {
+              "en": "Invalid but sound",
+              "zh": "无效但可靠"
+            },
+            {
+              "en": "Invalid and unsound",
+              "zh": "无效且不可靠"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。三句话实际上都真，但论证无效：前提只说“有些”哺乳动物会飞，并没有保证会飞的就是蝙蝠。同样的形式换一个词就露馅（本站的反例）：Some mammals can fly. Dogs are mammals. So dogs can fly.——前提真、结论假。论证无效，所以 A、B 错；无效就一定不是演绎可靠（演绎可靠要求有效，p.9），所以 C 是不可能的组合。按第 5 讲 p.40 的评价程序，无效以后还要问有没有归纳力度：这里没有，“有些”只要有一种哺乳动物会飞就成立（第 5 讲 p.18 的拉面店例子同理），推不出蝙蝠很可能会飞，所以判语是 Neither valid nor forceful。",
+            "en": "The premises don't guarantee the conclusion (the flying mammals might be other mammals), so the argument is invalid, and every invalid argument is deductively unsound, even with true premises and a true conclusion. It isn't forceful either (\"some\" is true if only one kind of mammal flies; Lecture 5, p.18), so its Lecture 5, p.40 verdict is: neither valid nor forceful."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "考试这样写",
+            "en": "Write it like this"
+          },
+          "items": [
+            {
+              "en": "The argument is valid: if its premises were true, its conclusion would have to be true.",
+              "zh": "这个论证有效：如果前提都真，结论就必须真。"
+            },
+            {
+              "en": "The argument is invalid: there is a situation in which its premises hold and its conclusion fails, for example ...",
+              "zh": "这个论证无效：存在一个前提成立、结论不成立的情境，比如……（接着描述那个情境）。"
+            },
+            {
+              "en": "Its premises are false, but that does not make it invalid. It is valid but unsound.",
+              "zh": "它的前提是假的，但这不会让它无效。它是有效但不可靠的。"
+            },
+            {
+              "en": "Every invalid argument is deductively unsound, even if its premises and its conclusion are all true; if it is forceful and all its premises are true, it is still inductively sound (Lecture 5).",
+              "zh": "每个无效论证都不是演绎可靠的，即使它的前提和结论都是真的；如果它有归纳力度、前提又都真，它仍然是归纳可靠的（第 5 讲）。"
+            }
+          ]
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "看到前提或结论是假的就选“无效”——错！真假不决定有效性（游艇那题）。",
+              "en": "False premises or a false conclusion do not make an argument invalid."
+            },
+            {
+              "zh": "看到每句话都真就选“有效且可靠”——错！先查联系（蝙蝠那题）。",
+              "en": "True sentences do not make an argument valid."
+            },
+            {
+              "zh": "“Only if Alex is in fact on the team”这类选项是陷阱：有效性不随事实变化。",
+              "en": "Validity does not depend on the facts."
+            },
+            {
+              "zh": "Invalid but sound（第 4 讲的 sound）永远不可能：演绎可靠要求有效。第 5 讲的归纳可靠不要求有效，要求的是归纳力度＋前提都真。",
+              "en": "An invalid argument can never be deductively sound."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10-logical-form-and-valid-forms",
+      "title": {
+        "zh": "逻辑形式与四种有效形式",
+        "en": "Logical form and the four valid forms"
+      },
+      "slides": "33-35",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "为什么判断有效性不需要专业知识？因为有效性只看论证的形式。逻辑形式（**logical form**）就是把论证的具体内容换成占位字母以后剩下的骨架。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.33）",
+            "en": "Course wording (p.33)"
+          },
+          "items": [
+            {
+              "en": "Logical Form: What is left of an argument when its subject matter is replaced by dummy letters: P and Q for whole sentences, F and G for general terms, x for a name.",
+              "zh": "逻辑形式：把论证的具体内容换成占位字母后剩下的东西：P、Q 代表整句话，F、G 代表普通词项（一类东西），x 代表一个名字。"
+            },
+            {
+              "en": "Every argument of this form is valid, whatever you substitute for x, F, and G. An argument is valid iff its logical form is valid.",
+              "zh": "这种形式的每个论证都有效，不管你给 x、F、G 填什么。一个论证有效，当且仅当它的逻辑形式有效。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "dummy letters",
+              "zh": "占位字母",
+              "hint": "代替具体内容的字母，像数学里的 x。"
+            },
+            {
+              "en": "whole sentence (P, Q, R)",
+              "zh": "整句",
+              "hint": "一个完整的命题，比如 the library is open。"
+            },
+            {
+              "en": "general term (F, G)",
+              "zh": "普通词项",
+              "hint": "指一类东西的词，比如 cat、mammal、yacht owner。"
+            },
+            {
+              "en": "name (x)",
+              "zh": "名字",
+              "hint": "指一个具体对象的词，比如 Aisha、Clifford。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.33 的形式，套上 p.24 的 Argument A",
+            "en": "p.33's form, filled in with Argument A"
+          },
+          "steps": [
+            {
+              "zh": "形式（p.33）：",
+              "en": "P1) x is an F.\nP2) All F are G.\n--------\nC) x is a G."
+            },
+            {
+              "zh": "填进去：x = Aisha，F = 在 TikTok 上的人（on TikTok），G = 不到 25 岁的人（under 25）。"
+            },
+            {
+              "zh": "得到 Argument A：Aisha is on TikTok. Everyone on TikTok is under 25. So Aisha is under 25."
+            },
+            {
+              "zh": "这个形式有效，所以 Argument A 有效——哪怕它的 P2 是假的。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.34）：四种有效形式",
+            "en": "Course wording (p.34): Four Valid Argument Forms"
+          },
+          "items": [
+            {
+              "en": "Modus ponens\nP1) If P then Q.\nP2) P.\n--------\nC) Q.",
+              "zh": "肯定前件式（**modus ponens**）：有条件句，又肯定了前件 P → 得到后件 Q。"
+            },
+            {
+              "en": "Modus tollens\nP1) If P then Q.\nP2) Not-Q.\n--------\nC) Not-P.",
+              "zh": "否定后件式（**modus tollens**）：有条件句，又否定了后件 → 得到否定前件。"
+            },
+            {
+              "en": "Disjunctive syllogism\nP1) P or Q.\nP2) Not-P.\n--------\nC) Q.",
+              "zh": "选言三段论（**disjunctive syllogism**）：二选一，排除一个 → 剩下那个。"
+            },
+            {
+              "en": "Chain\nP1) If P then Q.\nP2) If Q then R.\n--------\nC) If P then R.",
+              "zh": "链式（**chain**）：两个条件句首尾相接，结论本身也是一个条件句。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "用同一组内容记（本站的例子）：modus ponens：如果下雨，比赛就取消；下雨了；所以比赛取消。modus tollens：如果下雨，比赛就取消；比赛没取消；所以没下雨。chain：如果下雨，比赛就取消；如果比赛取消，我们就能退款；所以如果下雨，我们就能退款。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"If the library is open, its lights are on. Its lights are off. So the library is closed.\"\nWhich valid form is this?",
+            "zh": "（课件 p.35 课堂题）“如果图书馆开着，它的灯就亮着。它的灯灭了。所以图书馆关着。”这是哪种有效形式？"
+          },
+          "options": [
+            {
+              "en": "Modus tollens",
+              "zh": "否定后件式"
+            },
+            {
+              "en": "Modus ponens",
+              "zh": "肯定前件式"
+            },
+            {
+              "en": "Disjunctive syllogism",
+              "zh": "选言三段论"
+            },
+            {
+              "en": "Chain",
+              "zh": "链式"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。P = the library is open，Q = its lights are on。P1) If P then Q；P2) lights are off = Not-Q；C) closed = Not-P。这正是 modus tollens：否定后件，推出否定前件。B 要求第二个前提肯定前件（The library is open）。C 要求有一个 or 前提。D 要求两个条件句。小技巧：off 就是 not on，closed 就是 not open，先翻成 P、Not-P 再认形式。",
+            "en": "If P then Q; not-Q; so not-P is modus tollens ('off' = not on, 'closed' = not open)."
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            "形式 Form",
+            "例子 Example",
+            "有效吗？",
+            "出处"
+          ],
+          "rows": [
+            [
+              "If P then Q. Q. So P.",
+              "Instagram 删帖那题（p.31）",
+              "无效 Invalid",
+              "第 9 讲 p.7 叫 affirming the consequent（肯定后件）"
+            ],
+            [
+              "If P then Q. Not-P. So not-Q.",
+              "If it's a loonie, it's a coin. It's not a loonie. So it's not a coin.",
+              "无效 Invalid",
+              "第 9 讲 p.7 叫 denying the antecedent（否定前件）；这个例子在第 9 讲 p.8"
+            ],
+            [
+              "All F are G. x is a G. So x is an F.",
+              "UTORid 论证（p.36）、vegan 那题（p.37）",
+              "无效 Invalid",
+              "p.36（课件没给名字）"
+            ]
+          ],
+          "caption": {
+            "zh": "和有效形式长得像、但无效的形式。第 9 讲 p.8 说，前两种是把 If P then Q 误当成了 P iff Q（P if and only if Q）。",
+            "en": "Invalid look-alikes of the valid forms."
+          }
+        },
+        {
+          "type": "widget",
+          "name": "concept-sorter",
+          "config": {
+            "title": {
+              "zh": "有效还是无效？",
+              "en": "Valid or invalid?"
+            },
+            "prompt": {
+              "zh": "假设前提全都是真的：结论还可能是假的吗？不可能 → 有效；可能 → 无效。",
+              "en": "Suppose all the premises are true: could the conclusion still be false?"
+            },
+            "categories": [
+              {
+                "id": "valid",
+                "label": {
+                  "zh": "有效",
+                  "en": "Valid"
+                }
+              },
+              {
+                "id": "invalid",
+                "label": {
+                  "zh": "无效",
+                  "en": "Invalid"
+                }
+              }
+            ],
+            "items": [
+              {
+                "text": {
+                  "en": "Aisha is on TikTok. Everyone on TikTok is under 25. So Aisha is under 25.",
+                  "zh": "Aisha 在 TikTok 上。TikTok 上的每个人都不到 25 岁。所以 Aisha 不到 25 岁。"
+                },
+                "answer": "valid",
+                "why": {
+                  "zh": "p.24 的 Argument A，形式是 x is an F; All F are G; so x is a G。P2 是假的，但不影响有效。",
+                  "en": "x is an F; all F are G; so x is a G."
+                }
+              },
+              {
+                "text": {
+                  "en": "Canada's flag shows a leaf. All maple leaves are leaves. So Canada's flag shows a maple leaf.",
+                  "zh": "加拿大国旗上有一片叶子。所有枫叶都是叶子。所以加拿大国旗上有一片枫叶。"
+                },
+                "answer": "invalid",
+                "why": {
+                  "zh": "p.24 的 Argument B：句句都真，但如果国旗上画的是别的叶子，前提照样真、结论却假。",
+                  "en": "The flag could show another kind of leaf."
+                }
+              },
+              {
+                "text": {
+                  "en": "If the library is open, its lights are on. Its lights are off. So the library is closed.",
+                  "zh": "如果图书馆开着，灯就亮着。灯灭了。所以图书馆关着。"
+                },
+                "answer": "valid",
+                "why": {
+                  "zh": "否定后件式 modus tollens：If P then Q; Not-Q; so Not-P（p.34–35）。",
+                  "en": "Modus tollens."
+                }
+              },
+              {
+                "text": {
+                  "en": "If a post breaks the rules, Instagram takes it down. Instagram took my post down. So my post broke the rules.",
+                  "zh": "如果帖子违规，Instagram 就会删掉它。Instagram 删了我的帖子。所以我的帖子违规了。"
+                },
+                "answer": "invalid",
+                "why": {
+                  "zh": "If P then Q; Q; so P。帖子可能是被误删的（p.31）。",
+                  "en": "The post may have been taken down by mistake."
+                }
+              },
+              {
+                "text": {
+                  "en": "Every PHL239 student has a UTORid. Maria has a UTORid. So Maria is a PHL239 student.",
+                  "zh": "每个 PHL239 学生都有 UTORid。Maria 有 UTORid。所以 Maria 是 PHL239 学生。"
+                },
+                "answer": "invalid",
+                "why": {
+                  "zh": "All F are G; x is a G; so x is an F（p.36）。Maria 可能是别的课的学生，也有 UTORid。",
+                  "en": "All F are G; x is a G; so x is an F."
+                }
+              },
+              {
+                "text": {
+                  "en": "All UTM students own a yacht. Every yacht owner is a millionaire. So all UTM students are millionaires.",
+                  "zh": "所有 UTM 学生都有游艇。每个游艇主人都是百万富翁。所以所有 UTM 学生都是百万富翁。"
+                },
+                "answer": "valid",
+                "why": {
+                  "zh": "前提是假的，但假如前提都真，结论就必须真（p.29）。",
+                  "en": "False premises, but the conclusion would follow."
+                }
+              },
+              {
+                "text": {
+                  "en": "Some mammals can fly. Bats are mammals. So bats can fly.",
+                  "zh": "有些哺乳动物会飞。蝙蝠是哺乳动物。所以蝙蝠会飞。"
+                },
+                "answer": "invalid",
+                "why": {
+                  "zh": "p.32 的课堂题：“有些”不保证会飞的就是蝙蝠。本站的同形式反例：Some mammals can fly. Dogs are mammals. So dogs can fly.（前提真、结论假）",
+                  "en": "The same form takes us from true premises to 'dogs can fly'."
+                }
+              },
+              {
+                "text": {
+                  "en": "The bus is late or the schedule changed. The bus is not late. So the schedule changed.",
+                  "zh": "要么公交晚点了，要么时刻表改了。公交没晚点。所以时刻表改了。"
+                },
+                "answer": "valid",
+                "why": {
+                  "zh": "disjunctive syllogism：P or Q; Not-P; so Q（p.34）。本站自编的例子。",
+                  "en": "Disjunctive syllogism."
+                }
+              },
+              {
+                "text": {
+                  "en": "If it rains, the game is cancelled. If the game is cancelled, we get a refund. So if it rains, we get a refund.",
+                  "zh": "如果下雨，比赛就取消。如果比赛取消，我们就能退款。所以如果下雨，我们就能退款。"
+                },
+                "answer": "valid",
+                "why": {
+                  "zh": "chain：If P then Q; If Q then R; so If P then R（p.34）。本站自编的例子。",
+                  "en": "Chain."
+                }
+              },
+              {
+                "text": {
+                  "en": "If it's a loonie, it's a coin. It's not a loonie. So it's not a coin.",
+                  "zh": "如果它是 loonie，它就是硬币。它不是 loonie。所以它不是硬币。"
+                },
+                "answer": "invalid",
+                "why": {
+                  "zh": "If P then Q; Not-P; so Not-Q。一枚 quarter 不是 loonie，却是硬币。第 9 讲 p.7–8 叫它 denying the antecedent，这个例子也来自第 9 讲 p.8。",
+                  "en": "A quarter is not a loonie but is a coin."
+                }
+              }
+            ]
+          },
+          "caption": {
+            "zh": "十个论证：前七个来自本讲课件，第 8、9 个是本站按 p.34 的有效形式自编的，第 10 个来自第 9 讲 p.8（无效形式）。",
+            "en": "Seven arguments from Lecture 4, two of ours built on p.34's valid forms, and one invalid form from Lecture 9, p.8."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "modus ponens 肯定的是前件（P），modus tollens 否定的是后件（Q）。反过来（肯定后件、否定前件）都无效。",
+              "en": "Affirm the antecedent or deny the consequent; the other two moves are invalid."
+            },
+            {
+              "zh": "看形式不看内容：一个论证有效，当且仅当它的逻辑形式有效（p.33）。",
+              "en": "An argument is valid iff its logical form is valid."
+            },
+            {
+              "zh": "Not-Q 常常换了说法：lights are off = not on；closed = not open。先翻译成 P、Not-P，再认形式。",
+              "en": "Translate 'off' and 'closed' into not-Q and not-P first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11-refutation-by-counterexample",
+      "title": {
+        "zh": "反例反驳：同形式、前提真、结论假",
+        "en": "Refutation by counterexample"
+      },
+      "slides": "36-37",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "怎样证明一个论证无效？p.27 说可以描述一个情境；p.36 给了第二种方法：反例反驳（**refutation by counterexample**）——造一个和原论证逻辑形式相同的新论证，它的前提明显真、结论明显假。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.36）",
+            "en": "Course wording (p.36)"
+          },
+          "items": [
+            {
+              "en": "Refutation by Counterexample: Showing that an argument is invalid by producing a second argument with the same logical form whose premises are true and whose conclusion is false.",
+              "zh": "反例反驳：给出第二个论证来证明原论证无效；这个论证和原论证的逻辑形式相同，前提为真，结论为假。"
+            },
+            {
+              "en": "The shared form is All F are G; x is a G; so x is an F.",
+              "zh": "两者共同的形式是：所有 F 都是 G；x 是 G；所以 x 是 F。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.36：UTORid 论证和它的反例",
+            "en": "p.36: the UTORid argument and a counterexample"
+          },
+          "steps": [
+            {
+              "zh": "原论证：",
+              "en": "P1) Every PHL239 student has a UTORid.\nP2) Maria has a UTORid.\n--------\nC) Maria is a PHL239 student."
+            },
+            {
+              "zh": "找形式：F = PHL239 student，G = has a UTORid，x = Maria → All F are G; x is a G; so x is an F。"
+            },
+            {
+              "zh": "换成谁都知道真假的内容（p.36 标了 T 和 F）：",
+              "en": "P1) All cats are mammals. (T)\nP2) Clifford is a mammal. (T)\n--------\nC) Clifford is a cat. (F)"
+            },
+            {
+              "zh": "同形式、前提真、结论假 → 这个形式无效 → 原论证无效（Maria 可能是别的课的学生，同样有 UTORid）。"
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "写反例的四步",
+            "en": "Four steps to a counterexample"
+          },
+          "items": [
+            {
+              "en": "Write the argument in standard form.",
+              "zh": "把原论证写成标准形式。"
+            },
+            {
+              "en": "Find its logical form: replace the subject matter with P, Q, F, G and x.",
+              "zh": "找出逻辑形式：用字母替换具体内容。"
+            },
+            {
+              "en": "Fill the same form with content whose truth-values everyone knows: true premises, false conclusion.",
+              "zh": "用大家都知道真假的内容填同一个形式：前提真，结论假。"
+            },
+            {
+              "en": "Conclude: the form is invalid, so the original argument is invalid.",
+              "zh": "下结论：这个形式无效，所以原论证无效。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "攻略说：“按这个连招（形式）打，必定通关。”你照同一个连招打，每一步都按对了（前提真），却没通关（结论假）——这一局就证明了这个连招不能“保证”通关。反例就是这样一局。",
+          "limit": "游戏有随机性；反例没有运气成分。还有，反例里前提和结论的真假必须是大家公认的（比如“猫是哺乳动物”），不能是还有争议的说法。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"All vegans avoid meat. Jordan avoids meat. So Jordan is a vegan.\"\nWhich argument refutes this one by counterexample?",
+            "zh": "（课件 p.37 课堂题）“所有纯素食者都不吃肉。Jordan 不吃肉。所以 Jordan 是纯素食者。”哪个论证能用反例反驳它？"
+          },
+          "options": [
+            {
+              "en": "All dogs are reptiles. Plato was a reptile. So Plato was a dog.",
+              "zh": "所有狗都是爬行动物。Plato 是爬行动物。所以 Plato 是狗。"
+            },
+            {
+              "en": "All dogs are mammals. Plato was a dog. So Plato was a mammal.",
+              "zh": "所有狗都是哺乳动物。Plato 是狗。所以 Plato 是哺乳动物。"
+            },
+            {
+              "en": "All dogs are mammals. Plato was a mammal. So Plato was a dog.",
+              "zh": "所有狗都是哺乳动物。Plato 是哺乳动物。所以 Plato 是狗。"
+            },
+            {
+              "en": "All Greeks are human. Plato was human. So Plato was Greek.",
+              "zh": "所有希腊人都是人。Plato 是人。所以 Plato 是希腊人。"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。原论证的形式是 All F are G; x is a G; so x is an F（和 p.36 一样）。反例要同时满足三条：同形式、前提真、结论假。C：所有狗都是哺乳动物（真）；Plato（古希腊哲学家，是人，所以是哺乳动物）是哺乳动物（真）；结论 Plato 是狗（假）——三条全中。A 形式对，但前提是假的（狗不是爬行动物）。B 形式不同：它是 x is an F; All F are G; so x is a G，是有效形式。D 形式对、前提真，但结论 Plato 是希腊人也是真的，没有出现“前提真、结论假”。",
+            "en": "C has the same form (All F are G; x is a G; so x is an F), true premises and a false conclusion. A has false premises, B has a different, valid form, and D's conclusion is true."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "考试这样写",
+            "en": "Write it like this"
+          },
+          "items": [
+            {
+              "en": "The argument has the form: All F are G; x is a G; so x is an F.",
+              "zh": "这个论证的形式是：所有 F 都是 G；x 是 G；所以 x 是 F。"
+            },
+            {
+              "en": "Here is a counterexample with the same form: All cats are mammals. Clifford is a mammal. So Clifford is a cat. Its premises are true, but its conclusion is false.",
+              "zh": "这是一个同形式的反例：……它的前提真，结论却假。"
+            },
+            {
+              "en": "So the form is invalid, and the original argument is invalid.",
+              "zh": "所以这个形式无效，原论证也无效。"
+            }
+          ]
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Show that this argument is invalid by refutation by counterexample, and explain why your counterexample works: \"If a post breaks the rules, Instagram takes it down. Instagram took my post down. So my post broke the rules.\" (Lecture 4, p.31)",
+            "zh": "用反例反驳证明这个论证无效，并解释你的反例为什么成立：“如果一条帖子违规，Instagram 就会把它删掉。Instagram 删了我的帖子。所以我的帖子违规了。”"
+          },
+          "answer": {
+            "en": "In standard form:\nP1) If a post breaks the rules, Instagram takes it down.\nP2) Instagram took my post down.\n--------\nC) My post broke the rules.\nIts logical form is: If P then Q; Q; so P. Refutation by counterexample means producing a second argument with the same logical form whose premises are true and whose conclusion is false. Said of a quarter:\nP1) If it's a loonie, it's a coin. (T)\nP2) It's a coin. (T)\n--------\nC) It's a loonie. (F)\nBoth premises are true, but the conclusion is false, because a quarter is a coin but not a loonie. So the form is invalid, and since an argument is valid iff its logical form is valid, the Instagram argument is invalid. A situation shows the same thing: the post was fine, but Instagram took it down by mistake.",
+            "zh": "得分点：① 写出标准形式和形式 If P then Q; Q; so P；② 给出同形式的论证，并标明前提真、结论假（quarter 是第 9 讲 p.8 的反例）；③ 说明“同形式 + 前提真 + 结论假 → 形式无效 → 原论证无效”（p.33、p.36）；④ 加分：再用 p.27 的方法描述一个情境（误删）；⑤ 可以点名：第 9 讲 p.7 把这种形式叫作 affirming the consequent。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "反例的前提必须真：前提假的同形式论证（vegan 那题的 A）不算反例。",
+              "en": "A counterexample needs true premises."
+            },
+            {
+              "zh": "反例的结论必须假：结论真的同形式论证（D）证明不了什么。",
+              "en": "A counterexample needs a false conclusion."
+            },
+            {
+              "zh": "形式必须相同：换了形式（B）就不是反例。",
+              "en": "A counterexample needs the same logical form."
+            },
+            {
+              "zh": "用大家都知道真假的内容（猫、狗、哺乳动物），别用要查资料才知道真假的句子。",
+              "en": "Use content whose truth-values are obvious."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12-summary",
+      "title": {
+        "zh": "总结：第 4 讲的四句话和一页速查",
+        "en": "Summary: Lecture 4 in four sentences"
+      },
+      "slides": "38-39",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.38 用四句话总结第 4 讲。这四句就是本讲的考试骨架，最好能用英文默写出来。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.38）",
+            "en": "Course wording (p.38)"
+          },
+          "items": [
+            {
+              "en": "The principle of charity: Reconstruct an argument as the best one the arguer could plausibly have intended.",
+              "zh": "宽容原则：把论证重构成论证者可能想表达的最好的那个。"
+            },
+            {
+              "en": "An argument is sound when it's logically valid with true premises, so its conclusion must be true.",
+              "zh": "论证逻辑有效、前提又真时，就是可靠的，所以它的结论一定是真的。"
+            },
+            {
+              "en": "An argument is valid when its premises couldn't be true with its conclusion false.",
+              "zh": "当前提不可能在结论为假的同时都为真时，论证就是有效的。"
+            },
+            {
+              "en": "A conditional is one proposition and asserts neither its antecedent nor its consequent. 'Unless' means 'if not'; 'P only if Q' means 'if P then Q.'",
+              "zh": "条件句是一个命题，既不断言前件，也不断言后件。unless 的意思是 if not；P only if Q 的意思是 if P then Q。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "概念 Concept",
+            "一句话",
+            "页码"
+          ],
+          "rows": [
+            [
+              "Charity 宽容原则",
+              "选对方可能想表达的最好版本；但别超出他合理可能想到的",
+              "p.6–7"
+            ],
+            [
+              "Deductive soundness 演绎可靠",
+              "所有前提真 + 有效；结论一定真",
+              "p.9"
+            ],
+            [
+              "Unsound 不可靠",
+              "对结论一无所知",
+              "p.10"
+            ],
+            [
+              "Truth-value 真值",
+              "每个命题恰好一个；真不等于相信",
+              "p.14"
+            ],
+            [
+              "Conditional 条件句",
+              "一个命题；前件保证后件；不断言任何一半",
+              "p.17, p.20"
+            ],
+            [
+              "Unless / only if",
+              "P unless Q = If not-Q, then P；P only if Q = If P, then Q",
+              "p.19"
+            ],
+            [
+              "Deductive validity 演绎有效",
+              "不可能前提全真而结论假",
+              "p.25"
+            ],
+            [
+              "Valid forms 有效形式",
+              "modus ponens、modus tollens、disjunctive syllogism、chain",
+              "p.34"
+            ],
+            [
+              "Counterexample 反例",
+              "同形式、前提真、结论假 → 无效",
+              "p.36"
+            ]
+          ],
+          "caption": {
+            "zh": "第 4 讲一页速查。",
+            "en": "Lecture 4 at a glance."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "p.39 预告第 5 讲：Most everyday arguments aren't deductively valid but still help us to reason.（大多数日常论证并不演绎有效，但仍然能帮我们推理。）期末评价论证时两样都要会：先问有效吗；不有效，再问有没有归纳力度（**inductive force**）、有多强（第 5 讲 p.40，见期末复习 5）。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which statement is correct, according to Lecture 4?",
+            "zh": "（本站自编）按第 4 讲，哪句话是对的？"
+          },
+          "options": [
+            {
+              "en": "A single proposition can be valid or invalid.",
+              "zh": "单个命题可以有效或无效。"
+            },
+            {
+              "en": "A sound argument can have a false conclusion.",
+              "zh": "可靠论证的结论可以是假的。"
+            },
+            {
+              "en": "'P only if Q' means 'If Q then P'.",
+              "zh": "P only if Q 的意思是 If Q then P。"
+            },
+            {
+              "en": "A conditional asserts neither its antecedent nor its consequent.",
+              "zh": "条件句既不断言前件，也不断言后件。"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "D 是 p.38 总结的原话。A 错：有效性只属于论证（p.25）。B 错：可靠论证的结论一定真（p.9）。C 方向反了：P only if Q = If P then Q（p.19）。",
+            "en": "D is Lecture 4's own summary. Validity belongs to arguments, a sound argument's conclusion must be true, and 'P only if Q' means 'If P then Q'."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "valid（有效）vs sound（可靠）vs true（真）：有效看联系；可靠 = 有效 + 前提真；真假属于命题。",
+              "en": "Valid vs sound vs true."
+            },
+            {
+              "zh": "modus ponens vs 肯定后件；modus tollens vs 否定前件（后两个由第 9 讲 p.7 命名，都无效）。",
+              "en": "Modus ponens vs affirming the consequent; modus tollens vs denying the antecedent."
+            },
+            {
+              "zh": "unless 只给一个方向；only if 后面是后件；iff 才是两个方向。",
+              "en": "'Unless' and 'only if' give one direction; 'iff' gives both."
+            },
+            {
+              "zh": "不可靠的论证 ≠ 结论假；有效 + 结论假 → 至少一个前提假。",
+              "en": "An unsound argument says nothing about its conclusion."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "en": "Assessing an argument asks two questions: does the conclusion follow (validity), and are the premises true? A valid argument with true premises is sound.",
+      "zh": "评价论证问两个问题：结论跟得上吗（有效性）？前提是真的吗？有效而且前提都真，就是可靠。"
+    },
+    {
+      "en": "The principle of charity: when more than one reconstruction is available, choose the best argument the arguer could plausibly have intended, but don't go beyond what the arguer could reasonably have had in mind.",
+      "zh": "宽容原则：有几种重构可选时，选对方可能想表达的最好论证；但不要超出对方合理可能想到的内容。"
+    },
+    {
+      "en": "An argument is deductively sound when all of its premises are true and it is logically valid; a sound argument's conclusion must be true.",
+      "zh": "所有前提都真且逻辑有效，论证就是演绎可靠的；可靠论证的结论一定真。"
+    },
+    {
+      "en": "If an argument is unsound, you have learned nothing about its conclusion; if it is valid and its conclusion is false, at least one premise is false.",
+      "zh": "论证不可靠，你对结论一无所知；论证有效而结论假，至少一个前提是假的。"
+    },
+    {
+      "en": "Every proposition has exactly one truth-value; 'That's true for me' only shows what the speaker believes.",
+      "zh": "每个命题恰好有一个真值；“对我来说是真的”只表明说话人相信什么。"
+    },
+    {
+      "en": "A conditional is one proposition that asserts neither its antecedent nor its consequent; 'P unless Q' is 'If not-Q, then P', and 'P only if Q' is 'If P then Q'.",
+      "zh": "条件句是一个命题，既不断言前件也不断言后件；P unless Q = If not-Q, then P；P only if Q = If P then Q。"
+    },
+    {
+      "en": "An argument is valid iff it would be impossible for all its premises to be true and its conclusion false; validity belongs to arguments, and truth to propositions.",
+      "zh": "论证有效，当且仅当不可能前提全真而结论假；有效属于论证，真假属于命题。"
+    },
+    {
+      "en": "Modus ponens, modus tollens, disjunctive syllogism and chain are valid forms; to show that an argument is invalid, describe a situation with true premises and a false conclusion, or give a counterexample of the same form.",
+      "zh": "肯定前件式、否定后件式、选言三段论和链式是有效形式；证明无效，就描述一个前提真、结论假的情境，或者给一个同形式的反例。"
+    }
+  ],
+  "examFocus": [
+    {
+      "en": "Pick the premise that charity requires you to add, and say where charity stops.",
+      "zh": "选择题：补哪个前提才能连起前提和结论；简答题：定义 charity 和它的界限。",
+      "sectionId": "s02-principle-of-charity"
+    },
+    {
+      "en": "Say what follows when an argument is unsound, or valid with a false conclusion, or invalid with a false conclusion.",
+      "zh": "选择题：只有“有效 + 结论假”能推出“至少一个前提假”。",
+      "sectionId": "s04-what-follows-when-an-argument-fails"
+    },
+    {
+      "en": "Rewrite 'unless' and 'only if' sentences as 'if… then…' and say what a conditional asserts.",
+      "zh": "选择题：unless = if not；only if 后面是后件；条件句既不断言前件，也不断言后件。",
+      "sectionId": "s07-unless-only-if-and-assertion"
+    },
+    {
+      "en": "Define deductive validity and deductive soundness and distinguish them with an example.",
+      "zh": "简答题：先写定义原话，再用 Argument A 举例（有效但不可靠）。",
+      "sectionId": "s08-deductive-validity"
+    },
+    {
+      "en": "Judge whether an argument is valid, ignoring the actual truth-values.",
+      "zh": "选择题：先假设前提全真，问结论还能不能假；别被实际真假带偏。",
+      "sectionId": "s09-judging-validity"
+    },
+    {
+      "en": "Name the valid form of an argument: modus ponens, modus tollens, disjunctive syllogism or chain.",
+      "zh": "选择题：先把句子翻成 P、Not-P、Q、Not-Q，再认形式。",
+      "sectionId": "s10-logical-form-and-valid-forms"
+    },
+    {
+      "en": "Show that an argument is invalid by refutation by counterexample.",
+      "zh": "简答题：写出形式 → 给一个同形式、前提真、结论假的论证 → 下结论。",
+      "sectionId": "s11-refutation-by-counterexample"
+    }
+  ]
+}

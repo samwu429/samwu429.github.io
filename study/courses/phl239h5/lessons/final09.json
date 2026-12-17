@@ -1,0 +1,2213 @@
+{
+  "id": "final09",
+  "kind": "final",
+  "number": 9,
+  "title": {
+    "zh": "第 9 讲 伪推理与谬误",
+    "en": "Lecture 9: Pseudo-Reasoning and Fallacies"
+  },
+  "sources": [
+    {
+      "file": "2026C_PHL239_9_Fallacies.pdf",
+      "pages": 42
+    }
+  ],
+  "estimatedMinutes": 45,
+  "oneLiner": {
+    "zh": "伪推理是看起来给了好理由、其实没有的论证。本单元按第 9 讲的顺序讲三类：形式谬误（补齐前提仍然推不出来：肯定后件、否定前件、从“是”推“应该”、基础比率谬误）；实质谬误（要靠一个错误的笼统前提：多数人信念、攻击论证者、诉诸权威、完美主义、因果谬误、弱类比、认识谬误、诉诸无知等）；有缺陷的论证技巧（偷换概念、红鲱鱼、假两难、滑坡、稻草人、窃取论题）。最后一张表把它们全部列出。",
+    "en": "Pseudo-reasoning is an argument that appears to give good reasons but doesn't: formal fallacies, substantive fallacies (which depend on a false general premise), and faulty argument techniques."
+  },
+  "outcomes": [
+    {
+      "zh": "能用课件原话定义伪推理、谬误、形式谬误、实质谬误和有缺陷的论证技巧，并说清它们的区别。",
+      "en": "Define pseudo-reasoning, fallacy, formal fallacy, substantive fallacy and faulty argument technique in the course's words, and tell them apart."
+    },
+    {
+      "zh": "能认出条件句论证的四种形式（包括 only if 的句子），用反例证明肯定后件和否定前件无效，并解释从“是”推“应该”和基础比率谬误错在哪。",
+      "en": "Name the four conditional forms (including \"only if\" conditionals), show with a counterexample that affirming the consequent and denying the antecedent are invalid, and explain what goes wrong in deriving \"ought\" from \"is\" and in the base rate fallacy."
+    },
+    {
+      "zh": "能认出每一种实质谬误，并在标准形式里用 Implicit 写出它依赖的错误笼统前提。",
+      "en": "Identify each substantive fallacy and write out the false general premise it depends on as an implicit premise in standard form."
+    },
+    {
+      "zh": "能认出六种有缺陷的论证技巧，用课件的说法（比如稻草人测试）说明错在哪，并在长答题里重构和评价含有这些毛病的段落。",
+      "en": "Spot the six faulty argument techniques, explain what is wrong with each in the slides' terms (such as the straw-man test), and reconstruct and evaluate a passage that contains them."
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01-plan-and-map",
+      "title": {
+        "zh": "第 9 讲在讲什么：从修辞手法到伪推理",
+        "en": "What Lecture 9 is about: from rhetorical ploys to pseudo-reasoning"
+      },
+      "slides": "2-3",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第 9 讲（11 月 17 日）讲伪推理（**pseudo-reasoning**）：看起来给了好理由、其实没有的论证。先讲两类谬误（**fallacy**），再讲有缺陷的论证技巧（**faulty argument technique**）。本单元的页码是幻灯片右下角印的数字；题目页没印页码，按顺序数（p.8 后面那道题就是 p.9）。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "这份课件的 RAT（**Readiness Assessment Test**，课前小测）部分只有一张没有页码的标题页和 p.3 的 Plan for Today，没有 RAT 题目，本站不编。下面的选择题来自课件里的 9 道课堂题（Question，p.9–33），每道都标了页码；另有几道标明“本站自编”的练习。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.3）",
+            "en": "Course wording (p.3)"
+          },
+          "items": [
+            {
+              "en": "We've seen ways in which people can try to persuade by presenting what seems like an argument but isn't (rhetorical ploys).",
+              "zh": "我们已经见过：人们可以拿出一个“看起来像论证、其实不是论证”的东西来说服人（修辞手法）。"
+            },
+            {
+              "en": "Today we're going to look at some common ways that genuine arguments can go wrong (pseudo-reasoning). We'll look at two kinds of fallacy and then faulty argument techniques.",
+              "zh": "今天看真正的论证常见的出错方式（伪推理）：先看两类谬误，再看有缺陷的论证技巧。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "对比 Compare",
+            "修辞手法 Rhetorical ploy（第 3 讲）",
+            "伪推理 Pseudo-reasoning（第 9 讲）"
+          ],
+          "rows": [
+            [
+              "是不是论证",
+              "不是：看起来像在给理由，其实说服靠的是别的东西（第 3 讲 p.23：Non-argumentative）",
+              "是：真的有前提和结论（第 3 讲 p.23：Argumentative）"
+            ],
+            [
+              "错在哪",
+              "根本没给出真正的理由",
+              "给了理由，但理由不能证成结论"
+            ],
+            [
+              "重构时怎么处理",
+              "删掉（第 6 讲 p.32：Cut ... rhetorical ploys）或化解，再看剩下的有没有论证",
+              "写成标准形式，补出隐含前提，再指出哪一步出错"
+            ]
+          ],
+          "caption": {
+            "zh": "第 3 讲 p.23：谬误和修辞手法都看起来像论证、都没给出好理由；区别在于有没有真的论证。",
+            "en": "Lecture 3, p.23: both look like arguments without giving good reasons; only a fallacy is a real argument."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "它在整门课里的位置：第 11 讲 p.35 把课程归成四个问题。第 9 讲属于第四问 “Do the reasons actually support the belief?”（理由真的支持这个信念吗？），要做的是 “Test validity and inductive force, and identify fallacies”，和第 4、5、7 讲放在一起。"
+        },
+        {
+          "type": "analogy",
+          "zh": "修辞手法像外卖 App 上的“爆款”“必点”标签：没告诉你为什么好吃，只是让你想点。伪推理像一条讲了理由的差评：“我吃完就拉肚子，所以这家店不干净。”理由有了，可推不出结论：拉肚子也可能是别的原因。",
+          "limit": "现实里两者常混在一起。考试先问“有没有前提和结论”：有，就当论证来重构和评价。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "伪推理不是“没有论证”：它是真的论证，只是推得不好。“看起来像论证、其实不是”的是修辞手法（p.3，第 3 讲）。"
+            },
+            {
+              "zh": "谬误是论证的毛病，不是“说了假话”：谬误的前提和结论可以全都是真的（p.5）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "According to Lecture 9, how does pseudo-reasoning differ from a rhetorical ploy?",
+            "zh": "（本站自编）按第 9 讲，伪推理和修辞手法有什么不同？"
+          },
+          "options": [
+            {
+              "en": "Pseudo-reasoning has no premises; a rhetorical ploy has premises.",
+              "zh": "伪推理没有前提；修辞手法有前提。"
+            },
+            {
+              "en": "Pseudo-reasoning is a genuine argument that goes wrong; a rhetorical ploy only seems like an argument.",
+              "zh": "伪推理是出了错的真论证；修辞手法只是看起来像论证。"
+            },
+            {
+              "en": "Pseudo-reasoning always has a false conclusion.",
+              "zh": "伪推理的结论总是假的。"
+            },
+            {
+              "en": "They are two names for the same thing.",
+              "zh": "两者是同一件事的两个名字。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "p.3：修辞手法是“看起来像论证、其实不是”；伪推理是“真正的论证出了错”。第一项正好说反了。第三项错：谬误的前提和结论都可能是真的（p.5 的 Talia 例子）。第四项错：课件把两者分开讲。",
+            "en": "A rhetorical ploy only seems like an argument; pseudo-reasoning is a genuine argument that goes wrong (p.3)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02-three-kinds",
+      "title": {
+        "zh": "伪推理的三类：形式谬误、实质谬误、有缺陷的论证技巧",
+        "en": "Three kinds of pseudo-reasoning: formal fallacies, substantive fallacies, faulty argument techniques"
+      },
+      "slides": "4-6",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "先记住整讲的“地图”。伪推理（**pseudo-reasoning**）分两大类：谬误（**fallacy**）和有缺陷的论证技巧（**faulty argument technique**）。谬误又分形式谬误（**formal fallacy**）和实质谬误（**substantive fallacy**）。本讲的每一个名字都挂在这棵树上。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.4–6）",
+            "en": "Course wording (pp. 4-6)"
+          },
+          "items": [
+            {
+              "en": "Pseudo-Reasoning: An argument that appears to give good reasons for accepting its conclusion, but doesn't.",
+              "zh": "伪推理：一个看起来给出了接受结论的好理由、其实没有的论证。（p.4）"
+            },
+            {
+              "en": "Fallacy: An argument with an \"inappropriate connection\" between its premises and conclusion such that the premises fail to justify the conclusion.",
+              "zh": "谬误：前提和结论之间有“不恰当的联系”，以至于前提不能证成结论的论证。（p.5）"
+            },
+            {
+              "en": "Formal Fallacy: An argument that's neither valid nor inductively forceful, even when every implicit premise has been made explicit.",
+              "zh": "形式谬误：即使把所有隐含前提都写出来，仍然既不有效、也没有归纳力度的论证。（p.6）"
+            },
+            {
+              "en": "Substantive Fallacy: An argument that depends on a false, very general implicit premise that has nothing to do with its subject matter.",
+              "zh": "实质谬误：依赖一个错误的、非常笼统的隐含前提的论证，而这个前提和论证的话题本身没有关系。（p.6）"
+            }
+          ]
+        },
+        {
+          "type": "tree",
+          "root": {
+            "label": "Pseudo-reasoning 伪推理",
+            "shape": "node",
+            "children": [
+              {
+                "label": "Fallacies 谬误",
+                "shape": "node",
+                "children": [
+                  {
+                    "label": "Formal 形式谬误",
+                    "shape": "leaf"
+                  },
+                  {
+                    "label": "Substantive 实质谬误",
+                    "shape": "leaf"
+                  }
+                ]
+              },
+              {
+                "label": "Faulty argument techniques 有缺陷的论证技巧",
+                "shape": "leaf"
+              }
+            ]
+          },
+          "caption": {
+            "zh": "课件 p.4 的分类图（中文是本站加的）。",
+            "en": "The classification on p.4."
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "valid",
+              "zh": "有效",
+              "hint": "第 4 讲 p.25：不可能前提全真而结论假；前提真，结论就必然真。"
+            },
+            {
+              "en": "inductively forceful",
+              "zh": "有归纳力度",
+              "hint": "第 5 讲 p.10：不是有效的，但在前提下，结论的条件概率大于 1/2。"
+            },
+            {
+              "en": "implicit premise",
+              "zh": "隐含前提",
+              "hint": "第 6 讲 p.11：论证者假定了、但没说出来的前提。"
+            },
+            {
+              "en": "justify",
+              "zh": "证成",
+              "hint": "给出足够的理由，让人有理由接受结论。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.5 的例子：Talia 取关了我吗？",
+            "en": "The p.5 example: did Talia unfollow me?"
+          },
+          "steps": [
+            {
+              "zh": "原话：“如果 Talia 取关了我，她就不会再给我的帖子点赞。她已经不点赞了。所以她取关了我。”",
+              "en": "\"If Talia unfollowed me, she'd have stopped liking my posts. She has stopped liking them. So she unfollowed me.\""
+            },
+            {
+              "zh": "课件说：两个前提和结论可能全都是真的。",
+              "en": "The premises and the conclusion could all be true."
+            },
+            {
+              "zh": "可这个论证仍然是谬误：她不点赞，也可能是因为她暂时不用这个 App 了（taking a break from the app）。",
+              "en": "But the argument is nevertheless fallacious: she might have stopped liking your posts because she's taking a break from the app."
+            },
+            {
+              "zh": "也就是说，前提都真时结论仍可能是假的：前提和结论之间的联系“不恰当”。按 p.7 的表，这个形式就是肯定后件（**affirming the consequent**）（本站的判断）。",
+              "en": "The premises can be true while the conclusion is false. By the table on p.7, this form is affirming the consequent (our observation)."
+            }
+          ],
+          "answer": {
+            "zh": "判断谬误看的是“前提能不能支持结论”，不看前提或结论碰巧真不真。",
+            "en": "A fallacy is about the connection between the premises and the conclusion, not about whether they happen to be true."
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            "类型 Kind",
+            "毛病在哪里",
+            "补出隐含前提以后",
+            "本讲的例子"
+          ],
+          "rows": [
+            [
+              "形式谬误 Formal fallacy（p.6）",
+              "推理形式本身不行：演绎或归纳逻辑上无效的推论（p.34）",
+              "仍然既不有效、也没有归纳力度",
+              "肯定后件、否定前件、从“是”推“应该”、基础比率谬误"
+            ],
+            [
+              "实质谬误 Substantive fallacy（p.6）",
+              "依赖一个错误的、非常笼统、和话题无关的隐含前提",
+              "推理通了（有效或有归纳力度），但那个笼统前提是假的，所以论证不可靠（unsound）",
+              "多数人信念、三种攻击论证者的谬误、诉诸权威、完美主义、混淆道德与合法、三种因果谬误、弱类比、认识谬误、诉诸无知"
+            ],
+            [
+              "有缺陷的论证技巧 Faulty argument technique（p.27）",
+              "其他具体毛病：既不是形式无效，也不是错误的笼统前提",
+              "毛病还在：词义前后不同、理由离题、漏了选项、链条没证据、歪曲对方、前提预设结论",
+              "偷换概念、红鲱鱼、假两难、滑坡、稻草人、窃取论题"
+            ]
+          ],
+          "caption": {
+            "zh": "例子的归类按课件的分节（p.7–33）；中间两列的中文说明是本站的。",
+            "en": "The grouping follows the deck's sections (pp. 7-33); the explanations are ours."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "把论证想成照菜谱做菜。形式谬误：菜谱本身就错，照着做也做不出这道菜。实质谬误：菜谱没错，但用了一样坏掉的“万能调料”（一个错误的笼统前提）。有缺陷的论证技巧：其他毛病，比如偷偷换了食材、端上来一道无关的菜、只给你两个选项。",
+          "limit": "只帮你记三类的区别；考试要写课件的定义原话。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "形式谬误的关键是“补齐隐含前提以后仍然”：既不有效、也没有归纳力度。实质谬误补上前提以后推理就通了，毛病在那个前提是假的。"
+            },
+            {
+              "zh": "实质谬误的隐含前提有三个特征：错误的（false）、非常笼统（very general）、和话题无关（nothing to do with its subject matter）。"
+            },
+            {
+              "zh": "谬误 ≠ 结论是假的。Talia 的例子里结论可能是真的，论证照样是谬误。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which statement about fallacies is true, according to Lecture 9?",
+            "zh": "（本站自编）按第 9 讲，关于谬误，下面哪句是对的？"
+          },
+          "options": [
+            {
+              "en": "A fallacy always has a false conclusion.",
+              "zh": "谬误的结论总是假的。"
+            },
+            {
+              "en": "A fallacy always has at least one false stated premise.",
+              "zh": "谬误至少有一个写出来的前提是假的。"
+            },
+            {
+              "en": "The premises and the conclusion of a fallacious argument could all be true.",
+              "zh": "一个谬误论证的前提和结论可能全都是真的。"
+            },
+            {
+              "en": "A fallacy is something that only looks like an argument.",
+              "zh": "谬误只是看起来像论证的东西。"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "p.5 原话：The premises and the conclusion could all be true, but the argument is nevertheless fallacious. 所以第一、二项都错：谬误错在前提和结论之间的联系。第四项说的是修辞手法（p.3）；谬误是真的论证。",
+            "en": "p.5: the premises and the conclusion could all be true, but the argument is still fallacious."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s03-conditional-fallacies",
+      "title": {
+        "zh": "形式谬误①：肯定后件和否定前件",
+        "en": "Formal fallacies 1: affirming the consequent and denying the antecedent"
+      },
+      "slides": "7-9",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "先复习第 4 讲：条件句（**conditional**）“if P then Q”里，P 是前件（**antecedent**），Q 是后件（**consequent**）。p.7：四种论证形式都有“if P then Q”这个前提，另一个前提肯定（**affirm**）或否定（**deny**）P 或 Q。两种有效（**valid**），两种无效（**invalid**）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "p.7",
+            "肯定 Affirm",
+            "否定 Deny"
+          ],
+          "rows": [
+            [
+              "前件 Antecedent (P)",
+              "P, so Q\nModus ponens（肯定前件式）：Valid",
+              "Not-P, so not-Q\nDenying the antecedent（否定前件）：Invalid"
+            ],
+            [
+              "后件 Consequent (Q)",
+              "Q, so P\nAffirming the consequent（肯定后件）：Invalid",
+              "Not-Q, so not-P\nModus tollens（否定后件式）：Valid"
+            ]
+          ],
+          "caption": {
+            "zh": "课件 p.7 的表。每种形式都还有一个前提：if P then Q。modus ponens 和 modus tollens 在第 4 讲 p.34 学过。",
+            "en": "The table on p.7. Every form also has the premise if P then Q."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.7–8）",
+            "en": "Course wording (pp. 7-8)"
+          },
+          "items": [
+            {
+              "en": "Each form has if P then Q as a premise along with another premise affirming or denying either P or Q.",
+              "zh": "每种形式都有“if P then Q”这个前提，再加一个肯定或否定 P 或 Q 的前提。（p.7）"
+            },
+            {
+              "en": "Affirming the consequent:\nP1) If it's a loonie, it's a coin.\nP2) It's a coin.\n--------\nC) It's a loonie.",
+              "zh": "肯定后件（p.8）：\nP1）如果它是 loonie（加拿大的一元硬币），它就是硬币。\nP2）它是硬币。\n--------\nC）它是 loonie。"
+            },
+            {
+              "en": "Denying the antecedent:\nP1) If it's a loonie, it's a coin.\nP2) It's not a loonie.\n--------\nC) It's not a coin.",
+              "zh": "否定前件（p.8）：\nP1）如果它是 loonie，它就是硬币。\nP2）它不是 loonie。\n--------\nC）它不是硬币。"
+            },
+            {
+              "en": "Counterexample: A quarter.",
+              "zh": "反例：一枚 quarter（25 分硬币）。"
+            },
+            {
+              "en": "These mistake if P then Q for P if and only if Q (Lecture 4).",
+              "zh": "这两种错误把“如果 P 那么 Q”误当成了“P 当且仅当 Q”（第 4 讲）。"
+            },
+            {
+              "en": "Beware: \"If you clean your room, you can go to the party\" is often meant as if and only if.",
+              "zh": "注意：“你把房间打扫干净，就可以去派对”通常的意思是“当且仅当”。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "用一枚 quarter 推翻两种形式",
+            "en": "One quarter refutes both forms"
+          },
+          "steps": [
+            {
+              "zh": "第 6 讲 p.33：要证明论证无效，就描述一个“前提都真、结论却假”的情况。这里的情况是：手里拿的是一枚 quarter。",
+              "en": "To show invalidity, describe a situation with true premises and a false conclusion: the object is a quarter."
+            },
+            {
+              "zh": "肯定后件：P1“如果是 loonie，就是硬币”真；P2“它是硬币”真；C“它是 loonie”假。",
+              "en": "Affirming the consequent: P1 true, P2 true, C false."
+            },
+            {
+              "zh": "否定前件：P1 真；P2“它不是 loonie”真；C“它不是硬币”假。",
+              "en": "Denying the antecedent: P1 true, P2 true, C false."
+            },
+            {
+              "zh": "两个论证都可能前提全真、结论为假，按第 4 讲 p.25 的定义，两个都无效。",
+              "en": "Both can have true premises and a false conclusion, so both are invalid."
+            }
+          ],
+          "answer": {
+            "zh": "一枚 quarter 同时推翻肯定后件和否定前件。",
+            "en": "A quarter makes the premises true and the conclusion false in both arguments, so both are invalid."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "人为什么会犯这两个错？p.8 说：把“if P then Q”误当成了“P if and only if Q”（当且仅当：两个方向同时成立，第 4 讲 p.17）。日常说话里确实常这样用：“打扫房间就能去派对”往往意思是“打扫了就能去，不打扫就不能去”，也就是当且仅当。所以本站的理解是：语境清楚表明说话人的意思是“当且仅当”时，按宽容原则（**charity**）照“当且仅当”来重构，这时就不算犯错。"
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "认出形式的三步（本站总结）",
+            "en": "Three steps to name the form (our summary)"
+          },
+          "items": [
+            {
+              "en": "1. Rewrite the conditional as \"If P then Q\". \"P only if Q\" means \"If P then Q\" (Lecture 4, p.19).",
+              "zh": "先把条件句改写成“如果 P 那么 Q”。“P only if Q”就是“If P then Q”（第 4 讲 p.19）。"
+            },
+            {
+              "en": "2. Ask what the other premise does: affirm P, deny P, affirm Q, or deny Q.",
+              "zh": "看另一个前提在做什么：肯定 P、否定 P、肯定 Q，还是否定 Q。"
+            },
+            {
+              "en": "3. Read the form off the table: affirm P = modus ponens; deny Q = modus tollens; affirm Q = affirming the consequent; deny P = denying the antecedent.",
+              "zh": "查表：肯定 P = 肯定前件式（有效）；否定 Q = 否定后件式（有效）；肯定 Q = 肯定后件（无效）；否定 P = 否定前件（无效）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"You can get the discount only if you have a membership card. Felix has a membership card. So he got the discount.\" What form does this argument have?",
+            "zh": "（课件 p.9 课堂题）“只有持会员卡才能拿到折扣。Felix 有会员卡。所以他拿到了折扣。”这个论证是什么形式？"
+          },
+          "options": [
+            {
+              "en": "Affirming the consequent",
+              "zh": "肯定后件"
+            },
+            {
+              "en": "Modus ponens",
+              "zh": "肯定前件式"
+            },
+            {
+              "en": "Denying the antecedent",
+              "zh": "否定前件"
+            },
+            {
+              "en": "Modus tollens",
+              "zh": "否定后件式"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "第 4 讲 p.19：“P only if Q” = “If P then Q”。所以第一句是：如果你能拿到折扣（P），你就有会员卡（Q）。“Felix 有会员卡”肯定的是后件 Q，结论“他拿到了折扣”是前件 P：Q, so P，就是肯定后件，无效（Felix 有卡，也可能那天没买东西）。Modus ponens 是最大的陷阱：only if 后面的“有会员卡”是后件，不是前件；肯定前件式应该是从“拿到了折扣”推出“有会员卡”。否定前件和 modus tollens 都需要一个否定的前提，这里没有。",
+            "en": "\"P only if Q\" means \"If P then Q\": if you can get the discount, you have a card. \"Felix has a card\" affirms the consequent, so the form is affirming the consequent (invalid)."
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Name the form of the Felix argument (p.9) and show that it is invalid with a counterexample.",
+            "zh": "（Part B 简答题练习，本站自编）说出 Felix 论证（p.9）的形式，并用反例证明它无效。"
+          },
+          "answer": {
+            "en": "Rewriting \"P only if Q\" as \"If P then Q\":\nP1) If you can get the discount, then you have a membership card.\nP2) Felix has a membership card.\n--------\nC) Felix got the discount.\nP2 affirms the consequent (Q), and C is the antecedent (P): Q, so P. So the argument is affirming the consequent, which is invalid. Counterexample: Felix has a membership card but bought nothing that day, so he got no discount; then P1 and P2 are true and C is false. Another argument with the same form also fails: \"You can vote only if you're a citizen. Ten-year-old Maya is a citizen. So Maya can vote.\" Its premises are true and its conclusion is false, because you also have to be at least 18.",
+            "zh": "得分点：① 把 only if 改写成 if…then（第 4 讲 p.19：“P only if Q” means “If P then Q.”），写成标准形式，说清哪一半是前件、哪一半是后件；② 点名形式：肯定后件（affirming the consequent），无效；③ 给反例：描述一个前提都真、结论假的情况（第 6 讲 p.33），或者举一个同形式、前提真、结论假的论证（第 4 讲 p.36 的 refutation by counterexample；投票的例子来自第 4 讲 p.19 的提醒：投票还要年满 18 岁。Maya 是本站编的人名）；④ 写出结论句：所以论证无效。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "肯定后件 vs 肯定前件式（modus ponens）：都是“肯定”，要看肯定的是哪一半。先改写成 if P then Q：肯定前件 P = 有效；肯定后件 Q = 无效。"
+            },
+            {
+              "zh": "否定前件 vs 否定后件式（modus tollens）：否定后件 = 有效；否定前件 = 无效。"
+            },
+            {
+              "zh": "“only if” 后面接的是后件，不是前件（第 4 讲 p.19）。这是 p.9 这道题的陷阱。"
+            },
+            {
+              "zh": "无效 ≠ 结论是假的：Felix 也许真的拿到了折扣，只是这两个前提保证不了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04-ought-from-is",
+      "title": {
+        "zh": "形式谬误②：从“是”推出“应该”",
+        "en": "Formal fallacies 2: deriving \"ought\" from \"is\""
+      },
+      "slides": "10",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第 4 讲 p.16 分过两种主张：描述性的（**descriptive**）说世界是什么样，比如 “Pearson Airport is in Mississauga”；规范性的（**prescriptive**）说应该怎样，比如 “It's wrong to text while driving”。p.10 的规则：规范性的结论，不能只靠描述性的前提有效地推出来。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.10）",
+            "en": "Course wording (p.10)"
+          },
+          "items": [
+            {
+              "en": "A prescriptive conclusion (Lecture 4) can't follow validly from descriptive premises alone.",
+              "zh": "规范性的结论（第 4 讲）不能只从描述性的前提有效地推出。"
+            },
+            {
+              "en": "P1) Hockey Night in Canada has aired on Saturdays for over seventy years.\n--------\nC) It should keep airing on Saturdays.\nInvalid. P1 is descriptive, and C is prescriptive.",
+              "zh": "P1）Hockey Night in Canada 在周六播出已经超过七十年。\n--------\nC）它应该继续在周六播。\n无效。P1 是描述性的，C 是规范性的。"
+            },
+            {
+              "en": "P1) Hockey Night in Canada has aired on Saturdays for over seventy years.\nP2) Any practice that has lasted seventy years should continue.\n--------\nC) It should keep airing on Saturdays.\nValid. P2 is false: Smoking in restaurants and planes was allowed for most of the 1900s.",
+              "zh": "P1）Hockey Night in Canada 在周六播出已经超过七十年。\nP2）任何持续了七十年的做法都应该继续。\n--------\nC）它应该继续在周六播。\n有效。P2 是假的：二十世纪的大部分时间里，餐馆和飞机上都允许吸烟。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "同一个例子的两个版本（p.10）",
+            "en": "Two versions of the same example (p.10)"
+          },
+          "steps": [
+            {
+              "zh": "左边的版本只有一个前提：节目已经播了七十多年（是什么）。结论却说它应该继续播（应该怎样）。",
+              "en": "Left: one descriptive premise and a prescriptive conclusion."
+            },
+            {
+              "zh": "从“是”到“应该”中间缺一座桥，所以无效：前提真、结论假完全可能。",
+              "en": "Nothing bridges 'is' and 'ought', so the argument is invalid."
+            },
+            {
+              "zh": "右边的版本补上了桥：P2“任何持续了七十年的做法都应该继续”。P2 本身是规范性的（说“应该”）。",
+              "en": "Right: P2 is a prescriptive bridge premise."
+            },
+            {
+              "zh": "现在如果 P1、P2 都真，C 就必然真：有效。",
+              "en": "If P1 and P2 were true, C would have to be true: valid."
+            },
+            {
+              "zh": "可 P2 是假的：餐馆和飞机上吸烟也持续了几十年，却不应该继续。",
+              "en": "But P2 is false: smoking in restaurants and planes lasted for decades."
+            }
+          ],
+          "answer": {
+            "zh": "左边：无效。右边：有效，但 P2 是假的，所以不可靠（unsound）。",
+            "en": "Left: invalid. Right: valid, but P2 is false, so it is unsound."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "这一页也示范了第 6 讲的做法：连接前提（**connecting premise**）就算是假的也要补出来（第 6 讲 p.14：Add it even if it's false）。补上以后，问题就从“推不出来”变成了“前提是假的”。后面的实质谬误都是这个思路。"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "descriptive",
+              "zh": "描述性的",
+              "hint": "说事实是什么样：“加拿大有十个省”。"
+            },
+            {
+              "en": "prescriptive",
+              "zh": "规范性的",
+              "hint": "说应该怎样、对不对：“应该”“不该”“是错的”。"
+            },
+            {
+              "en": "sound",
+              "zh": "可靠",
+              "hint": "第 4 讲 p.9：有效，而且所有前提都真。"
+            }
+          ]
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "右边的版本不是“无效”，而是“有效但 P2 是假的”。考试问哪一个无效，选只有描述性前提的那个。"
+            },
+            {
+              "zh": "分类：课件把“从‘是’推‘应该’”放在 Formal Fallacies 一节（p.7–12）：只靠描述性的前提，推不出规范性的结论（p.10）。可右边的版本补上一个规范性的 P2 以后就有效了，问题变成 P2 是假的（这一步和实质谬误的拆法一样）。考试问它属于哪一类，按课件的分节答 formal fallacy；评价具体论证时两步都写（本站的建议）。"
+            },
+            {
+              "zh": "描述性和规范性的主张都有真假（第 4 讲 p.16）。“应该”的句子也可以是假的，比如这里的 P2。"
+            },
+            {
+              "zh": "Hockey Night in Canada 是节目名，照抄英文，不要翻译。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which argument derives \"ought\" from \"is\"?",
+            "zh": "（本站自编）哪个论证是“从‘是’推出‘应该’”？"
+          },
+          "options": [
+            {
+              "en": "Our team has lost five games in a row, so it will probably lose the next one.",
+              "zh": "我们队已经连输五场，所以下一场很可能也会输。"
+            },
+            {
+              "en": "This restaurant has served poutine since 1970, so it should keep serving it.",
+              "zh": "这家餐馆从 1970 年起就卖 poutine，所以它应该继续卖。"
+            },
+            {
+              "en": "Every practice that harms customers should stop. This practice harms customers. So it should stop.",
+              "zh": "凡是伤害顾客的做法都应该停止。这个做法伤害顾客。所以它应该停止。"
+            },
+            {
+              "en": "The bus has been late every morning this week, so it will be late tomorrow.",
+              "zh": "这周每天早上公交都晚点，所以明天也会晚点。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "第二项的前提只描述事实（从 1970 年起就卖），结论却是规范性的“应该继续卖”，中间缺一个规范性前提，所以无效。第三项的结论也是“应该”，但它有一个规范性前提（凡是伤害顾客的做法都应该停止），论证有效，不是这个谬误。第一、四项的结论是描述性的预测，不是“应该”。",
+            "en": "Only the poutine argument moves from purely descriptive premises to a prescriptive conclusion."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s05-base-rate-fallacy",
+      "title": {
+        "zh": "形式谬误③：基础比率谬误（Ravi 是网红吗？）",
+        "en": "Formal fallacies 3: the base rate fallacy (is Ravi an influencer?)"
+      },
+      "slides": "11-12",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第四个形式谬误出在概率上。p.11 先出题，p.12 算答案。基础比率（**base rate**），也叫先验概率（**prior probability**），意思是：还没看证据之前，这件事本来有多常见。只看证据、忽略它，就是基础比率谬误（**base rate fallacy**）。先自己做一下 p.11 的题。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Influencers are the small minority of social media users who inspire the actions of others, typically with about 5,000 followers or more. Suppose 90% of influencers post on Instagram every day, and 10% of other people do. Ravi posts on Instagram every day. How likely is it that he's an influencer?",
+            "zh": "（课件 p.11 课堂题）网红（influencer）是社交媒体用户里的一小部分人，能带动别人的行动，通常有大约 5,000 名以上的粉丝。假设 90% 的网红每天发 Instagram，其他人里有 10% 每天发。Ravi 每天发 Instagram。他是网红的可能性有多大？"
+          },
+          "options": [
+            {
+              "en": "About 90%",
+              "zh": "大约 90%"
+            },
+            {
+              "en": "About 50%",
+              "zh": "大约 50%"
+            },
+            {
+              "en": "Less than 50%",
+              "zh": "低于 50%"
+            },
+            {
+              "en": "You can't tell",
+              "zh": "无法判断"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "p.12 算出来约 0.32（32%），低于 50%。“大约 90%”是最典型的错：90% 是“网红里每天发帖的比例”，不是“每天发帖的人里网红的比例”，把两者混为一谈正好就是忽略了基础比率。“大约 50%”没有根据。“无法判断”看起来稳妥，但题干已经说网红是 small minority（一小部分），p.12 说最多 2–5%；按同一个公式，网红至少要占 10%，结果才会到 50%（本站自己算的），所以能判断：低于 50%。",
+            "en": "p.12 gets about 0.32: the evidence raises the probability, but the base rate is so low that it stays under 50%."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.12）",
+            "en": "Course wording (p.12)"
+          },
+          "items": [
+            {
+              "en": "At most, 2-5% of Instagram users are influencers.",
+              "zh": "最多只有 2–5% 的 Instagram 用户是网红。"
+            },
+            {
+              "en": "Pr(P) is the base rate or prior probability.",
+              "zh": "Pr(P) 是基础比率，也叫先验概率。"
+            },
+            {
+              "en": "The evidence does raise the probability that Ravi is an influencer (from 5% to 32%), but because the base rate is so low, the probability is still low that Ravi is an influencer.",
+              "zh": "证据确实提高了 Ravi 是网红的概率（从 5% 到 32%），但因为基础比率太低，他是网红的概率仍然很低。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expr": "Pr(P|E) = Pr(P) Pr(E|P) / [Pr(P) Pr(E|P) + Pr(¬P) Pr(E|¬P)] = (0.05)(0.90) / [(0.05)(0.90) + (0.95)(0.10)] ≈ 0.32",
+          "zh": "p.12 用贝叶斯定理（**Bayes' theorem**）算。分子：本来是网红、又每天发帖的那部分；分母：所有每天发帖的人（网红里的加上非网红里的）。",
+          "where": [
+            {
+              "symbol": "P",
+              "zh": "Ravi 是网红（要判断的假设）"
+            },
+            {
+              "symbol": "E",
+              "zh": "Ravi 每天发 Instagram（证据，evidence）"
+            },
+            {
+              "symbol": "Pr(P) = 0.05",
+              "zh": "基础比率：用户里网红的比例（取 p.12 的上限 5%）"
+            },
+            {
+              "symbol": "Pr(E|P) = 0.90",
+              "zh": "网红里每天发帖的比例"
+            },
+            {
+              "symbol": "Pr(¬P) = 0.95",
+              "zh": "不是网红的比例（¬ 读作 not）"
+            },
+            {
+              "symbol": "Pr(E|¬P) = 0.10",
+              "zh": "非网红里每天发帖的比例"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "用 1000 个用户数一遍（本站的算法，结果和 p.12 一样）",
+            "en": "Counting 1,000 users (our method; same result as p.12)"
+          },
+          "steps": [
+            {
+              "zh": "想象 1000 个 Instagram 用户。基础比率 5%：网红 50 人，其他人 950 人。",
+              "en": "1,000 users: 50 influencers, 950 others."
+            },
+            {
+              "zh": "网红里 90% 每天发帖：50 × 0.90 = 45 人。",
+              "en": "50 × 0.90 = 45 influencers post daily."
+            },
+            {
+              "zh": "其他人里 10% 每天发帖：950 × 0.10 = 95 人。",
+              "en": "950 × 0.10 = 95 others post daily."
+            },
+            {
+              "zh": "每天发帖的一共 45 + 95 = 140 人，其中网红只有 45 人。",
+              "en": "140 daily posters, 45 of them influencers."
+            },
+            {
+              "zh": "45 ÷ 140 ≈ 0.32，也就是约 32%。如果按 2% 算：18 ÷ 116 ≈ 0.16，更低。",
+              "en": "45 / 140 ≈ 0.32; with a 2% base rate, 18 / 116 ≈ 0.16."
+            }
+          ],
+          "answer": {
+            "zh": "约 32%，低于 50%。原因：非网红的人太多，就算其中只有 10% 每天发帖，人数（95）也比每天发帖的网红（45）多。",
+            "en": "About 32%: there are so many non-influencers that even 10% of them (95) outnumber the daily-posting influencers (45)."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "它为什么算形式谬误？“90% 的网红每天发帖；Ravi 每天发帖；所以他很可能是网红”在概率上推不出来：把基础比率算进去，Ravi 是网红的概率只有约 0.32，不到第 5 讲 p.10 要求的 1/2，所以没有归纳力度（**inductive force**）。课件把它放在 Formal Fallacies 这一部分（p.7–12）；p.34 说形式谬误依赖演绎或归纳逻辑上无效的推论，本站的理解是，基础比率谬误属于归纳这一边。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "第 10 讲 p.10 讲代表性启发法（**representativeness heuristic**）时又提到它：Noah 安静、爱沉思、在公交车上读诗，他更可能是诗人还是护士？多数人说诗人，可护士比诗人多得多：Recall the base rate fallacy。分清：谬误是论证的毛病；第 10 讲的认知偏差（**cognitive bias**）是人在判断时的系统性错误。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "把 “90% of influencers post every day” 读成 “90% of daily posters are influencers”：方向反了。Pr(E|P) 不等于 Pr(P|E)。"
+            },
+            {
+              "zh": "证据不是没用：它确实把概率从 5% 提高到了 32%（p.12），只是没高到“很可能”。"
+            },
+            {
+              "zh": "题目没给精确的基础比率时，抓住题干里 small minority 这类词：基础比率低，结论就要大打折扣。课件没说要不要背公式；会用“1000 人”数一遍最不容易错。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06-majority-belief",
+      "title": {
+        "zh": "实质谬误怎么拆：多数人信念 / 普遍做法",
+        "en": "How substantive fallacies work: majority belief/common practice"
+      },
+      "slides": "13",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "实质谬误（**substantive fallacy**）都按同一个套路拆：把论证写成标准形式（**standard form**），补出藏起来的笼统前提，标上 Implicit（隐含前提，**implicit premise**），再说明它是假的。p.13 是第一个例子：多数人信念 / 普遍做法（**majority belief/common practice**）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.13）",
+            "en": "Course wording (p.13)"
+          },
+          "items": [
+            {
+              "en": "\"Everyone shares their streaming password, so there's nothing wrong with it.\"",
+              "zh": "“人人都共享流媒体密码，所以这没什么不对。”"
+            },
+            {
+              "en": "P1) Everyone shares their streaming password.\nP2) Implicit: Whatever everyone does is acceptable.\n--------\nC) Sharing your streaming password is acceptable.",
+              "zh": "P1）人人都共享流媒体密码。\nP2）隐含：大家都做的事就是可以接受的。\n--------\nC）共享流媒体密码是可以接受的。"
+            },
+            {
+              "en": "Both premises are false.",
+              "zh": "两个前提都是假的。"
+            },
+            {
+              "en": "\"Almost everyone\" doesn't help. This makes P1 more plausible but P2 less plausible.",
+              "zh": "改成“几乎人人”也没用：P1 变得更可信，P2 却变得更不可信。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "一步步拆 p.13",
+            "en": "Taking p.13 apart step by step"
+          },
+          "steps": [
+            {
+              "zh": "找结论：“这没什么不对”，也就是“共享流媒体密码是可以接受的”。",
+              "en": "Conclusion: sharing your streaming password is acceptable."
+            },
+            {
+              "zh": "找写出来的理由：P1“人人都共享”。",
+              "en": "Stated premise: everyone shares their password."
+            },
+            {
+              "zh": "问：从 P1 到 C 缺了哪座桥？需要一个把“大家都做”连到“可以接受”的笼统前提：P2“大家都做的事就是可以接受的”。这就是连接前提（**connecting premise**）。",
+              "en": "The connecting premise: whatever everyone does is acceptable."
+            },
+            {
+              "zh": "补上 P2 以后论证有效：如果 P1、P2 都真，C 就必然真。",
+              "en": "With P2 the argument is valid."
+            },
+            {
+              "zh": "评价前提：P1 假（并不是真的人人都共享）；P2 也假（很多人都做的事也可能是错的）。所以论证不可靠。",
+              "en": "Both premises are false, so the argument is unsound."
+            }
+          ],
+          "answer": {
+            "zh": "实质谬误 = 要靠一个错误的笼统前提，论证才通。考试要用 Implicit 把它写出来，再说明它为什么是假的。",
+            "en": "A substantive fallacy works only with a false general premise: write it out with \"Implicit:\" and explain why it is false."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "为什么改成 “Almost everyone” 没用？P1 变成“几乎人人都共享”，更像真的了；可 P2 也得跟着改成“几乎人人都做的事就是可以接受的”，这一条更站不住。补上一头，另一头就漏。"
+        },
+        {
+          "type": "analogy",
+          "zh": "妈妈的经典问题：“别人都去跳河，你也跳吗？”她反驳的正是 P2“大家都做的事就是可以接受的”。",
+          "limit": "妈妈是在反问；考试要把这条笼统前提用 Implicit 写出来，再说明它为什么是假的。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "对比 Compare",
+            "第 3 讲 p.31 Popularity（修辞手法）",
+            "第 9 讲 p.13 Majority belief/common practice（实质谬误）"
+          ],
+          "rows": [
+            [
+              "例子",
+              "Everyone else has it, so you should too.",
+              "Everyone shares their streaming password, so there's nothing wrong with it."
+            ],
+            [
+              "靠什么说服",
+              "感情：怕落后、想合群（第 3 讲把它归入 appeals to specific feelings）",
+              "一个论证：写出来的前提，加上一个错误的笼统前提"
+            ],
+            [
+              "考试怎么答",
+              "题目问 ploy，就答 popularity，说明它靠感情而不是理由",
+              "题目问 fallacy，就补出 Implicit: Whatever everyone does is acceptable，并说明它是假的"
+            ]
+          ],
+          "caption": {
+            "zh": "本站的对比：先看题目问的是第 3 讲的 ploy 还是第 9 讲的 fallacy。",
+            "en": "Our comparison: check whether the question asks for a ploy (Lecture 3) or a fallacy (Lecture 9)."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "补隐含前提时，补“笼统的”那一条（Whatever everyone does is acceptable），不要补成和话题有关的具体前提。实质谬误的定义就是：依赖一个错误的、非常笼统、和话题无关的隐含前提。"
+            },
+            {
+              "zh": "补出来的前提是假的也要照写，不要替论证者编一个更好的前提（第 6 讲 p.14：Add it even if it's false. Don't invent a better premise for the arguer.）。"
+            },
+            {
+              "zh": "隐含前提的标法照课件：P2) Implicit: ……"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Why doesn't changing \"Everyone\" to \"Almost everyone\" rescue the streaming-password argument?",
+            "zh": "（本站自编）为什么把 Everyone 改成 Almost everyone 救不了这个论证？"
+          },
+          "options": [
+            {
+              "en": "It makes both premises true.",
+              "zh": "两个前提都变成真的了。"
+            },
+            {
+              "en": "P2 is no longer needed.",
+              "zh": "不再需要 P2 了。"
+            },
+            {
+              "en": "It makes P1 more plausible but P2 less plausible.",
+              "zh": "P1 变得更可信，P2 却变得更不可信。"
+            },
+            {
+              "en": "It turns the argument into an explanation.",
+              "zh": "论证变成了解释。"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "课件 p.13 原话：This makes P1 more plausible but P2 less plausible。第一项错：改了以后的 P2（几乎人人都做的事就可以接受）更站不住。第二项错：没有连接前提，“几乎人人都这样做”推不出“可以接受”。第四项错：它仍然是给理由的论证，不是解释。",
+            "en": "p.13: \"Almost everyone\" makes P1 more plausible but P2 less plausible."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07-attacking-the-arguer",
+      "title": {
+        "zh": "攻击论证者、可信度、诉诸权威",
+        "en": "Attacking the arguer, credibility, and appeal to authority"
+      },
+      "slides": "14-18",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.14 的三种谬误都在攻击说话的人，而不是他的理由：人身攻击（**ad hominem**）、处境型人身攻击（**ad hominem circumstantial**）、“你也一样”（**tu quoque**）。表的第三列是每种谬误依赖的错误笼统前提（**false general premise**）；p.17 的课堂题考的就是这一列。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "谬误 Fallacy",
+            "例子 Example（课件原话）",
+            "错误的笼统前提 False general premise（课件原话）"
+          ],
+          "rows": [
+            [
+              "Ad hominem\n人身攻击",
+              "Ignore his review of Marvel Doomsday. He's a pretentious snob.",
+              "A claim can be rejected if it was made by someone with a bad trait."
+            ],
+            [
+              "Ad hominem circumstantial\n处境型人身攻击",
+              "Of course Bell says its new plan will save you money. It wants you to switch.",
+              "A claim can be rejected if the person making it would benefit from your accepting it."
+            ],
+            [
+              "Tu quoque (\"you too\")\n“你也一样”",
+              "My brother says I should stop scrolling before bed, but he's on his phone until 2 a.m.",
+              "A claim can be rejected if the person making it doesn't accept it (hypocrisy)."
+            ]
+          ],
+          "caption": {
+            "zh": "课件 p.14。第三列的意思：①说话人有坏品质，就可以否定他的主张；②说话人能从你接受主张中得到好处，就可以否定它；③说话人自己都不接受（伪善），就可以否定它。三条都是假的。",
+            "en": "Attacking the arguer (p.14)."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "你爸说“少喝奶茶”，你回他：“你自己天天喝可乐。”他确实双标，可“少喝奶茶对身体好”不会因此变成假的：这就是 tu quoque。",
+          "limit": "双标也可能说明：他手里也许有推翻自己说法的理由没告诉你（p.15 的 defeaters）。但这只是去检查他推理的理由，不是直接否定他主张的理由。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.15）",
+            "en": "Course wording (p.15)"
+          },
+          "items": [
+            {
+              "en": "Credibility: The degree to which someone's having said something is a reason to think that it's true.",
+              "zh": "可信度：某人说过某件事，在多大程度上是“这件事为真”的理由。"
+            },
+            {
+              "en": "The fallacies above are getting at some truths:",
+              "zh": "上面这些谬误也抓住了一些道理："
+            },
+            {
+              "en": "A problematic trait or an interest in the outcome can be a reason to check someone's reasoning.",
+              "zh": "有问题的品质，或者对结果有利害关系，可以是去检查对方推理的理由。"
+            },
+            {
+              "en": "Hypocrisy may indicate the person has defeaters they aren't telling you about.",
+              "zh": "伪善可能说明，对方手里有一些推翻理由（defeaters）没告诉你。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：defeater 一般指能推翻或削弱某个结论的理由或信息。课件没有给它下定义。"
+        },
+        {
+          "type": "text",
+          "zh": "关键的分界（本站据 p.15 的可信度（**credibility**）总结）：主张只靠说话人一句话撑着时，可信度就是全部的理由，他的坏品质或利害关系是怀疑的好理由。他给了理由或独立的证据（研究、测试）时，要评价的是理由和证据本身，攻击人就成了谬误。p.18 的课堂题考的正是这一点。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.16）",
+            "en": "Course wording (p.16)"
+          },
+          "items": [
+            {
+              "en": "\"Tom Brady played 23 seasons in the NFL, and he says this cryptocurrency is a safe investment. He must know what he's talking about.\"",
+              "zh": "“Tom Brady 在 NFL 打了 23 个赛季，他说这种加密货币是安全的投资。他一定知道自己在说什么。”"
+            },
+            {
+              "en": "P1) Brady says that this cryptocurrency is a safe investment.\nP2) Brady played 23 seasons in the NFL.\nP3) Anyone who played 23 seasons in the NFL is an expert on investments.\nP4) If someone is an expert on a subject, we have good reason to accept what they say about it.\n--------\nC) Probably, this cryptocurrency is a safe investment.",
+              "zh": "P1）Brady 说这种加密货币是安全的投资。\nP2）Brady 在 NFL 打了 23 个赛季。\nP3）任何在 NFL 打了 23 个赛季的人都是投资专家。\nP4）如果某人是某个领域的专家，我们就有好理由接受他在这个领域说的话。\n--------\nC）这种加密货币很可能是安全的投资。"
+            },
+            {
+              "en": "P3 is false: Brady is an expert on American football, not on crypto.",
+              "zh": "P3 是假的：Brady 是美式橄榄球的专家，不是加密货币的专家。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "诉诸权威（**appeal to authority**）错在哪？按课件的重构，P4（专家在自己领域说的话是好理由）没有被说成是假的；出问题的是 P3：被引用的人并不是这个话题的专家。考试时照 P3 的样子，写出把说话人的身份连到这个话题的那条笼统前提（Anyone who played 23 seasons in the NFL is an expert on investments），再说明它为什么假。注意结论写的是 Probably：这是一个归纳论证。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "A councillor has argued that drivers should stop idling their cars, since it wastes fuel and pollutes the air. Consider this statement: \"He leaves his own car running outside city hall every morning, so why should we listen?\" Which false general premise does the statement depend on?",
+            "zh": "（课件 p.17 课堂题）一位市议员主张司机不要让车怠速空转，因为这浪费燃油、污染空气。有人说：“他自己每天早上都把车停在市政厅外开着引擎，我们凭什么听他的？”这句话依赖哪个错误的笼统前提？"
+          },
+          "options": [
+            {
+              "en": "Anyone who would benefit from a policy is wrong about it",
+              "zh": "能从某项政策得到好处的人，对这项政策的看法都是错的"
+            },
+            {
+              "en": "People who don't follow their own advice give bad advice",
+              "zh": "自己不照着做的人，给的建议就是坏建议"
+            },
+            {
+              "en": "Politicians should practise what they preach",
+              "zh": "政客应该言行一致"
+            },
+            {
+              "en": "What people do shows what they really believe",
+              "zh": "人的行为显示他们真正相信什么"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "这句话是 tu quoque：因为议员自己怠速，就不听他的主张。它要成立，需要 p.14 的那条前提：说话人自己不接受的主张就可以否定，换成这道题的话就是“自己不照着做的人，给的建议就是坏建议”。这条是假的：怠速浪费燃油、污染空气，不管议员自己做不做。“能得到好处的人都是错的”是处境型人身攻击的前提，这里没说议员能得到什么好处。“政客应该言行一致”可能是对的，它批评的是议员的行为，但推不出“不用听他的”。“行为显示真实信念”最多说明他也许不真信自己的话，可主张对不对和他信不信无关，而且这一条也不是明显假的。",
+            "en": "The statement is tu quoque: it needs the premise that people who don't follow their own advice give bad advice."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "In which case does the fact about the speaker give you good reason to question the claim?",
+            "zh": "（课件 p.18 课堂题）在哪种情况下，关于说话人的那个事实给了你质疑其主张的好理由？"
+          },
+          "options": [
+            {
+              "en": "A doctor who smokes cites studies showing that smoking causes cancer",
+              "zh": "一个吸烟的医生引用研究，说明吸烟致癌"
+            },
+            {
+              "en": "A politician once jailed for fraud gives reasons to cut transit fares",
+              "zh": "一个曾因诈骗坐牢的政客给出理由，主张降低公交票价"
+            },
+            {
+              "en": "A phone maker cites independent lab tests of its battery life",
+              "zh": "一家手机厂商引用独立实验室对其电池续航的测试"
+            },
+            {
+              "en": "A stranger selling a bike online says it's never been in a crash",
+              "zh": "网上卖自行车的陌生人说，这辆车从没出过事故"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "卖车的陌生人想把车卖出去（对结果有利害关系），而“没出过事故”只有他一句话，没有别的证据。这时他的可信度（credibility，p.15）就是全部的理由，他的利害关系正好削弱了它，所以选这一项（这条分界是本站据 p.15 总结的）。吸烟的医生：她是伪善，但主张靠的是研究，研究不会因为她吸烟就变差（因此否定它就是 tu quoque）。坐过牢的政客：坏品质，p.15 说这可以是去检查他推理的理由；可他给了理由，主张站不站得住要看理由本身（因此直接否定它就是 ad hominem）。手机厂商：有利害关系，但证据是独立实验室的测试，不靠厂商的一句话（因此直接否定它就是 ad hominem circumstantial）。",
+            "en": "Only the bike seller's claim rests on nothing but the speaker's word, and the seller has an interest in the outcome."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "三种攻击人的谬误，看攻击的是什么：坏品质 → ad hominem；能得好处 → ad hominem circumstantial；自己不照做（伪善）→ tu quoque。"
+            },
+            {
+              "zh": "关于说话人的事实不一定都无关：主张只靠他一句话时，可信度很重要（p.15、p.18）。"
+            },
+            {
+              "zh": "诉诸权威的错不是“引用了名人”，而是“这个人不是这个话题的专家”（P3 is false）。"
+            },
+            {
+              "zh": "Marvel Doomsday、Bell、Tom Brady、NFL 都是专有名词，照抄英文。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s08-perfectionism-legality-causal",
+      "title": {
+        "zh": "其他实质谬误①：完美主义、混淆道德与合法、三种因果谬误",
+        "en": "Other substantive fallacies 1: perfectionism, morality and legality, causal fallacies"
+      },
+      "slides": "19-20, 24",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "“其他实质谬误”这一部分（p.19–26）继续用同一张三列表：谬误名、例子、错误的笼统前提。p.19 先讲两种：完美主义谬误（**perfectionist fallacy**）和混淆道德与合法（**conflating morality and legality**）。p.20 再讲三种因果谬误（**causal fallacies**）。课件把这部分的三道课堂题（p.24–26）都放在 p.23 后面；本单元把每道题放到它考的那一节：p.24 在这里，p.25、p.26 在下一节。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "谬误 Fallacy",
+            "例子 Example（课件原话）",
+            "错误的笼统前提 False general premise（课件原话）"
+          ],
+          "rows": [
+            [
+              "Perfectionist fallacy\n完美主义谬误",
+              "Speed cameras won't stop every driver from speeding, so the city should take them down.",
+              "A measure that won't solve a problem completely should be dropped."
+            ],
+            [
+              "Conflating morality and legality\n混淆道德与合法",
+              "It's legal to ghost someone after three dates, so there's nothing wrong with it.",
+              "Whatever is legal is moral, and whatever is illegal is immoral."
+            ]
+          ],
+          "caption": {
+            "zh": "课件 p.19。第三列：①解决不了全部问题的措施就该放弃；②合法的都是道德的，违法的都是不道德的。ghost someone = 约会后突然断联、不再回消息。",
+            "en": "Perfectionism and legality (p.19)."
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            "谬误 Fallacy",
+            "例子 Example（课件原话）",
+            "错误的笼统前提 False general premise（课件原话）"
+          ],
+          "rows": [
+            [
+              "Post hoc ergo propter hoc\n后此谬误",
+              "I put a blue-light filter on my phone, and my headaches stopped. So the filter cured them.",
+              "Whenever Y follows X, X caused Y."
+            ],
+            [
+              "Mistaking correlation for cause\n把相关当成因果",
+              "Ice cream consumption is correlated with drownings. So ice cream causes drownings.",
+              "Whenever X and Y are correlated, X causes Y."
+            ],
+            [
+              "Inversion of cause and effect\n因果取反",
+              "Coffee after dinner causes insomnia. So if you give up coffee, you won't have insomnia.",
+              "If X causes Y, then without X there's no Y."
+            ]
+          ],
+          "caption": {
+            "zh": "课件 p.20。第三列：①只要 Y 跟在 X 后面发生，就是 X 造成了 Y；②只要 X 和 Y 相关，就是 X 造成了 Y；③如果 X 造成 Y，那么没有 X 就没有 Y。post hoc ergo propter hoc 是拉丁语，大意是“在此之后，所以由此造成”。",
+            "en": "Causal fallacies (p.20)."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "三种因果谬误怎么分：post hoc 只看时间先后（先装滤镜，后来不头痛了）；把相关当因果看的是“经常一起出现”（冰淇淋和溺水）；因果取反是从“X 会导致 Y”推出“没有 X 就没有 Y”。可失眠还会有别的原因（比如压力），戒了咖啡也可能失眠。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "冰淇淋和溺水第 8 讲 p.13 也讲过：两者都在夏天更多，夏天是混杂因素（**confounder**）。第 8 讲 p.11 列了相关的四种可能：X 导致 Y、Y 导致 X、第三个因素 Z 导致两者、巧合。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "这份课件里的 “Inversion of cause and effect” 不是“其实是 Y 导致 X”（那是第 8 讲 p.11 的 Y causes X，第 8 讲 p.17、p.31 叫它反向因果 **reverse causation**），而是从“X 导致 Y”推出“没有 X 就没有 Y”：把两边都否定（所以中文叫“取反”），不是把因果方向倒过来。考试按 p.20 的例子和前提来认，错误前提照抄 p.20：If X causes Y, then without X there's no Y。本站的记法：它的形状像 p.7 的否定前件（Not-P, so not-Q）。"
+            },
+            {
+              "zh": "把相关当成因果在第 9 讲归为实质谬误（p.20）。第 8 讲 p.10 说“X 和 Y 相关，所以 X 导致 Y”这个模式既不有效也没有力度；第 9 讲的拆法是补上那条错误的笼统前提（Whenever X and Y are correlated, X causes Y），论证就有效了，但前提是假的。"
+            },
+            {
+              "zh": "完美主义谬误的信号：won't stop every……、won't solve……completely，所以就别做。"
+            },
+            {
+              "zh": "混淆道德与合法：错误前提是 Whatever is legal is moral, and whatever is illegal is immoral（p.19）。合法不等于道德：ghosting 合法，推不出它“没什么不对”。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Jordan started wearing a copper bracelet when his back pain was at its worst. Two weeks later, the pain was gone. \"The bracelet fixed my back,\" he says. Which reply best shows what's wrong with Jordan's reasoning?",
+            "zh": "（课件 p.24 课堂题）Jordan 在背痛最严重的时候开始戴铜手镯。两周后疼痛消失了。他说：“是手镯治好了我的背。”哪个回答最能说明他的推理错在哪里？"
+          },
+          "options": [
+            {
+              "en": "No study has proven that copper bracelets relieve pain",
+              "zh": "没有研究证明铜手镯能止痛"
+            },
+            {
+              "en": "His pain may have led him to buy the bracelet, not the other way round",
+              "zh": "可能是疼痛让他买了手镯，而不是反过来"
+            },
+            {
+              "en": "His pain would probably have eased in two weeks anyway",
+              "zh": "就算不戴手镯，两周后他的疼痛大概也会减轻"
+            },
+            {
+              "en": "Companies that sell copper bracelets profit from stories like his",
+              "zh": "卖铜手镯的公司靠他这样的故事赚钱"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "Jordan 犯的是 post hoc（p.20）：疼痛消失发生在戴手镯之后，他就认定是手镯造成的。“两周后本来也会减轻”给出了另一种解释：他在疼痛最严重时才开始戴，之后本来就容易好转（第 10 讲 p.18 的 regression toward the mean 是同一个道理，这是本站的联系）。“没有研究证明”错：没被证明有效推不出无效（往诉诸无知那边靠，p.23），也没指出他推理的毛病。“疼痛让他买了手镯”是第 8 讲反向因果（Y causes X）的说法，可它只说了买手镯的原因，没碰到他的主张“手镯治好了背”：手镯在先、疼痛消失在后，反过来讲不通。“公司赚钱”是处境型人身攻击，而且 Jordan 本人并不赚钱。",
+            "en": "Jordan reasons post hoc; the best reply gives another explanation for the pain going away."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Coffee after dinner causes insomnia. So if you give up coffee, you won't have insomnia.\" Which false general premise does this depend on?",
+            "zh": "（本站自编，用 p.20 的例子）这个论证依赖哪个错误的笼统前提？"
+          },
+          "options": [
+            {
+              "en": "Whenever Y follows X, X caused Y.",
+              "zh": "只要 Y 跟在 X 后面发生，就是 X 造成了 Y。"
+            },
+            {
+              "en": "Whenever X and Y are correlated, X causes Y.",
+              "zh": "只要 X 和 Y 相关，就是 X 造成了 Y。"
+            },
+            {
+              "en": "If X causes Y, then without X there's no Y.",
+              "zh": "如果 X 造成 Y，那么没有 X 就没有 Y。"
+            },
+            {
+              "en": "A measure that won't solve a problem completely should be dropped.",
+              "zh": "解决不了全部问题的措施就该放弃。"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "p.20 第三行：inversion of cause and effect 依赖 “If X causes Y, then without X there's no Y”。它错在 Y 可能还有别的原因。第一项是 post hoc 的前提，第二项是把相关当因果的前提，第四项是完美主义谬误的前提（p.19）。",
+            "en": "Inversion of cause and effect depends on \"If X causes Y, then without X there's no Y\" (p.20)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09-analogy-epistemic-ignorance",
+      "title": {
+        "zh": "其他实质谬误②：弱类比、认识谬误、诉诸无知",
+        "en": "Other substantive fallacies 2: weak analogy, the epistemic fallacy, appeal to ignorance"
+      },
+      "slides": "21-23, 25-26",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "弱类比（**weak analogy**）：拿两件事作比较，说“那个没被禁，所以这个也不该禁”。p.21 把它写成标准形式，错误的笼统前提是 P2。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.21）",
+            "en": "Course wording (p.21)"
+          },
+          "items": [
+            {
+              "en": "\"Why ban e-scooters from sidewalks? Strollers take up just as much room, and nobody wants to ban them.\"",
+              "zh": "“为什么要禁止电动滑板车上人行道？婴儿车占的地方一样多，也没人想禁止婴儿车。”"
+            },
+            {
+              "en": "P1) E-scooters are like strollers in one respect: They take up room on the sidewalk.\nP2) If two things are alike in one respect, they're alike in every respect.\nP3) Strollers shouldn't be banned from sidewalks.\n--------\nC) E-scooters shouldn't be banned from sidewalks.",
+              "zh": "P1）电动滑板车在一个方面像婴儿车：都占人行道的地方。\nP2）两样东西在一个方面像，就在所有方面都像。\nP3）婴儿车不应该被禁止上人行道。\n--------\nC）电动滑板车不应该被禁止上人行道。"
+            },
+            {
+              "en": "P2 is false. They're superficially similar (rolling transportation), but strollers are slower and so will produce fewer collisions and injuries.",
+              "zh": "P2 是假的。两者只是表面相似（都是带轮子的交通工具），但婴儿车慢得多，造成的碰撞和受伤也少得多。"
+            },
+            {
+              "en": "A strong analogy gives reasons to think that the two cases share relevant features (to criticize: try to think of relevant differences).",
+              "zh": "强类比会给出理由，说明两件事有相同的“相关”特征（要批评一个类比，就去找相关的不同点）。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "强类比（**strong analogy**）和弱类比的区别在“相关”二字：和结论有关的特征一样，类比才强。禁不禁上人行道，关心的是安全，所以速度是相关的不同点（**relevant difference**）；颜色、价格就不相关。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Banning phone calls while driving makes no sense. Drivers talk to their passengers all the time, and nobody wants to ban that.\" Which reply shows that the analogy is weak?",
+            "zh": "（课件 p.25 课堂题）“禁止开车时打电话毫无道理。司机一直在和乘客说话，也没人想禁止。”哪个回答说明这个类比是弱的？"
+          },
+          "options": [
+            {
+              "en": "Talking to passengers is distracting too, so ban that as well",
+              "zh": "和乘客说话也让人分心，那就一起禁"
+            },
+            {
+              "en": "Passengers can see the road and go quiet when traffic gets busy",
+              "zh": "乘客能看到路，路况紧张时会自己闭嘴"
+            },
+            {
+              "en": "Phone calls cost money, and talking to passengers is free",
+              "zh": "打电话要花钱，和乘客说话不花钱"
+            },
+            {
+              "en": "A ban won't stop drivers from being distracted by other things",
+              "zh": "禁令也挡不住司机被别的东西分心"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "批评类比要找相关的不同点（p.21）。禁令关心的是分心和安全；“乘客能看到路、会闭嘴”正好是和安全有关的不同：电话那头的人看不到路，也不知道什么时候该停。“一起禁”反而接受了类比（认为两者一样），只是把结论反过来。“花钱不花钱”是不同点，但和安全无关，不是相关的不同。“挡不住别的分心”是完美主义谬误（p.19），没有回应类比。",
+            "en": "A relevant difference (passengers see the road and go quiet) shows the analogy is weak."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.22）",
+            "en": "Course wording (p.22)"
+          },
+          "items": [
+            {
+              "en": "\"Elena thinks that whoever wrote the anonymous post is a coward. Her best friend wrote it. So Elena thinks that her best friend is a coward.\"",
+              "zh": "“Elena 认为写那条匿名帖子的人是懦夫。她最好的朋友写了那条帖子。所以 Elena 认为她最好的朋友是懦夫。”"
+            },
+            {
+              "en": "There's a missing premise: that Elena knows who wrote it.",
+              "zh": "缺了一个前提：Elena 知道帖子是谁写的。"
+            },
+            {
+              "en": "This occurs when it involves what someone believes, knows, or wants.",
+              "zh": "这种谬误出现在论证涉及某人“相信、知道或想要”什么的时候。"
+            },
+            {
+              "en": "Compare this reasoning: Whoever wrote the post is 19, her best friend wrote it, therefore, her best friend is 19.",
+              "zh": "对比这个推理：写帖子的人 19 岁，她最好的朋友写了帖子，所以她最好的朋友 19 岁。（这个是对的）"
+            },
+            {
+              "en": "This can be used intentionally to falsely attribute a view to someone: You oppose this bill, and it would help renters, so you oppose helping renters.",
+              "zh": "这种谬误也可以被故意用来把某个观点硬安到别人头上：“你反对这个法案，而它会帮助租房者，所以你反对帮助租房者。”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "认识谬误（**epistemic fallacy**）为什么错？“写帖子的人 19 岁”说的是那个人本身，换成“她最好的朋友”没问题。“Elena 认为写帖子的人是懦夫”说的却是 Elena 脑子里的想法：她不知道是朋友写的，就不会认为朋友是懦夫。看到 believes、knows、thinks、wants，就要问：这个人知道中间那一步吗？"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.23）",
+            "en": "Course wording (p.23)"
+          },
+          "items": [
+            {
+              "en": "Concluding that a claim is false because it hasn't been shown true, or true because it hasn't been shown false:",
+              "zh": "诉诸无知：因为一个主张没被证明为真，就断定它是假的；或者因为没被证明为假，就断定它是真的。"
+            },
+            {
+              "en": "P1) No one has shown that this app sells its users' data.\nP2) Any claim that hasn't been shown true is false.\n--------\nC) This app doesn't sell its users' data.",
+              "zh": "P1）没人证明过这个 App 出卖用户数据。\nP2）任何没被证明为真的主张都是假的。\n--------\nC）这个 App 不出卖用户数据。"
+            },
+            {
+              "en": "P1) No one has shown that Bigfoot don't exist.\nP2) Any claim that hasn't been shown false is true.\n--------\nC) Bigfoot exists.",
+              "zh": "P1）没人证明过大脚怪（Bigfoot）不存在。\nP2）任何没被证明为假的主张都是真的。\n--------\nC）大脚怪存在。"
+            },
+            {
+              "en": "Absence of evidence counts only where evidence was to be expected!",
+              "zh": "只有在“本来应该有证据”的地方，没有证据才算数！"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "诉诸无知（**appeal to ignorance**）有两个方向：没证明是真的 → 就是假的；没证明是假的 → 就是真的。可“没有证据”有时确实算证据，前提是：如果那件事是真的，我们本来应该看到证据。p.26 的题就考这一点。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which argument is reasonable?",
+            "zh": "（课件 p.26 课堂题）哪个论证是合理的？"
+          },
+          "options": [
+            {
+              "en": "No one has proved that horoscopes are wrong, so they work",
+              "zh": "没人证明星座运势是错的，所以它们是准的"
+            },
+            {
+              "en": "My friend hasn't texted back in an hour, so she's upset with me",
+              "zh": "朋友一个小时没回我消息，所以她在生我的气"
+            },
+            {
+              "en": "The police haven't charged the mayor, so she didn't do wrong",
+              "zh": "警方没有起诉市长，所以她没做错事"
+            },
+            {
+              "en": "The smoke alarm works and was silent all night, so there wasn't a fire",
+              "zh": "烟雾报警器是好的，而且一整晚都没响，所以没有着火"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "烟雾报警器是好的，如果真着火它本来会响（evidence was to be expected），它一整晚没响，这个“没有证据”就是好证据。星座：没被证明是错的 → 就是对的，诉诸无知。市长：没被起诉（没证明她有错）→ 她没做错，也是诉诸无知；而且就算她没犯法，也不等于没做错事（p.19 的混淆道德与合法）。朋友：就算她没生气，一小时不回消息也很常见（在忙、没看手机），所以这里的“没有回复”说明不了什么。（课件原文写成 wan't，是 wasn't 的笔误。）",
+            "en": "A working smoke alarm would have sounded if there had been a fire, so its silence is real evidence."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "批评类比时，光说“有不同”不够，要找和结论有关的不同（花钱不花钱就不相关）。"
+            },
+            {
+              "zh": "认识谬误看动词：believes、knows、thinks、wants。普通的属性（年龄）可以替换，想法不行。"
+            },
+            {
+              "zh": "“没有证据”不一定是谬误：先问“如果它是真的，本来会有证据吗？”会有却没看到，才算证据（报警器）；本来就不一定有，就不能下结论。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which of these arguments is NOT fallacious?",
+            "zh": "（本站自编，用 p.22–23 的例子）下面哪个论证不是谬误？"
+          },
+          "options": [
+            {
+              "en": "Elena thinks that whoever wrote the post is a coward. Her best friend wrote it. So Elena thinks that her best friend is a coward.",
+              "zh": "Elena 认为写帖子的人是懦夫。她最好的朋友写了帖子。所以 Elena 认为她最好的朋友是懦夫。"
+            },
+            {
+              "en": "Whoever wrote the post is 19. Her best friend wrote it. So her best friend is 19.",
+              "zh": "写帖子的人 19 岁。她最好的朋友写了帖子。所以她最好的朋友 19 岁。"
+            },
+            {
+              "en": "You oppose this bill, and it would help renters, so you oppose helping renters.",
+              "zh": "你反对这个法案，而它会帮助租房者，所以你反对帮助租房者。"
+            },
+            {
+              "en": "No one has shown that this app sells its users' data, so it doesn't.",
+              "zh": "没人证明过这个 App 出卖用户数据，所以它不出卖。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "“19 岁”这个推理是 p.22 拿来对比的正确推理：年龄是那个人本身的属性，换成“她最好的朋友”没问题，论证有效。Elena 那一条是认识谬误（缺了“Elena 知道是谁写的”）。法案那一条是故意用认识谬误给人安观点（对方不一定认为法案会帮到租房者）。App 那一条是诉诸无知。",
+            "en": "The age argument is valid; the others are the epistemic fallacy (twice) and an appeal to ignorance."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10-equivocation-herring-dilemma",
+      "title": {
+        "zh": "有缺陷的论证技巧①：偷换概念、红鲱鱼、假两难",
+        "en": "Faulty argument techniques 1: equivocation, red herring, false dilemma"
+      },
+      "slides": "27-28",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第三大类：有缺陷的论证技巧（**faulty argument technique**）。它们既不是形式无效（形式谬误），也不是错误的笼统前提（实质谬误），而是论证的其他具体毛病。所以 p.28 表格的第三列不再是“错误的笼统前提”，而是 What's wrong（错在哪）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.27）",
+            "en": "Course wording (p.27)"
+          },
+          "items": [
+            {
+              "en": "Faulty Argument Technique: Problems with arguments not relating to formal invalidity (formal fallacies) or false implicit general premises (substantive fallacies).",
+              "zh": "有缺陷的论证技巧：论证的问题，但和形式无效（形式谬误）或错误的隐含笼统前提（实质谬误）无关。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "技巧 Technique",
+            "例子 Example（课件原话）",
+            "错在哪 What's wrong（课件原话）"
+          ],
+          "rows": [
+            [
+              "Equivocation\n偷换概念",
+              "Discrimination is wrong. Choosing the best applicant discriminates between applicants. So choosing the best applicant is wrong.",
+              "\"Discriminate\" means treat unfairly in the first premise and tells apart in the second premise."
+            ],
+            [
+              "Red herring\n红鲱鱼（无关的理由）",
+              "The new arena deal is good for taxpayers. The team's captain visits sick kids every month.",
+              "The captain's kindness is irrelevant to the deal, but makes you feel good."
+            ],
+            [
+              "False dilemma\n假两难",
+              "Either we build more highways, or traffic in the GTA will keep getting worse.",
+              "It leaves out other options, such as public transit, road tolls, and remote work."
+            ]
+          ],
+          "caption": {
+            "zh": "课件 p.28。第三列：①discriminate 在第一个前提里是“不公平对待”，在第二个前提里是“区分开”；②队长的善举和这笔交易无关，只是让你感觉好；③漏掉了其他选项，比如公共交通、道路收费、远程办公。GTA = 大多伦多地区。",
+            "en": "Equivocation, red herring, and false dilemma (p.28)."
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "拆开偷换概念（p.28 的例子）",
+            "en": "Taking the equivocation apart (p.28)"
+          },
+          "steps": [
+            {
+              "zh": "P1）歧视（discrimination）是错的。这里 discriminate = 不公平地对待（treat unfairly）。",
+              "en": "P1: discriminate = treat unfairly."
+            },
+            {
+              "zh": "P2）选最好的申请人，就是在申请人之间做区分（discriminates between）。这里 discriminate = 区分开（tells apart）。",
+              "en": "P2: discriminate = tell apart."
+            },
+            {
+              "zh": "C）所以选最好的申请人是错的。",
+              "en": "C: choosing the best applicant is wrong."
+            },
+            {
+              "zh": "两处意思不同，论证只是“看起来”连上了。把意思统一（本站的分析）：都读成“不公平对待”，P2 是假的；都读成“区分开”，P1 是假的（区分本身没错）。",
+              "en": "Read one way, P2 is false; read the other way, P1 is false (our analysis)."
+            }
+          ],
+          "answer": {
+            "zh": "偷换概念 = 同一个词在不同前提里意思不同。重构时把每种意思分开写（第 6 讲 p.29：reconstruct each meaning of an ambiguous one）。",
+            "en": "Equivocation: one word has different meanings in different premises; reconstruct each meaning separately."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "红鲱鱼：你问室友“你怎么又没洗碗？”他说：“你知道吗，我今天帮楼下奶奶搬了东西。”好心是真的，但和洗碗无关，只是让你心软。假两难：“要么你今晚通宵复习，要么你就挂科。”其实还有别的选项，比如按计划复习、睡个好觉。",
+          "limit": "红鲱鱼的那句话本身可以是真的，甚至很感人；毛病是它和结论无关。"
+        },
+        {
+          "type": "text",
+          "zh": "和第 3 讲分开：第 3 讲的修辞手法里有 Trading on an equivocation（第 3 讲 p.33，利用词的歧义或模糊）和 Smokescreen（第 3 讲 p.36，把注意力转到另一个更吸引人的话题）。第 9 讲的偷换概念和红鲱鱼出现在论证里：有前提、有结论，毛病在词义或相关性。题目问的是 ploy 还是 technique，就用那一讲的名字答（本站的建议）。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "偷换概念要指出“同一个词，两种意思”，并把两种意思都写出来（像 p.28 那样）。"
+            },
+            {
+              "zh": "红鲱鱼的那句话可以是真的；问题是它和结论无关，只是让人感觉好（p.28）。"
+            },
+            {
+              "zh": "假两难：“either…or…”这个前提漏掉了别的选项，所以它是假的。批评时至少举出一个被漏掉的选项。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Nothing is better than a good night's sleep. A cold sandwich is better than nothing. So a cold sandwich is better than a good night's sleep.\" What is wrong with this argument?",
+            "zh": "（本站自编）“没有什么比睡个好觉更好。冷三明治比什么都没有好。所以冷三明治比睡个好觉更好。”这个论证错在哪里？"
+          },
+          "options": [
+            {
+              "en": "Red herring",
+              "zh": "红鲱鱼"
+            },
+            {
+              "en": "Equivocation",
+              "zh": "偷换概念"
+            },
+            {
+              "en": "False dilemma",
+              "zh": "假两难"
+            },
+            {
+              "en": "Begging the question",
+              "zh": "窃取论题"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "第一句的 nothing 是“没有任何东西（比睡好觉更好）”，第二句的 nothing 是“什么吃的都没有”。同一个词两种意思，就是偷换概念。这里没有扯到无关的话题（不是红鲱鱼），没有“要么……要么……”（不是假两难），前提也没有预设结论（不是窃取论题）。",
+            "en": "\"Nothing\" shifts meaning between the premises: equivocation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11-slope-straw-begging",
+      "title": {
+        "zh": "有缺陷的论证技巧②：滑坡、稻草人、窃取论题",
+        "en": "Faulty argument techniques 2: slippery slope, straw man, begging the question"
+      },
+      "slides": "29-33",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.29–31 讲最后三种有缺陷的论证技巧，后面配了两道课堂题（p.32–33）。滑坡（**slippery slope**）：说走出一步就会一路滑到底，却没有证据。稻草人（**straw man**）：把对方的观点改成更弱的版本再去打。窃取论题（**begging the question**）：前提里已经假设了结论。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.29）",
+            "en": "Course wording (p.29)"
+          },
+          "items": [
+            {
+              "en": "\"If the city approves one condo tower in Port Credit, it'll approve dozens, and soon the whole waterfront will be a wall of towers.\"",
+              "zh": "“如果市政府批准在 Port Credit 建一栋公寓楼，它就会批准几十栋，很快整个湖滨就会变成一堵楼墙。”"
+            },
+            {
+              "en": "P1) If the city approves one condo tower in Port Credit, it will approve many more.\nP2) If it approves many more, the waterfront will be lined with towers.\nP3) The waterfront shouldn't be lined with towers.\n--------\nC) The city shouldn't approve one condo tower in Port Credit.",
+              "zh": "P1）如果市政府批准在 Port Credit 建一栋公寓楼，就会批准更多栋。\nP2）如果批准更多栋，湖滨就会排满高楼。\nP3）湖滨不应该排满高楼。\n--------\nC）市政府不应该批准在 Port Credit 建这一栋公寓楼。"
+            },
+            {
+              "en": "Valid, but P1 and P2 need support. Nothing gives us reason to believe that one approval makes the others likely to be approved.",
+              "zh": "有效，但 P1 和 P2 需要支持：没有任何理由让我们相信，批准一栋会让其他的也很可能被批准。"
+            },
+            {
+              "en": "Some slopes are real. Give evidence for why you think it will be hard to stop (feedback effects, no likely stopping points, etc.).",
+              "zh": "有些坡是真的。要给出证据，说明为什么你认为很难停下来（反馈效应、找不到可能停下来的点，等等）。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "滑坡的毛病不在形式：p.29 说它有效（Valid）。问题在 P1、P2 这些“如果……就会……”没有支持。所以评价滑坡时写：论证有效，但链条上的条件句缺少证据。也别一看到链条就喊谬误：有些坡是真的，关键看有没有证据。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.30）",
+            "en": "Course wording (p.30)"
+          },
+          "items": [
+            {
+              "en": "Straw Man: Attacking a weaker position than the one your opponent holds, by exaggerating, distorting, or simplifying it.",
+              "zh": "稻草人：通过夸大、歪曲或过度简化对方的观点，去攻击一个比对方真实立场更弱的立场。"
+            },
+            {
+              "en": "Imani's view: Drivers entering downtown Toronto at rush hour should pay a fee, and the money should help fund public transit.",
+              "zh": "Imani 的观点：高峰时段开车进入多伦多市中心的司机应该交费，这笔钱用来资助公共交通。"
+            },
+            {
+              "en": "Straw Man: Imani wants to ban cars from downtown.",
+              "zh": "稻草人：Imani 想禁止汽车进入市中心。"
+            },
+            {
+              "en": "Test: Would your opponent read your summary and say, \"Yes, that's my view\"?",
+              "zh": "测试：对方读了你的概括，会说“对，这就是我的观点”吗？"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "你说：“食堂的菜可以少放点盐。”室友回：“所以你想让大家都吃白水煮菜？”他打的是一个比你的观点更极端、更弱的版本。用 p.30 的测试：你读了他的概括，会说“对，这就是我的观点”吗？不会，所以是稻草人。",
+          "limit": "概括别人的观点时，夸大、歪曲、过度简化都不行；标准是对方会不会认这个概括。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.31）",
+            "en": "Course wording (p.31)"
+          },
+          "items": [
+            {
+              "en": "An argument begs the question when a premise assumes the conclusion, so that you couldn't accept the premise without already accepting the conclusion.",
+              "zh": "当一个前提预设了结论，以至于你不先接受结论就没法接受这个前提时，这个论证就窃取了论题。"
+            },
+            {
+              "en": "P1) The site's \"About\" page says that its reporting is accurate.\nP2) The site wouldn't publish anything false.\n--------\nC) The site's reporting is accurate.",
+              "zh": "P1）这个网站的“关于我们”页面说它的报道是准确的。\nP2）这个网站不会发布任何假东西。\n--------\nC）这个网站的报道是准确的。"
+            },
+            {
+              "en": "Valid, but P2 assumes C. It can't persuade anyone who doubts C.",
+              "zh": "有效，但 P2 预设了 C。它说服不了任何怀疑 C 的人。"
+            },
+            {
+              "en": "\"Begs the question\" doesn't mean \"raises the question.\"",
+              "zh": "begs the question 不是“引出了一个问题”的意思。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "检查窃取论题的办法（本站总结）：假装你怀疑结论，再看前提。如果不先接受结论，就没法接受某个前提，那个前提就预设了结论。p.31：怀疑“这个网站报道准确”的人，也不会接受“这个网站不会发布任何假东西”。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Sofia: \"The city should lower the speed limit on residential streets to 30 km/h.\" Luca: \"So you want everyone to crawl across the city at 30 km/h? That would add an hour to every commute.\" What's wrong with Luca's reply?",
+            "zh": "（课件 p.32 课堂题）Sofia：“市政府应该把住宅区街道的限速降到 30 公里/小时。”Luca：“所以你想让所有人都以 30 公里/小时在全城慢慢爬？那每次通勤都要多花一个小时。”Luca 的回答错在哪里？"
+          },
+          "options": [
+            {
+              "en": "Straw man",
+              "zh": "稻草人"
+            },
+            {
+              "en": "Slippery slope",
+              "zh": "滑坡"
+            },
+            {
+              "en": "Begging the question",
+              "zh": "窃取论题"
+            },
+            {
+              "en": "Red herring",
+              "zh": "红鲱鱼"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "Sofia 只说住宅区街道；Luca 把它夸大成“所有人在全城都开 30”，再去攻击这个更弱的版本。用 p.30 的测试：Sofia 读了 Luca 的概括，不会说“对，这就是我的观点”，所以是稻草人。滑坡错：Luca 没说“降一次就会一路降下去”，他是改写了 Sofia 的提议本身。窃取论题错：没有哪个前提预设了结论。红鲱鱼错：Luca 谈的还是限速，不是无关的话题，只是把对方的观点谈歪了。",
+            "en": "Luca exaggerates Sofia's view (residential streets become the whole city): a straw man."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which argument begs the question?",
+            "zh": "（课件 p.33 课堂题）哪个论证窃取了论题？"
+          },
+          "options": [
+            {
+              "en": "Tipping should go: It's a custom we should drop",
+              "zh": "小费制应该取消：这是一个我们应该放弃的习俗"
+            },
+            {
+              "en": "Tipping should go: It ties servers' pay to customers' moods",
+              "zh": "小费制应该取消：它让服务员的收入取决于顾客的心情"
+            },
+            {
+              "en": "Tipping should go: Most Canadians think that it should",
+              "zh": "小费制应该取消：大多数加拿大人认为应该取消"
+            },
+            {
+              "en": "Tipping should go: Pay shouldn't depend on luck, and tips do",
+              "zh": "小费制应该取消：收入不应该靠运气，而小费靠运气"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "“这是一个我们应该放弃的习俗”和结论“小费制应该取消”说的是同一件事：不先接受结论，就不会接受这个前提。“收入取决于心情”和“收入不该靠运气”都是独立的理由，怀疑结论的人也可能接受它们。“大多数加拿大人这么认为”是另一种毛病：靠多数人的看法（p.13 Majority belief 那一类实质谬误），不是窃取论题。",
+            "en": "\"It's a custom we should drop\" just restates the conclusion, so it begs the question."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "滑坡 vs 稻草人：滑坡说“这一步会引出一连串后果”；稻草人是“把对方的观点改写成更弱的版本”。Luca 改写了 Sofia 的提议，所以是稻草人。"
+            },
+            {
+              "zh": "滑坡和窃取论题在课件里都是 Valid：毛病不在形式，而在前提（缺支持 / 预设了结论）。别把它们写成 invalid。"
+            },
+            {
+              "zh": "begs the question 不是“引出了一个问题”（raises the question），课件特别提醒过（p.31）。"
+            },
+            {
+              "zh": "稻草人测试的原话要会写：Would your opponent read your summary and say, \"Yes, that's my view\"?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s12-summary-and-practice",
+      "title": {
+        "zh": "总结、全部谬误一张表、简答题和长答题示范",
+        "en": "Summary, every fallacy in one table, and short- and long-answer practice"
+      },
+      "slides": "34",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.34）",
+            "en": "Course wording (p.34)"
+          },
+          "items": [
+            {
+              "en": "Pseudo-reasoning appears to give good reasons and doesn't.",
+              "zh": "伪推理看起来给出了好理由，其实没有。"
+            },
+            {
+              "en": "Formal fallacies depend on invalid inferences of deductive or inductive logic.",
+              "zh": "形式谬误依赖演绎或归纳逻辑上无效的推论。"
+            },
+            {
+              "en": "Substantive fallacies depend on a false general premise.",
+              "zh": "实质谬误依赖一个错误的笼统前提。"
+            },
+            {
+              "en": "Faulty argument techniques are other particular problems with arguments.",
+              "zh": "有缺陷的论证技巧是论证的其他具体问题。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "名称 Name（类型，页码）",
+            "定义 / 错误前提 / 错在哪（课件原话）",
+            "例子（课件原话）",
+            "怎么认出来（本站总结）"
+          ],
+          "rows": [
+            [
+              "Affirming the consequent 肯定后件（形式，p.7–8）",
+              "If P then Q; Q; so P. Invalid.",
+              "If it's a loonie, it's a coin. It's a coin. So it's a loonie.",
+              "先改写成 if P then Q，另一个前提肯定了 Q（后件）；注意 only if 后面是后件"
+            ],
+            [
+              "Denying the antecedent 否定前件（形式，p.7–8）",
+              "If P then Q; not-P; so not-Q. Invalid.",
+              "If it's a loonie, it's a coin. It's not a loonie. So it's not a coin.",
+              "先改写成 if P then Q，另一个前提否定了 P（前件）"
+            ],
+            [
+              "Deriving \"ought\" from \"is\" 从“是”推“应该”（形式，p.10）",
+              "A prescriptive conclusion can't follow validly from descriptive premises alone.",
+              "Hockey Night in Canada has aired on Saturdays for over seventy years. So it should keep airing on Saturdays.",
+              "前提只说“是什么”，结论却说“应该”"
+            ],
+            [
+              "Base rate fallacy 基础比率谬误（形式，p.11–12）",
+              "Pr(P) is the base rate or prior probability; the fallacy ignores it（本站据 p.12 概括）.",
+              "90% of influencers post every day; Ravi posts every day; so he's probably an influencer. (Really about 32%.)",
+              "只看证据有多“像”，没问这类人本来有多少"
+            ],
+            [
+              "Majority belief/common practice 多数人信念 / 普遍做法（实质，p.13）",
+              "Implicit: Whatever everyone does is acceptable.",
+              "Everyone shares their streaming password, so there's nothing wrong with it.",
+              "理由是“大家都这么做 / 都这么想”"
+            ],
+            [
+              "Ad hominem 人身攻击（实质，p.14）",
+              "A claim can be rejected if it was made by someone with a bad trait.",
+              "Ignore his review of Marvel Doomsday. He's a pretentious snob.",
+              "攻击说话人的品质，不谈他的理由"
+            ],
+            [
+              "Ad hominem circumstantial 处境型人身攻击（实质，p.14）",
+              "A claim can be rejected if the person making it would benefit from your accepting it.",
+              "Of course Bell says its new plan will save you money. It wants you to switch.",
+              "“他当然这么说，他有好处”"
+            ],
+            [
+              "Tu quoque “你也一样”（实质，p.14）",
+              "A claim can be rejected if the person making it doesn't accept it (hypocrisy).",
+              "My brother says I should stop scrolling before bed, but he's on his phone until 2 a.m.",
+              "“你自己都不这么做”"
+            ],
+            [
+              "Appeal to authority 诉诸权威（实质，p.16）",
+              "P3) Anyone who played 23 seasons in the NFL is an expert on investments. P3 is false: Brady is an expert on American football, not on crypto.",
+              "Tom Brady played 23 seasons in the NFL, and he says this cryptocurrency is a safe investment.",
+              "被引用的人不是这个话题的专家"
+            ],
+            [
+              "Perfectionist fallacy 完美主义谬误（实质，p.19）",
+              "A measure that won't solve a problem completely should be dropped.",
+              "Speed cameras won't stop every driver from speeding, so the city should take them down.",
+              "“解决不了全部问题，就别做”"
+            ],
+            [
+              "Conflating morality and legality 混淆道德与合法（实质，p.19）",
+              "Whatever is legal is moral, and whatever is illegal is immoral.",
+              "It's legal to ghost someone after three dates, so there's nothing wrong with it.",
+              "用“合法 / 违法”直接推出“对 / 错”"
+            ],
+            [
+              "Post hoc ergo propter hoc 后此谬误（实质，p.20）",
+              "Whenever Y follows X, X caused Y.",
+              "I put a blue-light filter on my phone, and my headaches stopped. So the filter cured them.",
+              "只因为先后发生，就认定因果"
+            ],
+            [
+              "Mistaking correlation for cause 把相关当成因果（实质，p.20）",
+              "Whenever X and Y are correlated, X causes Y.",
+              "Ice cream consumption is correlated with drownings. So ice cream causes drownings.",
+              "只因为经常一起出现，就认定因果"
+            ],
+            [
+              "Inversion of cause and effect 因果取反（实质，p.20）",
+              "If X causes Y, then without X there's no Y.",
+              "Coffee after dinner causes insomnia. So if you give up coffee, you won't have insomnia.",
+              "从“X 导致 Y”推出“没有 X 就没有 Y”"
+            ],
+            [
+              "Weak analogy 弱类比（实质，p.21）",
+              "If two things are alike in one respect, they're alike in every respect.",
+              "Why ban e-scooters from sidewalks? Strollers take up just as much room, and nobody wants to ban them.",
+              "只在一个方面像；去找相关的不同点"
+            ],
+            [
+              "Epistemic fallacy 认识谬误（实质，p.22）",
+              "This occurs when it involves what someone believes, knows, or wants. There's a missing premise: that Elena knows who wrote it.",
+              "Elena thinks that whoever wrote the anonymous post is a coward. Her best friend wrote it. So Elena thinks that her best friend is a coward.",
+              "涉及 believes、knows、wants 时，把说法替换了"
+            ],
+            [
+              "Appeal to ignorance 诉诸无知（实质，p.23）",
+              "Any claim that hasn't been shown true is false. / Any claim that hasn't been shown false is true.",
+              "No one has shown that this app sells its users' data. So this app doesn't sell its users' data.",
+              "“没被证明”就下结论；先问：本来会有证据吗？"
+            ],
+            [
+              "Equivocation 偷换概念（技巧，p.28）",
+              "\"Discriminate\" means treat unfairly in the first premise and tells apart in the second premise.",
+              "Discrimination is wrong. Choosing the best applicant discriminates between applicants. So choosing the best applicant is wrong.",
+              "同一个词，前后意思不同"
+            ],
+            [
+              "Red herring 红鲱鱼（技巧，p.28）",
+              "The captain's kindness is irrelevant to the deal, but makes you feel good.",
+              "The new arena deal is good for taxpayers. The team's captain visits sick kids every month.",
+              "理由和结论无关，只是让人感觉好"
+            ],
+            [
+              "False dilemma 假两难（技巧，p.28）",
+              "It leaves out other options, such as public transit, road tolls, and remote work.",
+              "Either we build more highways, or traffic in the GTA will keep getting worse.",
+              "“要么……要么……”，漏了别的选项"
+            ],
+            [
+              "Slippery slope 滑坡（技巧，p.29）",
+              "Valid, but P1 and P2 need support.",
+              "If the city approves one condo tower in Port Credit, it'll approve dozens, and soon the whole waterfront will be a wall of towers.",
+              "一串“如果……就会……”，每一步都没有证据"
+            ],
+            [
+              "Straw man 稻草人（技巧，p.30）",
+              "Attacking a weaker position than the one your opponent holds, by exaggerating, distorting, or simplifying it.",
+              "Imani's view: Drivers entering downtown Toronto at rush hour should pay a fee, and the money should help fund public transit. Straw Man: Imani wants to ban cars from downtown.",
+              "测试：对方会说 \"Yes, that's my view\" 吗？"
+            ],
+            [
+              "Begging the question 窃取论题（技巧，p.31）",
+              "A premise assumes the conclusion, so that you couldn't accept the premise without already accepting the conclusion.",
+              "The site's \"About\" page says that its reporting is accurate. The site wouldn't publish anything false. So the site's reporting is accurate.",
+              "怀疑结论的人会接受这个前提吗？不会 → 窃取论题"
+            ]
+          ],
+          "caption": {
+            "zh": "第 9 讲的全部谬误和有缺陷的论证技巧。第二、三列是课件原话（标准形式的论证连成了一行；基础比率谬误那一行的两列是本站据 p.11–12 概括的）；第四列是本站的总结。复习时先盖住后三列，看名字说出定义和例子；再盖住第一列，看例子说出名字。",
+            "en": "Every fallacy and technique in Lecture 9. Columns 2-3 are the slides' words (arguments in standard form are run into one line; the base rate row is our summary of pp. 11-12); column 4 is ours."
+          }
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "遇到一段文字，怎么找出毛病（本站总结）",
+            "en": "How to find what's wrong with a passage (our summary)"
+          },
+          "items": [
+            {
+              "en": "1. Is there an argument? If there are no real premises and conclusion, look for rhetorical ploys (Lecture 3).",
+              "zh": "有没有论证？没有真的前提和结论，就去找修辞手法（第 3 讲）。"
+            },
+            {
+              "en": "2. Put it in standard form and make the implicit premises explicit.",
+              "zh": "写成标准形式，补出隐含前提。"
+            },
+            {
+              "en": "3. Is the inference itself bad: an invalid conditional form, a prescriptive conclusion from descriptive premises alone, or a probability that ignores the base rate? Name the formal fallacy.",
+              "zh": "推理本身不成立（条件句的无效形式、只靠描述性前提推出“应该”、忽略基础比率）→ 形式谬误。"
+            },
+            {
+              "en": "4. Does it work only with a false, very general premise? Name the substantive fallacy and state that premise.",
+              "zh": "要靠一个错误的笼统前提才通 → 实质谬误，写出那条前提。"
+            },
+            {
+              "en": "5. Otherwise, check the faulty argument techniques: a shifting word, an irrelevant reason, missing options, an unsupported chain, a distorted view, or a premise that assumes the conclusion.",
+              "zh": "其他情况，查有缺陷的论证技巧：偷换概念、红鲱鱼、假两难、滑坡、稻草人、窃取论题。"
+            }
+          ]
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Distinguish a formal fallacy, a substantive fallacy and a faulty argument technique. Give an example of each from Lecture 9.",
+            "zh": "（Part B 简答题练习，本站自编）区分形式谬误、实质谬误和有缺陷的论证技巧，并各举第 9 讲的一个例子。"
+          },
+          "answer": {
+            "en": "A formal fallacy is an argument that's neither valid nor inductively forceful, even when every implicit premise has been made explicit; for example, affirming the consequent: \"If it's a loonie, it's a coin. It's a coin. So it's a loonie.\" (a quarter is a counterexample). A substantive fallacy is an argument that depends on a false, very general implicit premise that has nothing to do with its subject matter; for example, \"Everyone shares their streaming password, so there's nothing wrong with it\" depends on the false premise \"Whatever everyone does is acceptable.\" A faulty argument technique is a problem with an argument that doesn't relate to formal invalidity or to a false implicit general premise; for example, a straw man: Imani says that drivers entering downtown Toronto at rush hour should pay a fee, and her opponent attacks the weaker view \"Imani wants to ban cars from downtown.\"",
+            "zh": "得分点：① 三个定义各一句，用课件原话（p.6、p.27）；② 点出区别：形式谬误补齐前提以后仍然推不出来；实质谬误要靠一个错误的笼统前提；有缺陷的论证技巧是其他具体毛病（p.34）；③ 每类一个课件里的例子：形式谬误配反例，实质谬误写出那条错误的笼统前提，有缺陷的论证技巧说明错在哪（稻草人：攻击的是比对方真实立场更弱的版本，p.30）。"
+          }
+        },
+        {
+          "type": "text",
+          "zh": "下面是一道 Part C 风格的练习。段落是本站自编的“读者来信”，方法完全照第 6 讲和第 9 讲：删掉铺垫（第 6 讲 p.32 的 Cut 一步：Stage-setting, rhetorical ploys, and irrelevant sentences），把独立的理由分成两个论证（第 6 讲 p.3），补出隐含前提，再逐个评价。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Reconstruct the argument in standard form, including any implicit premises, and evaluate it (a passage written by this site for practice): \"I've shopped on Main Street for thirty years. The city should drop its plan for a 25-cent fee on plastic bags. A fee won't stop every shopper from using plastic bags. And if the city charges for bags today, tomorrow it will charge for straws and cups, and soon we'll pay a fee for everything we carry home.\"",
+            "zh": "（Part C 长答题练习，段落是本站自编的）把这封读者来信重构成标准形式（写出隐含前提），再评价它。"
+          },
+          "answer": {
+            "en": "The first sentence (\"I've shopped on Main Street for thirty years\") is stage-setting, so I leave it out. The passage gives two independent reasons for one conclusion, so I reconstruct two arguments and assess each separately.\nArgument 1:\nP1) A 25-cent fee on plastic bags won't stop every shopper from using plastic bags.\nP2) Implicit: A measure that won't solve a problem completely should be dropped.\n--------\nC) The city should drop its plan for a 25-cent fee on plastic bags.\nArgument 2:\nP1) If the city charges a fee for plastic bags, it will charge fees for straws and cups.\nP2) If it charges fees for straws and cups, it will charge a fee for everything we carry home.\nP3) Implicit: The city shouldn't charge a fee for everything we carry home.\n--------\nC) The city should drop its plan for a 25-cent fee on plastic bags.\nEvaluation: Argument 1 is valid, and P1 is probably true, but P2 is false: a measure can be worth keeping even if it doesn't solve a problem completely (a fee that makes fewer shoppers use plastic bags still helps). This is the perfectionist fallacy, a substantive fallacy, so Argument 1 is unsound. Argument 2 is also valid, but P1 and P2 need support: nothing in the passage gives us reason to believe that a bag fee makes fees on straws, cups and everything else likely. This is a slippery slope, a faulty argument technique. So neither argument gives good reason to accept the conclusion, but this doesn't show that the conclusion is false: an unsound argument tells you nothing about its conclusion.",
+            "zh": "得分点：① 删掉铺垫句（在 Main Street 购物三十年，和结论无关；第 6 讲 p.32 的 Cut）；② 两个独立理由分成两个论证，分别评价（第 6 讲 p.3）；③ 论证 1 补出完美主义谬误的笼统前提（p.19 原话），标 P2) Implicit:；④ 论证 2 照 p.29 滑坡的格式写成条件句链，再补出规范性前提 P3) Implicit:；⑤ 评价：两个都有效；论证 1 的 P2 是假的 → 不可靠（unsound），是完美主义谬误（实质谬误）；论证 2 的 P1、P2 没有支持 → 滑坡（有缺陷的论证技巧）；⑥ 结论句：两个论证都没有给出好理由，但这不说明结论是假的（第 6 讲 p.33：An unsound argument tells you nothing about its conclusion）。每个 C) 上面都要有推理线（inference bar，第 2 讲 p.19、p.21）：本站用 -------- 表示，考卷上画一条横线即可。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "谬误（**fallacy**）是论证的毛病；偏差（**cognitive bias**，第 10 讲 p.8：A systematic error in judgment resulting from a heuristic）是人在判断时的系统性错误。问“这个论证错在哪”答谬误；问“人为什么会这样判断”才答偏差。"
+            },
+            {
+              "zh": "只写出谬误的名字不够：课件的每个例子都说明了为什么错（实质谬误写出错误的笼统前提，形式谬误给反例，有缺陷的论证技巧说明错在哪），答题也照这样写。"
+            },
+            {
+              "zh": "实质谬误、滑坡、窃取论题写成标准形式以后都可以是有效的；不要因为“有谬误”就写 invalid。"
+            },
+            {
+              "zh": "指出谬误不等于证明结论是假的：不可靠的论证对结论什么也没说明（第 6 讲 p.33）。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "考前最后一遍：把 p.9、11、17、18、24、25、26、32、33 这 9 道课堂题再做一遍（都在本单元对应的小节里），每道都说出“为什么另外三个选项错”。"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "zh": "伪推理看起来给出了好理由，其实没有；它是出了错的真论证，而修辞手法只是看起来像论证。",
+      "en": "Pseudo-reasoning appears to give good reasons and doesn't; it is a genuine argument that goes wrong, unlike a rhetorical ploy, which only seems like an argument."
+    },
+    {
+      "zh": "谬误的前提和结论可能全都是真的：毛病在两者之间的联系。",
+      "en": "A fallacy's premises and conclusion could all be true: the problem is the connection between them."
+    },
+    {
+      "zh": "形式谬误补齐隐含前提以后仍然既不有效、也没有归纳力度。课件归在形式谬误一节的是：肯定后件、否定前件、从“是”推“应该”、基础比率谬误。",
+      "en": "A formal fallacy is neither valid nor inductively forceful, even when every implicit premise has been made explicit. The deck's formal fallacies are affirming the consequent, denying the antecedent, deriving \"ought\" from \"is\", and the base rate fallacy."
+    },
+    {
+      "zh": "“P only if Q”就是“If P then Q”；肯定 Q 或否定 P 都推不出结论，一个反例（一枚 quarter）就能证明。",
+      "en": "\"P only if Q\" means \"If P then Q\"; affirming Q or denying P is invalid, and one counterexample (a quarter) shows it."
+    },
+    {
+      "zh": "证据提高了概率，但基础比率低时，概率仍然低：Ravi 是网红的概率只有约 32%。",
+      "en": "Even when the evidence raises a probability, a low base rate can keep it low: Ravi is only about 32% likely to be an influencer."
+    },
+    {
+      "zh": "实质谬误依赖一个错误的笼统前提：用 “P2) Implicit: …” 写出来，再说明它为什么是假的。",
+      "en": "Substantive fallacies depend on a false general premise: write it out as \"P2) Implicit: ...\" and say why it is false."
+    },
+    {
+      "zh": "有问题的品质或对结果的利害关系，可以是去检查对方推理的理由（p.15）；主张只靠说话人一句话时，可信度最要紧（后半句是本站据 p.15 的总结）。",
+      "en": "A problematic trait or an interest in the outcome can be a reason to check someone's reasoning; credibility matters most when a claim rests on the speaker's word alone."
+    },
+    {
+      "zh": "只有在本来应该有证据的地方，没有证据才算数。",
+      "en": "Absence of evidence counts only where evidence was to be expected."
+    },
+    {
+      "zh": "有缺陷的论证技巧是论证的其他具体问题：偷换概念、红鲱鱼、假两难、滑坡、稻草人、窃取论题。",
+      "en": "Faulty argument techniques are other particular problems with arguments: equivocation, red herring, false dilemma, slippery slope, straw man and begging the question."
+    },
+    {
+      "zh": "稻草人测试：对方读了你的概括，会说“对，这就是我的观点”吗？",
+      "en": "Straw-man test: Would your opponent read your summary and say, \"Yes, that's my view\"?"
+    }
+  ],
+  "examFocus": [
+    {
+      "en": "Define and distinguish formal fallacies, substantive fallacies and faulty argument techniques.",
+      "zh": "简答题的“定义 / 区分”题型：背 p.6、p.27 的原话，每类配一个课件的例子。",
+      "sectionId": "s02-three-kinds"
+    },
+    {
+      "en": "Name the form of a conditional argument, especially one with \"only if\" (the Felix question), and show invalidity with a counterexample.",
+      "zh": "先把 only if 改写成 if…then，再查 p.7 的表；无效就给一个前提真、结论假的反例。",
+      "sectionId": "s03-conditional-fallacies"
+    },
+    {
+      "en": "Explain why Ravi is probably not an influencer: the base rate.",
+      "zh": "90% 是“网红里每天发帖的比例”，不是“每天发帖的人里网红的比例”；会用 1000 人数一遍。",
+      "sectionId": "s05-base-rate-fallacy"
+    },
+    {
+      "en": "Name the false general premise behind an attack on the arguer, and say when a fact about the speaker is a good reason for doubt.",
+      "zh": "p.17、p.18 两道课堂题的思路：先认出是哪一种攻击，再看主张是不是只靠说话人一句话。",
+      "sectionId": "s07-attacking-the-arguer"
+    },
+    {
+      "en": "Tell the three causal fallacies apart; on the slides, inversion of cause and effect depends on \"If X causes Y, then without X there's no Y.\"",
+      "zh": "post hoc 看先后，相关看一起出现，因果取反看“没有 X 就没有 Y”；别和第 8 讲的反向因果混。",
+      "sectionId": "s08-perfectionism-legality-causal"
+    },
+    {
+      "en": "Criticize a weak analogy with a relevant difference, and say when absence of evidence counts as evidence.",
+      "zh": "p.25、p.26 两道课堂题：找和结论有关的不同点；先问“如果它是真的，本来会有证据吗”。",
+      "sectionId": "s09-analogy-epistemic-ignorance"
+    },
+    {
+      "en": "Tell a straw man from a slippery slope, apply the straw-man test, and spot a premise that begs the question.",
+      "zh": "Luca 改写了 Sofia 的观点 → 稻草人；不先接受结论就没法接受的前提 → 窃取论题。",
+      "sectionId": "s11-slope-straw-begging"
+    },
+    {
+      "en": "Reconstruct a passage that contains a fallacy in standard form, with its false general premise marked Implicit, then evaluate it.",
+      "zh": "长答题模板：删铺垫、分开独立理由、补出 Implicit 前提、判断有效性和前提真假、点名谬误并解释。",
+      "sectionId": "s12-summary-and-practice"
+    }
+  ]
+}

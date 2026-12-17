@@ -1,0 +1,2532 @@
+{
+  "id": "final10",
+  "kind": "final",
+  "number": 10,
+  "title": {
+    "zh": "第 10 讲 认知偏差",
+    "en": "Lecture 10: Cognitive Biases"
+  },
+  "sources": [
+    {
+      "file": "2026C_PHL239_10_Biases.pdf",
+      "pages": 48
+    }
+  ],
+  "estimatedMinutes": 40,
+  "oneLiner": {
+    "zh": "人脑有个又快又省力的系统 A，它靠启发法（经验法则）下判断：平时好用，但会犯有规律的错，这就是认知偏差。本讲讲代表性、可得性、锚定和框架这几类启发法带来的偏差，最后说：我们总觉得自己比别人更少偏差（偏差盲点）。",
+    "en": "Fast System A thinking relies on heuristics, rules of thumb that usually work but cause systematic errors called cognitive biases; this lecture covers representativeness, availability, anchoring and framing, and the bias blind spot."
+  },
+  "outcomes": [
+    {
+      "zh": "用课程原话定义启发法和认知偏差，并说清两者的关系。",
+      "en": "Define heuristic and cognitive bias in the course's words and explain how they are related."
+    },
+    {
+      "zh": "看一个小情景，说出是哪种启发法或偏差，并解释错在哪里。",
+      "en": "Name the heuristic or bias at work in a short scenario and explain why it leads to an error."
+    },
+    {
+      "zh": "从定义出发，算出本讲每道课堂题的答案（卡片、骰子、硬币、补习、咖啡师、疾病方案）。",
+      "en": "Work out the lecture's questions (the cards, the die, the coin, the tutoring, the barista, the disease programs) from the definitions."
+    },
+    {
+      "zh": "分清认知偏差（人的判断出错）和谬误（论证本身有毛病）。",
+      "en": "Distinguish a cognitive bias (an error in a person's judgment) from a fallacy (a flaw in an argument)."
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01-two-systems-card-task",
+      "title": {
+        "zh": "开场：两个思考系统和卡片题",
+        "en": "Opening: two systems of thinking and the card task"
+      },
+      "slides": "3-6",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第 10 讲（11 月 24 日）讲认知偏差：人脑走捷径时犯的、有规律的错。课前小测（**RAT**，Readiness Assessment Test）在课件里只有一页标题和一张讲座海报，题目不在课件里，所以本单元从 p.6 的卡片题开始练。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "页码说明：本单元的 p.N 是课件右下角印的页码。问题页、活动页没有印页码，按前后顺序补上：卡片题夹在 p.5 和 p.7 之间，就是 p.6。分节标题页不编号，所以 PDF 阅读器里的页码会大一些（卡片题是 PDF 第 8 页）。"
+        },
+        {
+          "type": "text",
+          "zh": "p.4 把思考（**thinking**）看成一种计算：答案是一个判断（**judgment**），比如“真”“假”“很可能”。这种计算要在两样东西之间取舍（**tradeoff**）：速度/效率（**speed/efficiency**，想要快、省力的判断）和准确（**accuracy**，想要对的判断）。课件的例子：把 LLM 的思考档位调高，准确度上升，速度下降。课件还说，人的概念和语言（**human conceptualization and language**）也是在这两者之间取舍。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.5）",
+            "en": "Course wording (p.5)"
+          },
+          "items": [
+            {
+              "en": "Daniel Kahneman and Amos Tversky distinguish two systems of thinking that humans have:",
+              "zh": "Kahneman 和 Tversky 区分了人的两个思考系统。"
+            },
+            {
+              "en": "System A: Fast, intuitive, unreflective judgments.",
+              "zh": "系统 A：快的、凭直觉的、不经反思的判断。"
+            },
+            {
+              "en": "System B: Slow, deliberate, reflective judgments.",
+              "zh": "系统 B：慢的、刻意的、经过反思的判断。"
+            },
+            {
+              "en": "System A favours speed while System B favours accuracy.",
+              "zh": "系统 A 偏重速度，系统 B 偏重准确。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "老师说：这门课一直在教的就是系统 B（**System B**）。它让你的信念更准确，但更费力，练多了会变快。第 10 讲专门看系统 A（**System A**）：它怎样帮我们快速判断，又在哪里出错（p.5）。"
+        },
+        {
+          "type": "analogy",
+          "zh": "像做选择题：凭第一感觉选，几秒一道，但容易掉坑；一步步推，慢，但更准。时间紧的时候只能多靠直觉，这就是速度和准确的取舍。",
+          "limit": "做题时你知道自己在“凭感觉”；系统 A 的判断常常是自动冒出来的，你不一定意识得到（p.34：你看不见自己的偏差）。"
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：p.37 放了 Kahneman 的书 Thinking, Fast and Slow 的封面。书里把两个系统叫 System 1 和 System 2。考试请用本课的叫法：System A 和 System B。"
+        },
+        {
+          "type": "text",
+          "zh": "p.6 卡片题：每张卡一面是字母，另一面是数字。规则：**If a card has a vowel on one side, it has an even number on the other.**（如果一面是元音字母，另一面就是偶数。）桌上四张卡：E、K、4、7。问：必须翻哪几张，才能检验这条规则？元音（**vowel**）是 A、E、I、O、U；偶数（**even number**）能被 2 整除，奇数（**odd number**）不能。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "卡片题一张一张推（用第 4 讲的条件句）",
+            "en": "The card task, card by card (with Lecture 4's conditional)"
+          },
+          "steps": [
+            {
+              "zh": "规则是一个条件句（**conditional**，第 4 讲 p.17）：前件（**antecedent**）是“一面是元音”，后件（**consequent**）是“另一面是偶数”。条件句说的是：前件真，就保证后件真。"
+            },
+            {
+              "zh": "所以只有一种卡能推翻规则：一面元音、另一面奇数（前件真、后件假）。第 4 讲 p.17 还说，if P then Q 和 either not-P, or Q 是同一个条件句：每张卡要么不是元音，要么是偶数。检验规则，就是去翻可能藏着“元音＋奇数”的卡。"
+            },
+            {
+              "zh": "E（元音）：要翻。背面如果是奇数，规则就错了。"
+            },
+            {
+              "zh": "K（辅音）：不用翻。规则只管元音，背面是几都不违反规则。"
+            },
+            {
+              "zh": "4（偶数）：不用翻。规则没说“偶数的背面一定是元音”，背面是 K 这样的辅音也不违反规则。想翻 4，是把 if P then Q 当成了 P if and only if Q（第 9 讲 p.8 说的错误）。"
+            },
+            {
+              "zh": "7（奇数）：要翻。背面如果是元音，就是“元音＋奇数”，规则就错了。这一步就是第 4 讲 p.34 的否定后件式（**modus tollens**）：如果是元音，就是偶数；7 不是偶数；所以背面不能是元音。"
+            }
+          ],
+          "answer": {
+            "zh": "答案：E 和 7（选项 C）。",
+            "en": "Answer: E and 7 (C)."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "最常见的错是选“E 和 4”：去翻能“支持”规则的卡，却漏了能“推翻”规则的卡（7）。p.31 对付确认偏差（**confirmation bias**）的办法正好相反：去找可能证明你错的证据。"
+            },
+            {
+              "zh": "翻 4 不管看到什么，都推翻不了规则，所以它什么也没检验。"
+            },
+            {
+              "zh": "以为 K 要翻：规则对辅音什么也没说。"
+            },
+            {
+              "zh": "只翻 E：漏了 7。奇数卡背面如果是元音，同样推翻规则。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：这道题是心理学里有名的 Wason 选择任务。实验里大多数人选“E 和 4”或“只翻 E”，答对的人很少。课件没给答案，上面的答案是本站按条件句的定义推出来的。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "每张卡一面是字母、一面是数字。规则：如果一面是元音，另一面就是偶数。四张卡是 E、K、4、7。必须翻哪几张才能检验规则？（p.6）",
+            "en": "Each card has a letter on one side and a number on the other. The rule: If a card has a vowel on one side, it has an even number on the other. The cards show E, K, 4 and 7. Which cards must you turn over to test the rule? (p.6)"
+          },
+          "options": [
+            {
+              "zh": "只翻 E",
+              "en": "E only"
+            },
+            {
+              "zh": "E 和 4",
+              "en": "E and 4"
+            },
+            {
+              "zh": "E 和 7",
+              "en": "E and 7"
+            },
+            {
+              "zh": "E、4 和 7",
+              "en": "E, 4, and 7"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选“E and 7”。规则只会被“元音＋奇数”的卡推翻（前件真、后件假）：E 的背面可能是奇数，7 的背面可能是元音，所以两张都要翻。“E only”漏了 7。“E and 4”是最常见的错：4 的背面不管是什么都推翻不了规则（规则没说偶数背面一定是元音）。“E, 4, and 7”多翻了没用的 4。K 是辅音，规则不管它。课件没给答案，这是本站按第 4 讲条件句的定义推出来的。",
+            "en": "E and 7: only a vowel with an odd number breaks the rule, so check the vowel (E) and the odd number (7). The 4 can't break the rule whatever is on its back."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02-heuristics-and-biases",
+      "title": {
+        "zh": "启发法和认知偏差：两个必背定义",
+        "en": "Heuristics and cognitive biases: two definitions to know"
+      },
+      "slides": "7-9",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "这一节是整讲的地基，两个定义一定要背原话。启发法（**heuristic**）是走捷径的办法；认知偏差（**cognitive bias**）是走捷径带来的、有规律的错。后面每一种偏差，都是某个启发法在某种情况下失灵。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.7、p.8）",
+            "en": "Course wording (pp.7-8)"
+          },
+          "items": [
+            {
+              "en": "Heuristic: A rule of thumb that replaces a hard judgment with an easier judgment.",
+              "zh": "启发法：一种经验法则，用一个更容易的判断代替一个难的判断。（p.7）"
+            },
+            {
+              "en": "Cognitive Bias: A systematic error in judgment resulting from a heuristic.",
+              "zh": "认知偏差：由启发法造成的、判断上的系统性错误。（p.8）"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "rule of thumb",
+              "zh": "经验法则",
+              "hint": "不保证对、但多数时候好用的土办法。"
+            },
+            {
+              "en": "judgment",
+              "zh": "判断",
+              "hint": "思考得出的结论，比如“这是真的”“这很可能”。"
+            },
+            {
+              "en": "systematic error",
+              "zh": "系统性错误",
+              "hint": "不是偶尔随机出错，而是在同一类情况下总朝同一个方向错。"
+            },
+            {
+              "en": "intuitive",
+              "zh": "凭直觉的",
+              "hint": "不经过一步步推理、一下子就冒出来的判断。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "外卖 App 上你想知道“这家店好不好吃”（难判断），就换成“评分高不高、图片好不好看”（容易判断）。多数时候挺准，这就是启发法。但如果精修图片每次都让你高估同一类店，错误总朝一个方向，这就像认知偏差。",
+          "limit": "选外卖时你知道自己在看评分；课件说的启发法多半是自动发生的，自己很难察觉（p.34）。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "课件的两个例子（p.7）",
+            "en": "The slide's two examples (p.7)"
+          },
+          "steps": [
+            {
+              "zh": "清晰度判断距离：这是 Tversky 和 Kahneman 举的例子。东西看得越清楚，就觉得越近。这通常是不错的指南（**a good guide**），但在雾天（**on a hazy day**）会误导人。"
+            },
+            {
+              "zh": "遇到熊：启发法并不是本来就坏（**Heuristics aren't intrinsically bad**）。被熊袭击时，你会庆幸自己有系统 A（**System A**）：来不及慢慢推理，必须马上跑。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：雾天里东西的轮廓模糊，人往往会把距离估得比实际远。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.8）",
+            "en": "Course wording (p.8)"
+          },
+          "items": [
+            {
+              "en": "They aren't just wishful thinking: Tversky and Kahneman's subjects were paid for correct answers and yet still fell into them.",
+              "zh": "偏差不只是一厢情愿：Tversky 和 Kahneman 的被试答对有钱拿，还是掉了进去。"
+            },
+            {
+              "en": "Training doesn't completely fix it: Professional statisticians make the same errors when they're forced to make intuitive judgments.",
+              "zh": "训练也不能完全治好：专业统计学家被迫凭直觉判断时，也犯同样的错。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "课件部分 Part of the deck",
+            "启发法 Heuristic",
+            "这一部分讲的现象 Phenomena"
+          ],
+          "rows": [
+            [
+              "Representativeness（p.10–18）",
+              "代表性 Representativeness",
+              "base rate 基础比率；conjunction fallacy 合取谬误；sample size 样本量；gambler's fallacy 赌徒谬误；regression toward the mean 均值回归"
+            ],
+            [
+              "Availability（p.19–25）",
+              "可得性 Availability",
+              "illusory correlation 错觉相关；illusory truth effect 虚幻真相效应"
+            ],
+            [
+              "Anchoring and Framing（p.26–31）",
+              "锚定 Anchoring；框架 Framing",
+              "anchoring 锚定；framing effect 框架效应；confirmation bias 确认偏差"
+            ],
+            [
+              "The Bias Blind Spot（p.32–36）",
+              "（不是启发法）",
+              "naive realism 朴素实在论；bias blind spot 偏差盲点"
+            ]
+          ],
+          "caption": {
+            "zh": "p.9 的预告：三类重要的启发法是代表性、可得性、锚定和框架；然后看我们对自己“不受偏差影响”有多过度自信（**overconfident**）。现象归在哪一部分，按课件的分节。",
+            "en": "The plan of Lecture 10 (p.9) and where each phenomenon sits in the deck."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "启发法不等于偏差：启发法是方法，多数时候好用；偏差是这个方法造成的系统性错误。"
+            },
+            {
+              "zh": "偏差不是一厢情愿（wishful thinking）：答对有钱拿，照样犯（p.8）。"
+            },
+            {
+              "zh": "偏差不只是外行才犯：专业统计学家凭直觉判断时也犯（p.8）。"
+            },
+            {
+              "zh": "说 heuristics are intrinsically bad 是错的：遇到熊时，系统 A 救命（p.7）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "按第 10 讲，什么是认知偏差？",
+            "en": "According to Lecture 10, what is a cognitive bias?"
+          },
+          "options": [
+            {
+              "zh": "用容易的判断代替难判断的经验法则",
+              "en": "A rule of thumb that replaces a hard judgment with an easier judgment"
+            },
+            {
+              "zh": "由启发法造成的、判断上的系统性错误",
+              "en": "A systematic error in judgment resulting from a heuristic"
+            },
+            {
+              "zh": "对自己希望为真的事一厢情愿",
+              "en": "Wishful thinking about what you want to be true"
+            },
+            {
+              "zh": "前提撑不起结论的论证",
+              "en": "An argument whose premises fail to justify its conclusion"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选“A systematic error in judgment resulting from a heuristic”，p.8 原话。第一项是启发法（heuristic）的定义（p.7）：启发法是方法，偏差是方法造成的错。第三项错：p.8 说偏差不只是一厢情愿。第四项说的是第 9 讲 p.5 的谬误（**fallacy**）：谬误是论证的毛病，偏差是人的判断出错。",
+            "en": "A cognitive bias is a systematic error in judgment resulting from a heuristic (p.8). The first option defines a heuristic, and the last describes a fallacy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s03-representativeness",
+      "title": {
+        "zh": "代表性启发法：Noah、骰子和 Linda",
+        "en": "Representativeness: Noah, the die and Linda"
+      },
+      "slides": "10-12",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "概率（**probability**）：一件事有多大可能发生，从 0（不可能）到 1（一定）。代表性启发法（**representativeness heuristic**）：想知道“某人属于某一类的概率多大”，却换成问“他像不像这一类的典型成员”。像，就觉得概率高。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.10）",
+            "en": "Course wording (p.10)"
+          },
+          "items": [
+            {
+              "en": "Representativeness Heuristic: Judging how probable it is that something belongs to a group by how much it resembles a typical member of the group.",
+              "zh": "代表性启发法：根据某样东西有多像一个群体的典型成员，来判断它属于这个群体的可能性有多大。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "Noah 是诗人还是护士？（p.10）",
+            "en": "Is Noah a poet or a nurse? (p.10)"
+          },
+          "steps": [
+            {
+              "zh": "题目：“Noah is quiet, contemplative, and reads poetry on the bus. Is he more likely to be a poet or a nurse?”（Noah 安静、爱沉思、在公交上读诗。他更可能是诗人还是护士？）"
+            },
+            {
+              "zh": "多数人说诗人：Noah 有诗人的刻板特征（**stereotypical traits**）。这是在比“像不像”。"
+            },
+            {
+              "zh": "可是护士比诗人多得多（**There are far more nurses than poets**）。一类人本来有多少，就是基础比率（**base rate**）。"
+            },
+            {
+              "zh": "就算只有一小部分护士安静、爱读诗，护士总数大得多，这样的护士也可能比这样的诗人还多。只凭“像诗人”就判断，忽略了基础比率。"
+            }
+          ],
+          "answer": {
+            "zh": "课件让你回想第 9 讲的基础比率谬误（**base rate fallacy**）：只看证据像不像，忽略了基础比率。",
+            "en": "Recall the base rate fallacy (Lecture 9)."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "回顾第 9 讲 p.11–12：网红（**influencer**）里 90% 每天发 Instagram，其他人只有 10%。Ravi 每天发，很“像”网红；但网红最多只占 2–5%，算出来他是网红的概率只有约 32%。证据很像，基础比率很低，结论就不能跟着感觉走。"
+        },
+        {
+          "type": "text",
+          "zh": "p.11 骰子题：一颗六面骰子，4 面绿（G）、2 面红（R），要掷 20 次；你选的序列只要出现就赢 $25。选项：RGRRR、GRGRRR、GRRRRR、一样好。凭直觉，GRGRRR 最吸引人：它绿色多，看起来最像这颗绿多红少的骰子。这正是代表性在起作用。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "骰子题为什么选 RGRRR（本站的推理，课件没给答案）",
+            "en": "Why RGRRR is the best pick (our reasoning)"
+          },
+          "steps": [
+            {
+              "zh": "拆开 GRGRRR：它就是 G 后面接一个 RGRRR。只要 GRGRRR 出现了，RGRRR 一定也出现了（就藏在它里面）。"
+            },
+            {
+              "zh": "反过来不一定：RGRRR 出现时，前面不一定是 G。所以 RGRRR 出现的机会一定比 GRGRRR 大。多要求一个条件，概率只会更低：这正是下一页的合取谬误（**conjunction fallacy**）。"
+            },
+            {
+              "zh": "GRRRRR 要掷 6 次，还要连续 5 个红；红只占 1/3，它比 RGRRR 更难出现。"
+            },
+            {
+              "zh": "“一样好”错：三个序列出现的机会不一样。"
+            }
+          ],
+          "answer": {
+            "zh": "答案：RGRRR（选项 A）。",
+            "en": "Answer: A, RGRRR."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：本站按骰子的概率算过：20 次里 RGRRR 出现的概率约 12%，GRGRRR 约 8%，GRRRRR 约 4%。不用背数字，记住“GRGRRR 里藏着 RGRRR”就够了。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.12）",
+            "en": "Course wording (p.12)"
+          },
+          "items": [
+            {
+              "en": "Conjunction Fallacy: Judging that two things together are more probable than one of them alone.",
+              "zh": "合取谬误：认为两件事同时成立，比其中一件单独成立更可能。"
+            },
+            {
+              "en": "The longer description fits Linda better, but it can't be more probable. Added details always lower probability.",
+              "zh": "更长的描述更符合 Linda，但它不可能更可能。加细节总会降低概率。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "Linda 题和 p.12 的图（第 1 讲 p.16）",
+            "en": "Linda and the diagram (p.12; Lecture 1, p.16)"
+          },
+          "steps": [
+            {
+              "zh": "第 1 讲 p.16：Linda 31 岁，主修哲学，很关心歧视和社会正义。哪个更有理由相信？“Linda 是银行柜员”，还是“Linda 是银行柜员，并且积极参加女权运动”？"
+            },
+            {
+              "zh": "p.12：约 85% 的人（**About 85 per cent of people**）判断“柜员＋女权主义者”比“柜员”更可能。"
+            },
+            {
+              "zh": "看 p.12 的图：大圈是所有银行柜员（**Bank tellers**），里面的小圈是女权主义者银行柜员（**Feminist bank tellers**）。小圈整个在大圈里面。"
+            },
+            {
+              "zh": "所以 Linda 在小圈里，就一定在大圈里；在大圈里，却不一定在小圈里。小圈的可能性不会比大圈大。"
+            },
+            {
+              "zh": "为什么会选错？“柜员＋女权主义者”这个更长的描述更像 Linda（代表性），“像”被当成了“更可能”。"
+            }
+          ],
+          "answer": {
+            "zh": "第 1 讲那题：“Linda 是银行柜员”更有理由相信。",
+            "en": "In Lecture 1's question, you have more reason to believe that Linda is a bank teller."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "“明天下雨”和“明天下雨并且打雷”：第二个更具体、更有画面感，但它要两件事都发生，可能性不会比第一个大。",
+          "limit": "打雷的例子一眼就能看出“包含”关系；Linda 题故意让细节更像她，让你忘了这个包含关系。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“像诗人”不等于“更可能是诗人”：还要看基础比率，护士多得多。"
+            },
+            {
+              "zh": "合取谬误的关键词：two things together（两件事同时）比 one of them alone（其中一件单独）。同时成立的可能性不会更大。"
+            },
+            {
+              "zh": "骰子题：GRGRRR 看起来最像骰子（绿多），但它里面藏着 RGRRR，所以 RGRRR 机会更大。"
+            },
+            {
+              "zh": "代表性启发法（像不像典型成员）不是第 5 讲 p.34 的代表性样本（**representative sample**：和总体在相关方面相似的样本）。名字像，意思完全不同。"
+            },
+            {
+              "zh": "名字里有 fallacy，但课件的定义是 Judging that...（一种判断）：在本讲它是代表性启发法带来的偏差。它和第 9 讲“论证的谬误”的区别，见最后一节。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "一颗六面骰子 4 面绿、2 面红，要掷 20 次。你选的序列出现就赢 $25。选哪个？（p.11）",
+            "en": "A six-sided die has four green faces and two red faces. It will be rolled 20 times. You win $25 if the sequence you pick appears. Which sequence should you pick? (p.11)"
+          },
+          "options": [
+            {
+              "zh": "序列 RGRRR",
+              "en": "RGRRR"
+            },
+            {
+              "zh": "序列 GRGRRR",
+              "en": "GRGRRR"
+            },
+            {
+              "zh": "序列 GRRRRR",
+              "en": "GRRRRR"
+            },
+            {
+              "zh": "三个一样好",
+              "en": "All are equally good"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选“RGRRR”。“GRGRRR”就是 G 后面接“RGRRR”：它出现时 RGRRR 一定也出现了，而 RGRRR 还能单独出现，所以 RGRRR 机会更大。GRGRRR 绿色多、看起来像这颗骰子，这是代表性的陷阱，也就是 p.12 的合取谬误：多一个条件，概率只会更低。“GRRRRR”要 6 次、连续 5 个红（红只占 1/3），更难。“All are equally good”错：三个序列的机会不一样。课件没给答案，这是本站推出来的。",
+            "en": "RGRRR: GRGRRR contains RGRRR, so it can't be more likely, and GRRRRR needs more rolls and more reds."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "下面哪个判断犯了合取谬误？",
+            "en": "Which judgment commits the conjunction fallacy?"
+          },
+          "options": [
+            {
+              "zh": "认为“Linda 是柜员并且是女权主义者”比“Linda 是柜员”更可能",
+              "en": "Judging 'Linda is a bank teller and a feminist' more probable than 'Linda is a bank teller'"
+            },
+            {
+              "zh": "认为“Linda 是柜员”比“Linda 是柜员并且是女权主义者”更可能",
+              "en": "Judging 'Linda is a bank teller' more probable than 'Linda is a bank teller and a feminist'"
+            },
+            {
+              "zh": "认为连续五次正面后，反面更可能",
+              "en": "Judging that tails is more likely after five heads in a row"
+            },
+            {
+              "zh": "因为 Noah 在公交上读诗，就判断他是诗人",
+              "en": "Judging that Noah is a poet because he reads poetry on the bus"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选第一项：把“两件事同时”判断得比“其中一件单独”更可能，就是 p.12 的定义（约 85% 的人这样判断）。第二项是正确的判断。第三项是赌徒谬误（p.16）。第四项是代表性启发法忽略基础比率（p.10），没有拿“两件事同时”去比。",
+            "en": "The first option judges two things together more probable than one of them alone."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s04-sample-size",
+      "title": {
+        "zh": "样本量：极端值来自小样本",
+        "en": "Sample size: extremes come from small samples"
+      },
+      "slides": "13-14",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "样本（**sample**）：我们实际看到的那一部分，比如一家咖啡店收到的评论。样本量（**sample size**）：样本里有多少个，比如 4 条还是 900 条。平均数（**average**）：全部加起来再除以个数。p.14 的要点：样本越小，平均数越容易乱跳；而代表性启发法根本不看样本大小。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.14）",
+            "en": "Course wording (p.14)"
+          },
+          "items": [
+            {
+              "en": "Small samples vary more. The average of four reviews can easily be far from what most customers think while the average of 900 reviews is probably pretty close to the truth.",
+              "zh": "小样本波动更大。4 条评论的平均分很容易离大多数顾客的看法很远，而 900 条评论的平均分大概很接近真实情况。"
+            },
+            {
+              "en": "Extremes often come from small samples. A city's highest-rated and lowest-rated cafes will mostly be ones with few reviews.",
+              "zh": "极端值常常来自小样本。一个城市评分最高和最低的咖啡店，大多是评论很少的店。"
+            },
+            {
+              "en": "Representativeness ignores size. A 5.0 looks equally like a great cafe however many reviews it has.",
+              "zh": "代表性不看样本大小。不管有多少条评论，5.0 分看起来都一样像一家很棒的店。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "Cafe A 还是 Cafe B？（p.14）",
+            "en": "Cafe A or Cafe B? (p.14)"
+          },
+          "steps": [
+            {
+              "zh": "“Cafe A has 5.0 stars from 4 reviews. Cafe B has 4.6 stars from 900 reviews.”（A 店 4 条评论 5.0 星，B 店 900 条评论 4.6 星。）"
+            },
+            {
+              "zh": "4 条评论：碰巧来了 4 个开心的顾客，就是 5.0；再来一个不开心的，分数马上掉。这个 5.0 很不稳。"
+            },
+            {
+              "zh": "900 条评论：一两个人的好坏心情几乎动不了平均分，4.6 大概很接近真实水平。"
+            },
+            {
+              "zh": "代表性启发法只看“5.0 像不像好店”，不看是 4 条还是 900 条，所以容易高估 A 店。"
+            }
+          ],
+          "answer": {
+            "zh": "B 店的 4.6 更可信；A 店的 5.0 可能只是运气。",
+            "en": "Cafe B's 4.6 is more trustworthy; Cafe A's 5.0 may be luck."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "抽奖箱里红球、白球各一半。只摸 4 个，摸到 4 个全红并不稀奇；摸 900 个，几乎不可能全红。所以“全红”这种极端结果，几乎都出在摸得少的时候。",
+          "limit": "摸球全靠运气；咖啡店评分除了运气还有真实水平，小样本只是让运气占的比重更大。"
+        },
+        {
+          "type": "text",
+          "zh": "p.13 的学校题：Ontario（安大略省）数学平均分最高的 20 所学校，大多是小学校。一位政治人物（**politician**）因此提议把大学校拆成小学校。问：要检查什么，才知道这个提议有没有道理？"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "学校题怎么想（本站的推理，课件没给答案）",
+            "en": "How to think about the schools question (our reasoning)"
+          },
+          "steps": [
+            {
+              "zh": "小学校学生少，平均分就是一个小样本的平均数，波动大：容易特别高，也容易特别低。"
+            },
+            {
+              "zh": "所以要看另一头：如果最低的 20 所也大多是小学校，说明“小”并没有让成绩变好，只是让成绩更极端（**Extremes often come from small samples**）。"
+            },
+            {
+              "zh": "这时拆分大学校就没有道理。只有小学校在最低分那头不多、整体也确实更好，才值得再往下查别的原因。"
+            }
+          ],
+          "answer": {
+            "zh": "要检查：最低分的 20 所是不是也大多是小学校（选项 B）。",
+            "en": "Check whether small schools also dominate the 20 lowest scores (B)."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "看到“排第一的都是小的”，先问：排最后的是不是也都是小的？极端值两头都来自小样本。"
+            },
+            {
+              "zh": "4 条评论的 5.0 不一定比 900 条评论的 4.6 好：小样本的平均数不稳。"
+            },
+            {
+              "zh": "代表性的毛病是不看样本大小（ignores size）：不管样本多大，5.0 看起来一样像好店。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "假设 Ontario（安大略省）数学平均分最高的 20 所学校大多是小学校。一位政治人物提议把大学校拆成小学校。要检查什么，才知道这样做有没有道理？（p.13）",
+            "en": "Suppose that in Ontario most of the 20 schools with the highest average math scores are small. A politician proposes splitting up large schools into smaller schools. What should you check to see whether that makes sense? (p.13)"
+          },
+          "options": [
+            {
+              "zh": "小学校的老师是否更有经验",
+              "en": "Whether small schools have more experienced teachers"
+            },
+            {
+              "zh": "最低分的 20 所是否也大多是小学校",
+              "en": "Whether small schools also dominate the 20 lowest scores"
+            },
+            {
+              "zh": "小学校的家长收入是否更高",
+              "en": "Whether parents at small schools have higher incomes"
+            },
+            {
+              "zh": "小学校的学生是否说自己更喜欢上学",
+              "en": "Whether students at small schools say they like school more"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选“Whether small schools also dominate the 20 lowest scores”。小学校学生少，平均分波动大，所以最高和最低两头都容易是小学校（p.14：Extremes often come from small samples）。如果最低的 20 所也大多是小学校，“小学校成绩好”就只是波动，拆分没道理。“more experienced teachers”和“parents ... higher incomes”是在找别的原因（类似第 8 讲 p.13 的混杂因素（**confounder**）），本身不算没用；但它们都先默认“小学校整体成绩更好”是真的，而这一点还没确认，所以要先查最低分那头。“like school more”说的是喜不喜欢上学，看不出高分是不是波动。课件没给答案：这是本站的判断，依据是紧接着的 p.14（这道题放在 Sample Size 前面，考的就是“极端值来自小样本”）。",
+            "en": "Small schools vary more, so they show up at both ends of the ranking; check the bottom before concluding that being small helps. Teachers and incomes are fair follow-ups only once small schools are shown to do better overall. (Our answer, based on p.14.)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s05-gamblers-fallacy",
+      "title": {
+        "zh": "赌徒谬误：运气不会自我纠正",
+        "en": "The gambler's fallacy: chance doesn't correct itself"
+      },
+      "slides": "15-16",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "随机过程（**random process**）：每次结果靠运气的过程，比如抛公平硬币（**fair coin**：正面、反面机会各一半）。赌徒谬误（**gambler's fallacy**）：某个结果很久没出现，就觉得它“该来了”、变得更可能了。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.16）",
+            "en": "Course wording (p.16)"
+          },
+          "items": [
+            {
+              "en": "Gambler's Fallacy: Thinking that an outcome of a random process has become more likely because it hasn't happened for a while.",
+              "zh": "赌徒谬误：因为某个随机过程的结果有一阵子没出现，就以为它变得更可能了。"
+            },
+            {
+              "en": "Each flip is independent of the ones before it. The chance of tails on the next flip is still 1/2.",
+              "zh": "每次抛硬币都和之前的无关（独立）。下一次是反面的机会仍然是 1/2。"
+            },
+            {
+              "en": "Real random sequences have more streaks than people expect. There's a 21.7% chance of getting five heads or tails in a row in ten coin flips.",
+              "zh": "真正的随机序列里，连串比人们想的多。抛 10 次，出现连续 5 次正面或连续 5 次反面的机会是 21.7%。"
+            },
+            {
+              "en": "Chance doesn't correct itself. Later flips dilute a streak but don't correct for it.",
+              "zh": "运气不会自我纠正。后面的抛掷会冲淡一段连串，但不会纠正它。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "independent",
+              "zh": "独立",
+              "hint": "这一次的结果和以前的结果无关：硬币没有记忆。"
+            },
+            {
+              "en": "streak",
+              "zh": "连串",
+              "hint": "同一个结果连续出现好几次，比如连续 5 次正面。"
+            },
+            {
+              "en": "dilute",
+              "zh": "冲淡",
+              "hint": "多出来的那几次还在，只是在越来越多的次数里占比越来越小。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "游戏抽卡有“保底”：抽了很多次没出货，下一抽的概率真的会变高，因为游戏规则就是这样设计的。抛硬币没有保底：连续 5 次正面后，下一次反面仍然是 1/2。赌徒谬误就是以为纯随机的东西也有保底。",
+          "limit": "所以有保底的抽卡不算赌徒谬误：那里概率确实变了。要分清是“规则让概率变了”，还是“纯随机、每次独立”。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "课件例句（p.16）",
+            "en": "The slide's example (p.16)"
+          },
+          "steps": [
+            {
+              "zh": "“The coin has landed heads five times in a row so a tails must be coming.”（硬币已经连续 5 次正面，所以反面一定要来了。）这就是赌徒谬误。"
+            },
+            {
+              "zh": "错在哪：每次抛都独立，下一次反面的机会仍是 1/2，不会因为前面全是正面而变大。"
+            },
+            {
+              "zh": "连串并不奇怪：抛 10 次，出现 5 连（正面或反面）的机会就有 21.7%。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：本站核对了 21.7%。抛 10 次共有 2 的 10 次方 = 1,024 种同样可能的结果，其中 222 种含有连续 5 次或以上的同一面，222 / 1,024 ≈ 21.7%。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "硬币题一步步算（p.15）",
+            "en": "The coin question step by step (p.15)"
+          },
+          "steps": [
+            {
+              "zh": "已知：公平硬币先抛 10 次，8 次正面；再抛 1,000 次。问：全部 1,010 次里，正面所占比例（**share**）的最佳估计是多少？百分比（**per cent**）就是每 100 个里占几个。"
+            },
+            {
+              "zh": "后 1,000 次：硬币公平、每次独立，最佳估计是一半正面：1,000 × 1/2 = 500 次。前面多出的正面不会让后面少出正面来“还账”。"
+            },
+            {
+              "zh": "正面总数的最佳估计：8 + 500 = 508 次。"
+            },
+            {
+              "zh": "比例：508 / 1,010 ≈ 0.503，也就是 50.3 per cent。"
+            }
+          ],
+          "answer": {
+            "zh": "答案：50.3 per cent（选项 C）。前 10 次比一半多出的 3 次正面没有被纠正，只是被 1,000 次冲淡了。",
+            "en": "Answer: C. (8 + 500) / 1,010 ≈ 50.3 per cent."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "选 50.0 per cent：以为运气会自我纠正，后面会少出正面把前面补回来。课件：Chance doesn't correct itself."
+            },
+            {
+              "zh": "选 80.0 per cent：把前 10 次的比例当成以后的规律；可题目说了是公平硬币。"
+            },
+            {
+              "zh": "选 Not enough information：错。硬币公平、每次独立，已经够算出最佳估计。"
+            },
+            {
+              "zh": "连串不是“不随机”的证据：10 次里出现 5 连的机会就有 21.7%。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "一枚公平硬币抛了 10 次，8 次正面。接着再抛 1,000 次。全部 1,010 次里正面比例的最佳估计是多少？（p.15）",
+            "en": "A fair coin is flipped 10 times and lands heads 8 times. Then it's flipped 1,000 more times. What's the best estimate of the share of heads in all 1,010 flips? (p.15)"
+          },
+          "options": [
+            {
+              "zh": "信息不够",
+              "en": "Not enough information"
+            },
+            {
+              "zh": "百分之 50.0",
+              "en": "50.0 per cent"
+            },
+            {
+              "zh": "百分之 50.3",
+              "en": "50.3 per cent"
+            },
+            {
+              "zh": "百分之 80.0",
+              "en": "80.0 per cent"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选“50.3 per cent”：后 1,000 次最佳估计 500 次正面，加上已有的 8 次，508 / 1,010 ≈ 50.3%。“50.0 per cent”是赌徒谬误式的想法：以为后面会少出正面把前面补回来，可 p.16 说运气不会自我纠正，只会被冲淡。“80.0 per cent”把前 10 次当成了规律，可硬币是公平的。“Not enough information”错：公平又独立，信息够了。",
+            "en": "(8 + 500) / 1,010 ≈ 50.3 per cent: later flips dilute the early streak but don't correct it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s06-regression-toward-the-mean",
+      "title": {
+        "zh": "均值回归：补习题",
+        "en": "Regression toward the mean: the tutoring question"
+      },
+      "slides": "17-18",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "均值（**mean**）就是平均数（**average**）。均值回归（**regression toward the mean**）：一次考得特别好或特别差，下次往往更靠近平均。原因是：极端分数里有一部分是运气，运气下次不一定还在。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.18）",
+            "en": "Course wording (p.18)"
+          },
+          "items": [
+            {
+              "en": "Regression Toward the Mean: Extreme scores tend to move towards the average next time because part of any extreme score is luck.",
+              "zh": "均值回归：极端分数下次往往会向平均靠拢，因为任何极端分数里都有一部分是运气。"
+            },
+            {
+              "en": "There was some element of luck in the best and worst students. In the long-run, we wouldn't expect them to keep getting lucky.",
+              "zh": "最好和最差的学生身上都有运气成分。长远看，我们不会指望他们一直走运（或一直倒霉）。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "期中那天你正好感冒，又碰上最不会的题，考得特别差。期末就算什么都不改，也很可能比期中好：倒霉事不会每次都碰上。反过来，期中正好全押中题的同学，期末多半会往下掉。",
+          "limit": "均值回归只说“往平均靠”，不说一定回到平均，也不说努力没用。它提醒的是：别把这种自然的回升或回落，算成某个措施的功劳。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "补习题一步步看（p.17）",
+            "en": "The tutoring question step by step (p.17)"
+          },
+          "steps": [
+            {
+              "zh": "事实：期中最低的 50 人得到免费补习，期末平均涨了 12 分。期中最高的 50 人没补习，期末平均跌了 9 分。"
+            },
+            {
+              "zh": "两组都是按极端分数挑出来的：最低组里有人期中是倒霉，最高组里有人期中是走运。"
+            },
+            {
+              "zh": "所以就算补习完全没用，也该看到：最低组往上走，最高组往下走。数据正是这个样子。"
+            },
+            {
+              "zh": "+12 可能全是均值回归，也可能有一部分是补习的功劳；这些数据分不出来。"
+            },
+            {
+              "zh": "怎么才能看出补习有没有用（本站的建议）：像第 8 讲 p.22 的随机对照试验（**RCT**）那样，把低分学生随机分成补习组和不补习组，再比两组的进步。"
+            }
+          ],
+          "answer": {
+            "zh": "答案：这些结果不能说明补习起了任何作用（选项 D）。",
+            "en": "Answer: D. They don't show that the tutoring did anything."
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "zh": "长答题练习：把下面的论证写成标准形式并评价：“我们的免费补习有效。我们给期中最低的 50 名学生免费补习，期末他们的平均分涨了 12 分。”你还知道：期中最高的 50 名学生没有补习，期末平均分跌了 9 分。（根据 p.17 改写）",
+            "en": "Part C style. Reconstruct the argument in standard form and evaluate it: 'Our free tutoring program works. We gave free tutoring to the 50 students with the lowest midterm marks, and on the final their average rose by 12 points.' You also know that the 50 students with the highest midterm marks got no tutoring, and their average on the final dropped by 9 points. (Based on p.17.)"
+          },
+          "answer": {
+            "zh": "得分点：① 标准形式：P1、P2 是文中给的事实；P3 标 Implicit，是连接前提（**connecting premise**），写成覆盖概括（**covering generalization**，第 6 讲 p.11–12），而且用论证者自己说的条件（最低分、补习、分数上升），这最符合宽容原则（**charity**）；最后一条前提和 C 之间画一条横线，C 前加 Probably。② 逻辑：这是归纳论证，补上 P3 后有归纳力度（**forceful**，第 6 讲 p.33）。③ 前提真不真：P1、P2 可以接受；P3 可疑：这 50 人是按极端低分挑出来的，不补习也会往平均靠，这是均值回归，要写出 p.18 原话；高分组没补习也跌了 9 分，是同一种回归。④ 结论：我们没有理由相信 P3，所以论证没有理性说服力（**rationally persuasive**，第 11 讲 p.20：要有理由相信前提和逻辑）；P3 若是假的，论证也不是归纳上可靠的（**inductively sound**）。⑤ 别说过头：数据没证明补习有用，也没证明补习没用（第 6 讲 p.33：An unsound argument tells you nothing about its conclusion）。加分：提出随机对照的检验办法（第 8 讲 p.22）。",
+            "en": "P1) The school gave free tutoring to the 50 students with the lowest midterm marks.\nP2) On the final, these students' average rose by 12 points.\nP3) Implicit: When students with the lowest midterm marks get tutoring and their average then rises, the rise is usually due to the tutoring.\n--------\nC) Probably, the free tutoring raised these students' marks.\nP3 is the most charitable connecting premise: a covering generalization built from what the arguer stated. The argument is inductive. With P3, it is forceful: the premises make the conclusion more likely than not, without guaranteeing it. P1 and P2 are the school's records, so we can accept them. But P3 is doubtful. These students were picked because their marks were extreme, and extreme scores tend to move towards the average next time because part of any extreme score is luck (regression toward the mean). So their average would be expected to rise even without tutoring. The records show the same pull: the 50 highest scorers got no tutoring, and their average dropped by 9 points. So we aren't justified in believing P3, and the argument isn't rationally persuasive; if P3 is false, it is also unsound. The results don't show that the tutoring did anything, but they don't show that it did nothing either: an unsound argument tells you nothing about its conclusion. A fair test would randomly assign low scorers to tutoring or no tutoring and compare the two groups."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“涨了 12 分，所以补习提高了 12 分”：把均值回归算成了补习的功劳。"
+            },
+            {
+              "zh": "“12 + 9 = 21 分”：把高分组当成对照组。可高分组本来就会往下回归，和低分组不能比。"
+            },
+            {
+              "zh": "“补习有害”：数据里没有任何东西说补习让成绩变差。"
+            },
+            {
+              "zh": "选项 D 说的是“没有证明补习有用”，不是“证明补习没用”。没有证据，不等于有反面的证据。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "学校给期中最低的 50 名学生免费补习，期末他们的平均分涨了 12 分。期中最高的 50 名学生没有补习，期末平均分跌了 9 分。这些结果最可能说明什么？（p.17）",
+            "en": "A school gives free tutoring to the 50 students with the lowest midterm marks. On the final, their average rises by 12 points. The 50 students with the highest midterm marks don't get any tutoring and their average on the final drops by 9 points. What do these results probably show? (p.17)"
+          },
+          "options": [
+            {
+              "zh": "补习让成绩提高了 12 分",
+              "en": "The tutoring raised marks by 12 points"
+            },
+            {
+              "zh": "补习让成绩提高了 12 + 9 = 21 分",
+              "en": "The tutoring raised marks by 12+9=21 points"
+            },
+            {
+              "zh": "补习其实有害",
+              "en": "The tutoring was actually harmful"
+            },
+            {
+              "zh": "这些结果不能说明补习起了任何作用",
+              "en": "They don't show that the tutoring did anything"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选“They don't show that the tutoring did anything”。两组都是按期中的极端分数挑出来的，极端分数里有运气，下次自然往平均靠：最低组涨、最高组跌，补习有没有用都会这样（p.18）。“raised marks by 12 points”把均值回归当成了补习的效果。“12+9=21 points”把最高组当成对照组，可最高组本来就会往下走。“actually harmful”没有任何数据支持。注意：D 说的是“没有证明有用”，不是“证明没用”。",
+            "en": "Both groups were extreme on the midterm, so both move toward the average on the final whether or not the tutoring works."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07-availability",
+      "title": {
+        "zh": "可得性启发法：越好想起，越觉得常见",
+        "en": "The availability heuristic: easy to recall feels common"
+      },
+      "slides": "19-21",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "可得性启发法（**availability heuristic**）：判断一件事有多常见、多可能时，看它的例子有多容易想起来（**come to mind**）。难的问题“它到底有多常见”，被换成了容易的问题“我多快能想到例子”。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.20）",
+            "en": "Course wording (p.20)"
+          },
+          "items": [
+            {
+              "en": "Availability Heuristic: Judging how common or probable something is by how easily examples of it come to mind.",
+              "zh": "可得性启发法：根据例子有多容易想起来，判断一件事有多常见或多可能。"
+            },
+            {
+              "en": "It usually works. Common things are easier to recall than rare ones (e.g., words that start with \"r\" vs \"z\").",
+              "zh": "它通常管用：常见的东西比罕见的更容易想起（比如 r 开头的词和 z 开头的词）。"
+            },
+            {
+              "en": "It fails when something makes examples easy to recall without making them common.",
+              "zh": "当某种因素让例子好想起、却没有让它更常见时，它就失灵了。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "课件例句（p.20）",
+            "en": "The slide's example (p.20)"
+          },
+          "steps": [
+            {
+              "zh": "“I've seen three recent posts in my neighbourhood's Facebook group about break-ins in the area, so break-ins seem to be on the rise.”（我最近在小区的 Facebook 群里看到三条入室盗窃的帖子，所以盗窃好像在增加。）"
+            },
+            {
+              "zh": "三条帖子让盗窃的例子很好想起，但“好想起”不等于“真的变多”。要知道有没有增加，得看完整的数字，比如这一带每年的报案数（本站的建议）。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "因素 Factor",
+            "课件例子 Example (p.21)",
+            "为什么让例子好想起"
+          ],
+          "rows": [
+            [
+              "新闻报道 News coverage",
+              "Plane crashes make the news because they're rare. Car crashes kill far more people but rarely make the headlines.",
+              "越罕见越上新闻，上了新闻就好想起；车祸死的人多得多，却很少上头条"
+            ],
+            [
+              "生动 Vividness",
+              "A friend's story of food poisoning at a restaurant can outweigh a hundred great reviews.",
+              "一个有画面、有情绪的故事，比一百条平淡的好评更好记"
+            ],
+            [
+              "最近 Recency",
+              "Swimming in the ocean feels riskier the day after watching Jaws.",
+              "刚看完鲨鱼电影 Jaws，印象最深"
+            ],
+            [
+              "好搜 Ease of search",
+              "Words ending in -ing seem more common than words with n as the second-last letter, even though they're a subset of them.",
+              "按结尾 -ing 在脑子里很好找，按倒数第二个字母找就很难"
+            ]
+          ],
+          "caption": {
+            "zh": "p.21 最后一句：None of these factors makes the thing objectively more common.（这些因素都不会让这件事客观上更常见。）表中的 outweigh，课件拼成了 outweight（笔误）。",
+            "en": "What makes examples easy to recall (p.21)."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "-ing 的例子最妙：每个以 -ing 结尾的词，倒数第二个字母都是 n（i-n-g）。所以“倒数第二个字母是 n 的词”包含全部 -ing 词，还更多；-ing 词是它们的子集（**subset**：被包含在里面的一部分）。我们却觉得 -ing 词更多，只因为它们好搜。这和合取谬误（**conjunction fallacy**）一个道理：一部分不可能比整体更多。"
+        },
+        {
+          "type": "analogy",
+          "zh": "你刷到三条“某奶茶店喝坏肚子”的视频，就觉得那家店很危险；可它每天卖几千杯，没出事的那几千杯没人拍视频。刷到的不等于发生的。",
+          "limit": "如果出事的人真的很多，视频多也可能反映真实情况。问题在于“想得起来”本身不能告诉你有多常见，要看完整的数字。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "可得性看“好不好想起”，代表性（**representativeness**）看“像不像”。题目里有新闻、刚看过、印象深、一下就想到，多半是可得性；有“很像某类人的典型样子”，多半是代表性。"
+            },
+            {
+              "zh": "可得性不是总错：It usually works（常见的东西本来就好想起）。它失灵是在“好想起，但并不常见”的时候。"
+            },
+            {
+              "zh": "p.21 的四个因素（新闻、生动、最近、好搜）都不会让事情客观上更常见。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：p.19 的答案。按加拿大的官方统计，每年死于意外跌倒的人（多是老年人）远多于死于车祸的人，凶杀和火灾更少。课件没有给答案。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "下面哪一项每年在加拿大造成的死亡最多？（p.19）",
+            "en": "Which of these causes the most deaths in Canada each year? (p.19)"
+          },
+          "options": [
+            {
+              "zh": "凶杀",
+              "en": "Homicide"
+            },
+            {
+              "zh": "机动车事故",
+              "en": "Motor vehicle collisions"
+            },
+            {
+              "zh": "火灾",
+              "en": "Fires"
+            },
+            {
+              "zh": "意外跌倒",
+              "en": "Accidental falls"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选“Accidental falls”（依据见上面的补充，课件外）。凭感觉常选“Homicide”或“Motor vehicle collisions”：它们常上新闻、画面生动（p.21 的 News coverage 和 Vividness），例子很好想起。“Fires”也很生动，但并不多。跌倒很少上新闻，例子想不起来，就被低估了。这正是可得性启发法失灵的地方。",
+            "en": "Accidental falls kill far more Canadians each year than the other three, but they rarely make the news, so examples don't come to mind."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s08-illusory-correlation-truth",
+      "title": {
+        "zh": "错觉相关和虚幻真相效应",
+        "en": "Illusory correlation and the illusory truth effect"
+      },
+      "slides": "22-25",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "这一节两种现象：错觉相关（**illusory correlation**）和虚幻真相效应（**illusory truth effect**）。它们在课件的可得性（**availability**）部分：都是“好记、听过”冒充了证据。先复习第 8 讲 p.10 的相关（**correlation**）：如果 X 里面是 Y 的比例，比不是 X 的里面是 Y 的比例高，X 和 Y 就相关。关键词是“比例”。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.23）",
+            "en": "Course wording (p.23)"
+          },
+          "items": [
+            {
+              "en": "Illusory Correlation: Believing that two things go together more often than they do, because they're linked in your mind.",
+              "zh": "错觉相关：因为两件事在你脑子里连在一起，就以为它们一起出现得比实际更多。"
+            },
+            {
+              "en": "Rare events happening together attract our attention.",
+              "zh": "罕见的事凑在一起，会吸引我们的注意。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "满月和接生（p.23）",
+            "en": "Full moons and births (p.23)"
+          },
+          "steps": [
+            {
+              "zh": "护士常说满月（**full moon**）的晚上出生的婴儿更多。可医院记录显示没有任何差别（**Hospital records don't show any difference**）。"
+            },
+            {
+              "zh": "看下面 p.23 的表：四种情况里只有“满月＋忙”被记住（**Remembered**），另外三种都被忘了（**Forgotten**）。"
+            },
+            {
+              "zh": "满月不常有，特别忙的晚上也不常有；两件少见的事凑在一起，特别好记。脑子里只剩这一格，就“看到”了一个并不存在的联系。"
+            },
+            {
+              "zh": "要判断有没有联系，四格都要看：满月的晚上里忙的比例，和其他晚上里忙的比例，比一比。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "夜晚 Night",
+            "忙 Busy",
+            "清闲 Quiet"
+          ],
+          "rows": [
+            [
+              "满月 Full moon",
+              "Remembered 记住",
+              "Forgotten 忘了"
+            ],
+            [
+              "其他晚上 Other nights",
+              "Forgotten 忘了",
+              "Forgotten 忘了"
+            ]
+          ],
+          "caption": {
+            "zh": "p.23 的表：只有一格被记住。",
+            "en": "What nurses remember (p.23)."
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "咖啡师的记录一步步算（p.22）",
+            "en": "The barista's records step by step (p.22)"
+          },
+          "steps": [
+            {
+              "zh": "咖啡师相信：下雨天顾客给的小费更少。她查了最近 100 个班次（**shifts**）：下雨（Rainy）小费低 15 次、小费好 5 次；不下雨（Dry）小费低 60 次、小费好 20 次。"
+            },
+            {
+              "zh": "核对总数：15 + 5 + 60 + 20 = 100。下雨的班次 15 + 5 = 20 个，不下雨的 60 + 20 = 80 个。"
+            },
+            {
+              "zh": "下雨天小费低的比例：15 / 20 = 75%。"
+            },
+            {
+              "zh": "不下雨小费低的比例：60 / 80 = 75%。"
+            },
+            {
+              "zh": "两个比例一样，按第 8 讲的定义，下雨和小费低不相关。只盯着“下雨＋小费低”那 15 次（最好记的一格），就会以为有联系。"
+            }
+          ],
+          "answer": {
+            "zh": "答案：No（选项 B）。这些记录不支持她的看法。",
+            "en": "Answer: B, No. 75% of rainy shifts and 75% of dry shifts had low tips."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.25）",
+            "en": "Course wording (p.25)"
+          },
+          "items": [
+            {
+              "en": "Illusory Truth Effect: Judging a claim as more likely to be true because you've encountered it before.",
+              "zh": "虚幻真相效应：因为以前碰到过某个说法，就判断它更可能是真的。"
+            },
+            {
+              "en": "Repetition is only evidence if it's independent. Ten posts making a claim that all trace back to the same source are only as reliable as that one source.",
+              "zh": "重复只有在独立时才算证据。十条帖子说同一件事，如果都来自同一个来源，就只和那一个来源一样可靠。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "课件例句：“You've heard so often that we use 10 per cent of our brains that it feels true.”（“人只用了大脑的 10%”你听得太多，所以觉得是真的。）听过很多次不等于有很多证据。独立（**independent**）的意思是：各自查证、互不抄袭。十个账号转同一篇帖子，只算一个来源。"
+        },
+        {
+          "type": "analogy",
+          "zh": "群里十个人转发同一条“明天停水”的消息，看起来像十个证据。可如果大家转的都是同一张截图，就只有一个来源：截图错了，十条全错。",
+          "limit": "如果十个人是各自向物业、自来水公司确认的，那就是独立的，十条确实比一条更有分量。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "错觉相关：只记住了“两件事一起发生”那一格，忘了另外三格。判断有没有联系要比比例（下雨 75%，不下雨也是 75%）。"
+            },
+            {
+              "zh": "15 次“下雨＋小费低”看起来很多，可不下雨时有 60 次小费低。只数次数、不比比例，就会上当。"
+            },
+            {
+              "zh": "虚幻真相效应：熟悉感（听过）不等于证据。只有独立的重复才让说法更可靠。"
+            },
+            {
+              "zh": "错觉相关说的是“两件事有没有联系”；虚幻真相效应说的是“一个说法真不真”。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "咖啡师相信下雨天顾客给的小费更少。她查了最近 100 个班次：下雨，小费低 15、小费好 5；不下雨，小费低 60、小费好 20。这些记录支持她的看法吗？（p.22）",
+            "en": "A barista believes that customers tip less for coffee on rainy days. She checks the records for her last 100 shifts. Rainy: 15 low tips, 5 good tips. Dry: 60 low tips, 20 good tips. Do these records support the barista's belief? (p.22)"
+          },
+          "options": [
+            {
+              "zh": "支持",
+              "en": "Yes"
+            },
+            {
+              "zh": "不支持",
+              "en": "No"
+            },
+            {
+              "zh": "也许",
+              "en": "Maybe"
+            },
+            {
+              "zh": "有人说咖啡了吗？（玩笑选项）",
+              "en": "Did someone say coffee?"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选“No”。下雨的 20 个班次里 15 个小费低（75%），不下雨的 80 个里 60 个小费低（也是 75%）。比例一样，下雨和小费低不相关（第 8 讲 p.10 的定义）。“Yes”只看了“下雨＋小费低”这一格，这正是 p.23 的错觉相关。“Maybe”太含糊：比例完全一样，数据已经回答了问题。“Did someone say coffee?”是玩笑选项。",
+            "en": "No: 15/20 = 75% of rainy shifts and 60/80 = 75% of dry shifts had low tips, so rain makes no difference."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：p.24 四个说法的真相，课件没给。闪电常常反复打中同一个地方，尤其是高楼。实验显示金鱼能记住东西好几个月。Napoleon 身高约 1.7 米，在当时的法国男性里不算矮。埃及吉萨的 Great Pyramid 约建于公元前 2560 年前后，Cleopatra 死于公元前 30 年：她离金字塔约 2,500 年，离今天约 2,050 年。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "下面哪一个说法是真的？（p.24）",
+            "en": "Which one of these claims is true? (p.24)"
+          },
+          "options": [
+            {
+              "zh": "闪电从不两次打中同一个地方",
+              "en": "Lightning never strikes the same place twice"
+            },
+            {
+              "zh": "金鱼的记忆只有几秒",
+              "en": "Goldfish have a memory of only a few seconds"
+            },
+            {
+              "zh": "按当时的标准，Napoleon 特别矮",
+              "en": "Napoleon was unusually short by the standards of the time"
+            },
+            {
+              "zh": "Cleopatra 离我们的时间，比离大金字塔（Great Pyramid）的时间更近",
+              "en": "Cleopatra lived closer in time to us than to the Great Pyramid"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选“Cleopatra lived closer in time to us than to the Great Pyramid”（依据见上面的补充，课件外）。另外三句都是听过很多遍的流行说法，但都是错的。它们“感觉是真的”，正是因为听得多：这就是 p.25 的虚幻真相效应。真的那句反而听起来最离谱，因为你很少听到它。",
+            "en": "The Cleopatra claim is true; the other three feel true only because they are repeated so often."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09-anchoring",
+      "title": {
+        "zh": "锚定：从一个数字出发，调整不够",
+        "en": "Anchoring: starting from a number and adjusting too little"
+      },
+      "slides": "26-27",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "锚定（**anchoring**）：估计一个数字时，先从某个数字（锚，**anchor**）出发，再往上或往下调。问题是调整通常不够，结果被锚拉着走；连毫不相关的锚也起作用。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.27）",
+            "en": "Course wording (p.27)"
+          },
+          "items": [
+            {
+              "en": "Anchoring: Estimating by starting from a number and adjusting away from it.",
+              "zh": "锚定：从一个数字出发、再从它往外调整来做估计。"
+            },
+            {
+              "en": "The adjustment is usually too small.",
+              "zh": "调整通常太小。"
+            },
+            {
+              "en": "Irrelevant anchors work too.",
+              "zh": "不相关的锚也起作用。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "夹克的标价（p.27）",
+            "en": "The jacket's price tag (p.27)"
+          },
+          "steps": [
+            {
+              "zh": "“A jacket marked 'Was $300, now $150' looks cheap, even if nobody was ever willing to pay $300 for it.”（标着“原价 $300，现价 $150”的夹克看起来很便宜，哪怕从来没人愿意花 $300 买它。）"
+            },
+            {
+              "zh": "$300 就是锚：你从 $300 往下调，觉得 $150 是“打了五折”。"
+            },
+            {
+              "zh": "该问的是：这件夹克值不值 $150？和同类夹克比贵不贵？$300 根本不是证据。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "电商大促的“划线价”：先把原价标高，再“打折”，你就觉得赚到了。",
+          "limit": "划线价有时确实是真实的原价。锚定说的是：不管它真不真，它都会拉着你的判断走，所以要自己找别的参照来比。"
+        },
+        {
+          "type": "text",
+          "zh": "p.26 的课堂活动（**Activity**）分四步：① 写下你手机号的最后两位；② 非洲的国家数比这个数大还是小？③ 写下你对非洲国家数的最佳估计；④ 把第 1 题和第 3 题的答案填进 Google Sheet。课件没有给出全班的结果。"
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：非洲一般算 54 个国家。这类实验常见的结果是：先比较的数字大，估计也偏大；先比较的数字小，估计也偏小。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "zh": "课堂活动（p.26）：先写下手机号最后两位，判断非洲国家数比它大还是小，再估计非洲有多少个国家。这个活动想说明什么？为什么？",
+            "en": "Activity (p.26): Students write down the last two digits of their phone number, say whether the number of countries in Africa is higher or lower than that number, and then estimate the number of countries in Africa. What is this activity designed to show, and why?"
+          },
+          "answer": {
+            "zh": "得分点：① 点名 anchoring，写出 p.27 的定义；② 手机号尾数和非洲毫无关系，是不相关的锚（irrelevant anchor）；③ 先比大小，让人从这个数出发，而调整通常太小；④ 预测：尾数大的人估计偏大，说明不相关的锚也起作用。",
+            "en": "It is designed to show anchoring: estimating by starting from a number and adjusting away from it. The last two digits of a phone number have nothing to do with Africa, so they are an irrelevant anchor. But comparing the number of countries with that number makes people start from it, and the adjustment is usually too small. So students with higher digits will tend to give higher estimates, which shows that irrelevant anchors work too."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "锚可以完全不相关（手机号尾数），照样起作用（Irrelevant anchors work too）。"
+            },
+            {
+              "zh": "锚定不是说人不调整，而是调整得不够（The adjustment is usually too small）。"
+            },
+            {
+              "zh": "锚定和框架别混：锚定是“从一个数字出发去估计”；框架是“同样的情况换个说法，判断就变”。夹克的原价是锚；“救活 200 人”和“死 400 人”是框架。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "商店给一件夹克标“原价 $300，现价 $150”，虽然从来没人愿意花 $300 买它。顾客觉得 $150 很划算。这是哪种启发法在起作用？",
+            "en": "A store marks a jacket 'Was $300, now $150', although nobody was ever willing to pay $300 for it. Shoppers think $150 is a bargain. Which heuristic is at work?"
+          },
+          "options": [
+            {
+              "zh": "可得性",
+              "en": "Availability"
+            },
+            {
+              "zh": "锚定",
+              "en": "Anchoring"
+            },
+            {
+              "zh": "代表性",
+              "en": "Representativeness"
+            },
+            {
+              "zh": "朴素实在论",
+              "en": "Naive realism"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选“Anchoring”：这就是 p.27 的例子，$300 是锚，人从它往下调，觉得 $150 便宜。“Availability”是看例子好不好想起；“Representativeness”是看像不像某一类的典型成员；“Naive realism”是以为自己看到的就是世界本来的样子（p.33）。三者都和标价无关。",
+            "en": "Anchoring: the $300 'was' price is the number shoppers start from, and they adjust too little."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10-framing-confirmation",
+      "title": {
+        "zh": "框架效应和确认偏差",
+        "en": "The framing effect and confirmation bias"
+      },
+      "slides": "28-31",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "框架效应（**framing effect**）：同一个情况，换一种说法，人的判断就变了。课上先后问了两道疾病题（p.28、p.29），再在 p.30 公布研究结果。最后 p.31 讲确认偏差（**confirmation bias**），它也放在课件的 Anchoring and Framing 这一部分。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "两道疾病题（p.28、p.29）",
+            "en": "The two disease questions (pp.28-29)"
+          },
+          "steps": [
+            {
+              "zh": "背景：一种疾病预计会让 600 人死亡。要在两个方案（**program**）里选一个。"
+            },
+            {
+              "zh": "p.28 用“救活”来说：A：200 人获救。B：1/3 的机会 600 人全部获救，2/3 的机会一个也救不了。"
+            },
+            {
+              "zh": "p.29 用“死亡”来说：A：400 人死亡。B：1/3 的机会没人死，2/3 的机会 600 人全死。"
+            },
+            {
+              "zh": "对一对：600 人里救活 200 就是死 400，所以两题的 A 是同一个方案；两题的 B 也是同一个方案。"
+            },
+            {
+              "zh": "用第 6 讲 p.23 的期望值（**expected value**：每种结果的概率 × 结果的值，再加起来）算 B：救活的期望 = 1/3 × 600 + 2/3 × 0 = 200 人；死亡的期望 = 1/3 × 0 + 2/3 × 600 = 400 人。A 和 B 的期望一样。"
+            }
+          ],
+          "answer": {
+            "zh": "所以两题本身没有标准答案，选 A 或 B 都说得过去。前后不一致的是：两题选得不一样（同一个方案，换个说法就改选）。",
+            "en": "Neither choice is wrong in itself; what is inconsistent is choosing differently in the two descriptions."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.30）",
+            "en": "Course wording (p.30)"
+          },
+          "items": [
+            {
+              "en": "Framing Effect: Judging the same situations differently because of how they're described.",
+              "zh": "框架效应：因为描述方式不同，对同样的情况做出不同判断。"
+            },
+            {
+              "en": "The two rows describe the same programs.",
+              "zh": "两行描述的是同样的方案。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "描述方式 Description",
+            "确定方案 Certain program",
+            "冒险方案 Risky program"
+          ],
+          "rows": [
+            [
+              "说“救活” People saved",
+              "200 saved: 72% chose it",
+              "1/3 chance all 600 saved, 2/3 chance none: 28%"
+            ],
+            [
+              "说“死亡” People dying",
+              "400 die: 22% chose it",
+              "1/3 chance nobody dies, 2/3 chance all 600 die: 78%"
+            ]
+          ],
+          "caption": {
+            "zh": "p.30 的结果：说“救活”时 72% 的人选确定方案；说“死亡”时只有 22% 选确定方案，78% 选冒险方案。每一行加起来都是 100%。",
+            "en": "Framing effects (p.30)."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "同一场考试，老师说“及格率 90%”，你觉得稳了；说“挂科率 10%”，你开始紧张。内容一样，感觉不一样。",
+          "limit": "这个类比只说明“说法影响感觉”。疾病题更进一步：说法还改变了人愿不愿意冒险，说“救活”时多数人求稳，说“死亡”时多数人愿意赌。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.31）",
+            "en": "Course wording (p.31)"
+          },
+          "items": [
+            {
+              "en": "Confirmation Bias: Looking for, interpreting, and remembering evidence in ways that favour what you already believe.",
+              "zh": "确认偏差：用偏向自己已有信念的方式去寻找、解读和记住证据。"
+            },
+            {
+              "en": "Solution: Look for evidence that could show you're wrong and surround yourself with people who disagree with you.",
+              "zh": "解决办法：去找可能证明你错的证据，并让身边有不同意你的人。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "确认偏差的三个动词要写全：looking for（找证据时只找支持的）、interpreting（同一条证据往对自己有利的方向读）、remembering（只记得支持自己的）。p.6 的卡片题也可以这样看（本站的联系）：翻 4 是在找“支持”规则的卡；该翻的 7 才可能证明规则错了，这正是课件的解决办法：去找可能证明你错的证据。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "同一个方案（救活 200 就是死 400）在两种说法下得到 72% 和 22% 的支持：变的只有说法，这就是框架效应。"
+            },
+            {
+              "zh": "框架效应不是说“选冒险方案就错”：两个方案期望一样，选哪个都行；错在说法一变，选择就跟着变。"
+            },
+            {
+              "zh": "数字别记混：说“救活”时确定方案 72%、冒险方案 28%；说“死亡”时确定方案 22%、冒险方案 78%。"
+            },
+            {
+              "zh": "确认偏差不只是“只找支持的证据”，还包括解读和记忆（looking for, interpreting, and remembering）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "根据 p.28 的课堂调查改编（原题问“你会选哪个方案”，你自己的选择没有对错）。一种疾病预计会让 600 人死亡，两个方案用“救活多少人”来描述。按 p.30 报告的研究结果，多数人选了哪个方案？",
+            "en": "Adapted from the class survey on p.28 (the slide asks which program you would choose, and your own choice has no right answer). A disease is expected to kill 600 people, and the two programs are described in terms of people saved. In the study reported on p.30, which program did most people choose?"
+          },
+          "options": [
+            {
+              "zh": "200 人获救",
+              "en": "200 people are saved"
+            },
+            {
+              "zh": "1/3 的机会 600 人全部获救，2/3 的机会一个也救不了",
+              "en": "A 1/3 chance that all 600 are saved, and a 2/3 chance that none are"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选“200 people are saved”：p.30 的表里，用“救活”来描述时，72% 选这个确定方案，28% 选冒险方案。两个方案期望救活的人数一样（冒险方案 1/3 × 600 + 2/3 × 0 = 200），所以原题选哪个都不算错；这里问的是研究结果，不是你的偏好。用“救活”的说法时，多数人求稳。",
+            "en": "In the study on p.30, 72% chose the certain program ('200 people are saved') when the programs were described in terms of people saved; both programs have the same expected value of 200 saved."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "根据 p.29 的课堂调查改编（同一种疾病，这次用“死多少人”来描述；原题问“你会选哪个方案”，你自己的选择没有对错）。下面哪个方案和 p.28 的“200 people are saved”是同一个方案？",
+            "en": "Adapted from the class survey on p.29 (the same disease, now described in terms of people dying; the slide asks which program you would choose, and your own choice has no right answer). Which program here is the same program as '200 people are saved' on p.28?"
+          },
+          "options": [
+            {
+              "zh": "400 人死亡",
+              "en": "400 people die"
+            },
+            {
+              "zh": "1/3 的机会没人死，2/3 的机会 600 人全死",
+              "en": "A 1/3 chance that nobody dies, and a 2/3 chance that all 600 die"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选“400 people die”：600 人里救活 200，就是死 400，所以它和“200 people are saved”是同一个方案（p.30：The two rows describe the same programs）。冒险方案也一样：“1/3 chance nobody dies”就是“1/3 chance all 600 saved”。另一个选项（1/3 的机会没人死……）是冒险方案：它和 p.28 的冒险方案相同，不是“200 people are saved”。可是 p.30 显示：用“死亡”的说法时，只有 22% 选“400 people die”，78% 选冒险方案；用“救活”的说法时，同一个确定方案有 72% 选。方案没变，只是说法变了，多数人的选择就翻了过来：这就是框架效应。你如果在 p.28 选确定方案、在 p.29 选冒险方案，就和多数人一样被框架带偏了。",
+            "en": "'400 people die' is the same program as '200 people are saved' (600 - 200 = 400), yet only 22% chose it in this description, against 72% in the people-saved description: the framing effect."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11-bias-blind-spot",
+      "title": {
+        "zh": "偏差盲点：总觉得别人更有偏差",
+        "en": "The bias blind spot: seeing bias in others more readily"
+      },
+      "slides": "32-36",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "最后一部分讲偏差盲点（**bias blind spot**）：知道了这些偏差，不等于你就不受影响。p.32 先问全班：和班上一般的同学比，你有多容易受今天这些偏差影响？先想好你的答案，再看 p.34 的研究结果。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.33）",
+            "en": "Course wording (p.33)"
+          },
+          "items": [
+            {
+              "en": "Naive Realism: The assumption that you see the world as it really is such that people who see it differently must be uninformed, unreasonable, or biased against the truth.",
+              "zh": "朴素实在论：以为自己看到的就是世界本来的样子，所以看法不同的人一定是不了解情况、不讲道理，或者对真相有偏见。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开看：朴素实在论（**naive realism**）是一个假设（**assumption**）：我看到的就是真相。于是看法不同的人只剩三种可能：不了解情况（**uninformed**）、不讲道理（**unreasonable**）、对真相有偏见（**biased against the truth**）。这样一来，偏差永远在别人那边。"
+        },
+        {
+          "type": "analogy",
+          "zh": "和室友争空调温度：你觉得 26 度“明明就是正常温度”，室友要 22 度就是“太娇气、不讲理”。你把自己的感受当成了事实，这就是朴素实在论。",
+          "limit": "有时对方确实不讲理。朴素实在论的问题是：还没听对方的理由，就先认定只有自己看到的是真相。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.34）",
+            "en": "Course wording (p.34)"
+          },
+          "items": [
+            {
+              "en": "Bias Blind Spot: The tendency to see biases in other people more readily than in yourself.",
+              "zh": "偏差盲点：更容易在别人身上、而不是在自己身上看到偏差的倾向。"
+            },
+            {
+              "en": "Few people would claim to be free of bias. Students rated themselves less prone to eight biases than the average American: 5.31 against 6.75 on a 9-point scale.",
+              "zh": "很少有人会说自己完全没有偏差。学生们评自己受八种偏差影响的程度低于普通美国人：9 分制上 5.31 对 6.75。"
+            },
+            {
+              "en": "You can't see your own biases. You're only aware of the results of your judgments, which seem like the indisputable facts.",
+              "zh": "你看不见自己的偏差。你只意识到自己判断的结果，而这些结果看起来就像无可争辩的事实。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "数字要背准：比较的是学生评自己和学生评普通美国人（**the average American**）；八种偏差（**eight biases**）；9 分制（**9-point scale**）；自己 5.31，普通美国人 6.75，自己低了 1.44 分。注意：学生没有说自己完全没偏差（Few people would claim to be free of bias），只是觉得自己比别人少。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "参与者做了什么 What participants did",
+            "他们怎么说自己 What they said about themselves"
+          ],
+          "rows": [
+            [
+              "87% rated themselves above average on good traits",
+              "After reading about this bias, only 24% of them said that their ratings might be biased"
+            ],
+            [
+              "Those told that they'd done well on a test rated it as more valid for what it was testing",
+              "The high or low score of their partner had affected their partner's judgment more than their own"
+            ]
+          ],
+          "caption": {
+            "zh": "p.35 表格上方一句：Just knowing about these biases isn't sufficient（光知道这些偏差还不够）。",
+            "en": "Knowledge and bias (p.35)."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "表的意思。第一行：87% 的人把自己在好品质上评为高于平均（**above average**）；读了关于这种偏差的介绍后，其中只有 24% 说自己的评分可能有偏差。第二行：被告知考得好的人，认为那次测试更能有效地测出它要测的东西（**more valid**）；他们还说，伙伴的高分或低分对伙伴判断的影响，比自己的分数对自己判断的影响更大。两行都在说：承认偏差存在，却觉得那是别人的事。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.36）",
+            "en": "Course wording (p.36)"
+          },
+          "items": [
+            {
+              "en": "Slow down and use System B for important judgments.",
+              "zh": "放慢速度，重要的判断用系统 B。"
+            },
+            {
+              "en": "Charity. Assume that people on the other side are as honest (and no more) as you. Consider their arguments fairly.",
+              "zh": "宽容原则：假设对方和你一样诚实（不多也不少），公平地考虑他们的论证。"
+            },
+            {
+              "en": "\"You're just biased\" isn't a criticism. Even if it's true, it doesn't show why an argument is unsound or rationally unpersuasive.",
+              "zh": "“你就是有偏见”不算批评。就算这是真的，它也没说明一个论证为什么不可靠（unsound）或在理性上没有说服力。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "第三条最容易考。宽容原则（**charity**）第 4 讲 p.6 学过：重构时选对方最好的那种论证。批评一个论证，要指出论证本身的问题：有前提是假的，或者逻辑不行（既不 valid，也不 forceful）。“你有偏见”是在说人，不是在说论证。理性上有说服力（**rationally persuasive**）在第 11 讲 p.20 有定义：对一个人来说，论证在理性上有说服力，当且仅当他有理由相信它的前提，也有理由相信它的逻辑是有效的。下一节专门讲偏差和谬误的区别。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "偏差盲点不是“自称没有偏差”：很少有人这么说；而是觉得自己比别人少（5.31 对 6.75）。"
+            },
+            {
+              "zh": "5.31 是学生评自己，6.75 是学生评普通美国人（average American），不是评同班同学。9 分制、八种偏差。"
+            },
+            {
+              "zh": "朴素实在论是一种假设（assumption），偏差盲点是一种倾向（tendency），两个定义别混。"
+            },
+            {
+              "zh": "光知道偏差还不够（p.35）：读完偏差的介绍，只有 24% 承认自己的评分可能有偏差。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "根据 p.32 的课堂调查改编（原题问你对自己的评价）。想想第 10 讲讲过的偏差：和班上一般的同学比，你有多容易受它们影响？按本讲的内容，哪个回答最站得住？",
+            "en": "Adapted from the class survey on p.32 (the slide asks for your own rating). Think about the biases covered in Lecture 10. Compared with the average student in this class, how prone are you to them? Which answer does the lecture best support?"
+          },
+          "options": [
+            {
+              "zh": "少得多",
+              "en": "Much less prone"
+            },
+            {
+              "zh": "少一些",
+              "en": "Somewhat less prone"
+            },
+            {
+              "zh": "差不多",
+              "en": "About as prone"
+            },
+            {
+              "zh": "更容易受影响",
+              "en": "More prone"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "这是一个判断，课件没给答案；按本讲的内容，最站得住的是“About as prone”。理由：你看不见自己的偏差（p.34），训练也不能完全治好偏差（p.8：专业统计学家凭直觉判断时也犯），所以你没有特别的证据说自己比一般同学少受影响。“Much less prone”和“Somewhat less prone”正是偏差盲点（p.34）的典型回答：研究里学生评自己 5.31、评普通美国人 6.75；可班上不可能人人都比一般同学少。“More prone”也没有证据。注意 p.37 的 You're probably more prone to these than you think 是和“你以为的”比，不是和同学比：它说的是别把自己评低，不是该选“More prone”。",
+            "en": "A judgement call: with no special evidence about yourself, 'About as prone' is the answer the lecture best supports. Rating yourself less prone is the bias blind spot itself (p.34), and p.37 compares you with what you think, not with your classmates."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s12-summary-bias-vs-fallacy",
+      "title": {
+        "zh": "总结：全讲一张表，偏差和谬误的区别",
+        "en": "Summary: the lecture in one table, and biases vs fallacies"
+      },
+      "slides": "37",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.37 的总结只有四句，背下来就是简答题的骨架。接着用一张表把全讲的现象过一遍，再分清偏差（**cognitive bias**）和谬误（**fallacy**），最后做两组分类练习。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.37）",
+            "en": "Course wording (p.37)"
+          },
+          "items": [
+            {
+              "en": "A heuristic replaces a hard judgment with an easier one.",
+              "zh": "启发法用一个更容易的判断代替难的判断。"
+            },
+            {
+              "en": "A cognitive bias is a systematic error arising from a heuristic.",
+              "zh": "认知偏差是由启发法产生的系统性错误。"
+            },
+            {
+              "en": "We saw several important heuristics: Representativeness, Availability, Anchoring & Framing.",
+              "zh": "我们学了几种重要的启发法：代表性、可得性、锚定和框架。"
+            },
+            {
+              "en": "You're probably more prone to these than you think.",
+              "zh": "你受这些偏差影响的程度，很可能比你以为的更大。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "现象 Phenomenon",
+            "课件定义 Definition",
+            "一句话例子 Example",
+            "怎么认出来 How to spot it"
+          ],
+          "rows": [
+            [
+              "Representativeness heuristic 代表性启发法",
+              "Judging how probable it is that something belongs to a group by how much it resembles a typical member of the group. (p.10)",
+              "Noah 爱读诗，就猜他是诗人，忘了护士多得多",
+              "“像不像”代替了“有多可能”，忽略基础比率"
+            ],
+            [
+              "Conjunction fallacy 合取谬误",
+              "Judging that two things together are more probable than one of them alone. (p.12)",
+              "约 85% 的人觉得 Linda“是柜员并且是女权主义者”比“是柜员”更可能",
+              "多加了一个细节，反而觉得更可能"
+            ],
+            [
+              "Sample size 样本量",
+              "Small samples vary more. Extremes often come from small samples. Representativeness ignores size. (p.14)",
+              "4 条评论的 5.0 星 vs 900 条评论的 4.6 星",
+              "极端结果来自数量很少的样本"
+            ],
+            [
+              "Gambler's fallacy 赌徒谬误",
+              "Thinking that an outcome of a random process has become more likely because it hasn't happened for a while. (p.16)",
+              "连续 5 次正面，所以反面要来了",
+              "随机、独立的事件，却说“该轮到它了”"
+            ],
+            [
+              "Regression toward the mean 均值回归",
+              "Extreme scores tend to move towards the average next time because part of any extreme score is luck. (p.18)",
+              "最差的 50 人补习后涨 12 分，最好的 50 人没补习跌 9 分",
+              "按极端分数挑出一组人，下次的变化被当成措施的效果"
+            ],
+            [
+              "Availability heuristic 可得性启发法",
+              "Judging how common or probable something is by how easily examples of it come to mind. (p.20)",
+              "群里三条盗窃帖，就觉得盗窃在增加",
+              "新闻、生动、最近、好搜，让例子好想起"
+            ],
+            [
+              "Illusory correlation 错觉相关",
+              "Believing that two things go together more often than they do, because they're linked in your mind. (p.23)",
+              "满月夜更忙；下雨天小费少（其实 75% 对 75%）",
+              "只记住“两件事一起发生”那一格，不比比例"
+            ],
+            [
+              "Illusory truth effect 虚幻真相效应",
+              "Judging a claim as more likely to be true because you've encountered it before. (p.25)",
+              "“人只用了大脑的 10%”听多了就觉得是真的",
+              "理由只是“听过很多次”，而且来源不独立"
+            ],
+            [
+              "Anchoring 锚定",
+              "Estimating by starting from a number and adjusting away from it. (p.27)",
+              "“Was $300, now $150”的夹克",
+              "估计被一个先出现的数字拉着走，连无关的数字也行"
+            ],
+            [
+              "Framing effect 框架效应",
+              "Judging the same situations differently because of how they're described. (p.30)",
+              "“200 人获救”72% 选，同一方案说成“400 人死亡”只有 22% 选",
+              "内容相同，只是说法不同，判断却变了"
+            ],
+            [
+              "Confirmation bias 确认偏差",
+              "Looking for, interpreting, and remembering evidence in ways that favour what you already believe. (p.31)",
+              "认定某种饮食法有效，就只看成功故事（本站的例子）",
+              "只找、只往有利方向读、只记支持自己的证据"
+            ],
+            [
+              "Naive realism 朴素实在论",
+              "The assumption that you see the world as it really is such that people who see it differently must be uninformed, unreasonable, or biased against the truth. (p.33)",
+              "“跟我想法不同的人，不是不懂就是有偏见”（本站的例子）",
+              "把不同意见一律归为对方无知、不讲理或有偏见"
+            ],
+            [
+              "Bias blind spot 偏差盲点",
+              "The tendency to see biases in other people more readily than in yourself. (p.34)",
+              "学生评自己 5.31，评普通美国人 6.75（9 分制）",
+              "承认别人有偏差，觉得自己没那么多"
+            ]
+          ],
+          "caption": {
+            "zh": "全讲所有现象。定义是课件原话，括号里是页码；标“本站的例子”的是我们加的，其余例子来自课件。",
+            "en": "Every phenomenon in Lecture 10."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "偏差和谬误最容易混。看错在哪里：认知偏差（**cognitive bias**）错在人的判断，是思考者用启发法走捷径时犯的系统性错误（第 10 讲 p.8）。谬误（**fallacy**）错在论证：前提和结论之间的联系不恰当，前提撑不起结论（第 9 讲 p.5）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "比较 Compare",
+            "认知偏差 Cognitive bias",
+            "谬误 Fallacy"
+          ],
+          "rows": [
+            [
+              "课件定义 Definition",
+              "A systematic error in judgment resulting from a heuristic. (Lecture 10, p.8)",
+              "An argument with an \"inappropriate connection\" between its premises and conclusion such that the premises fail to justify the conclusion. (Lecture 9, p.5)"
+            ],
+            [
+              "错在哪里 Where the error is",
+              "思考者（the thinker）的判断",
+              "论证（the argument）：前提和结论之间的联系"
+            ],
+            [
+              "怎么指出来 How to point it out",
+              "说明判断被哪个启发法带偏了，比如“好想起”被当成了“常见”",
+              "说明论证无效、没有归纳力度，或依赖一个假的一般前提（第 9 讲 p.6）"
+            ],
+            [
+              "课件的例子 Example",
+              "看到三条盗窃帖，就觉得盗窃在增加（可得性，p.20）",
+              "\"If Talia unfollowed me, she'd have stopped liking my posts. She has stopped liking them. So she unfollowed me.\"（第 9 讲 p.5）"
+            ]
+          ],
+          "caption": {
+            "zh": "偏差在人，谬误在论证。",
+            "en": "Cognitive bias vs fallacy."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "两个容易糊涂的地方。① 名字：合取谬误、赌徒谬误虽然叫 fallacy，但第 10 讲的定义是 Judging that... / Thinking that...，说的是判断的错，在本讲属于代表性这一部分。同样的错写成论证（“连续 5 次正面，所以反面一定要来了”），这个论证也是坏论证：它靠的隐含前提“运气会自我纠正”是假的（p.16：Chance doesn't correct itself）。第 9 讲 p.12 的基础比率谬误也一样：第 9 讲把它放在形式谬误（**formal fallacy**）部分讲，第 10 讲 p.10 说代表性会让人犯它。② 批评：p.36 说“You're just biased”不算批评，评价论证要看论证本身。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "zh": "区分认知偏差和谬误，并各举一个例子。",
+            "en": "Distinguish a cognitive bias from a fallacy, and give an example of each."
+          },
+          "answer": {
+            "zh": "得分点：① 偏差的定义（第 10 讲 p.8 原话），点明“错在人的判断”；② 谬误的定义（第 9 讲 p.5 原话），点明“错在论证”；③ 各举一例，最好用课件的例子；④ 加分：p.36“You're just biased”不算批评，评价论证要看前提和推理。",
+            "en": "A cognitive bias is a systematic error in judgment resulting from a heuristic, so the error is in the thinker. For example, judging that break-ins are on the rise because you have seen three posts about them comes from the availability heuristic. A fallacy is an argument with an inappropriate connection between its premises and conclusion, so the premises fail to justify the conclusion; the error is in the argument. For example, 'If Talia unfollowed me, she'd have stopped liking my posts. She has stopped liking them. So she unfollowed me' affirms the consequent. So to criticize an argument, we must show what is wrong with the argument; saying 'You're just biased' isn't a criticism."
+          }
+        },
+        {
+          "type": "widget",
+          "name": "concept-sorter",
+          "config": {
+            "title": {
+              "zh": "分类练习一：代表性这一家",
+              "en": "Sorting drill 1: the representativeness family"
+            },
+            "prompt": {
+              "zh": "每个情景主要是哪一种错？（情景是本站编的）",
+              "en": "Which error does each scenario mainly show? (Our scenarios.)"
+            },
+            "categories": [
+              {
+                "id": "base-rate",
+                "label": {
+                  "zh": "忽略基础比率（p.10）",
+                  "en": "Ignoring the base rate (p.10)"
+                }
+              },
+              {
+                "id": "conjunction-fallacy",
+                "label": {
+                  "zh": "合取谬误（p.12）",
+                  "en": "Conjunction fallacy (p.12)"
+                }
+              },
+              {
+                "id": "sample-size",
+                "label": {
+                  "zh": "忽略样本量（p.14）",
+                  "en": "Ignoring sample size (p.14)"
+                }
+              },
+              {
+                "id": "gamblers-fallacy",
+                "label": {
+                  "zh": "赌徒谬误（p.16）",
+                  "en": "Gambler's fallacy (p.16)"
+                }
+              },
+              {
+                "id": "regression-toward-the-mean",
+                "label": {
+                  "zh": "均值回归（p.18）",
+                  "en": "Regression toward the mean (p.18)"
+                }
+              }
+            ],
+            "items": [
+              {
+                "text": {
+                  "zh": "Mei 害羞、爱看书，大家就猜她是图书管理员而不是销售员，虽然销售员比图书管理员多得多。",
+                  "en": "Mei is shy and loves books, so people guess that she is a librarian rather than a salesperson, although salespeople far outnumber librarians."
+                },
+                "answer": "base-rate",
+                "why": {
+                  "zh": "“像图书管理员”代替了“有多可能”，忽略了这一类本来有多少人（基础比率），和 p.10 的 Noah 一样。",
+                  "en": "Resemblance replaces probability and ignores how many salespeople there are."
+                }
+              },
+              {
+                "text": {
+                  "zh": "轮盘连续 6 次开红，玩家押黑，因为“该轮到黑了”。",
+                  "en": "After a roulette wheel lands on red six times in a row, a player bets on black because black is 'due'."
+                },
+                "answer": "gamblers-fallacy",
+                "why": {
+                  "zh": "每次转轮盘互相独立，黑色并没有因为很久没出现而变得更可能（p.16）。",
+                  "en": "Each spin is independent; black hasn't become more likely."
+                }
+              },
+              {
+                "text": {
+                  "zh": "人们觉得“Wei 是护士并且练瑜伽”比“Wei 是护士”更可能。",
+                  "en": "People judge 'Wei is a nurse who does yoga' more probable than 'Wei is a nurse'."
+                },
+                "answer": "conjunction-fallacy",
+                "why": {
+                  "zh": "两件事同时成立的可能性，不会比其中一件单独成立更大（p.12）。",
+                  "en": "Two things together can't be more probable than one of them alone."
+                }
+              },
+              {
+                "text": {
+                  "zh": "一家面馆 3 条评论 5.0 星，被认为比 2,000 条评论 4.6 星的那家更好。",
+                  "en": "A noodle shop with 5.0 stars from three reviews is judged better than one with 4.6 stars from 2,000 reviews."
+                },
+                "answer": "sample-size",
+                "why": {
+                  "zh": "3 条评论的平均分很不稳：小样本波动大（p.14 的咖啡店例子）。",
+                  "en": "An average of three reviews varies far more than an average of 2,000."
+                }
+              },
+              {
+                "text": {
+                  "zh": "一位球员打出生涯最佳赛季，上了杂志封面；下个赛季表现变差，球迷怪“封面诅咒”。",
+                  "en": "A player has his best season ever and is put on a magazine cover; next season he plays worse, and fans blame a 'cover curse'."
+                },
+                "answer": "regression-toward-the-mean",
+                "why": {
+                  "zh": "最佳赛季里有一部分是运气，下个赛季自然往平均靠，不需要“诅咒”来解释（p.18）。",
+                  "en": "Part of an extreme season is luck, so the next one tends to move toward the average."
+                }
+              },
+              {
+                "text": {
+                  "zh": "全省癌症发病率最高的镇是最小的镇之一，居民怪当地的水。",
+                  "en": "The town with the highest cancer rate in the province is one of the smallest, and residents blame the local water."
+                },
+                "answer": "sample-size",
+                "why": {
+                  "zh": "极端值常来自小样本：小镇人少，比率容易特别高，也容易特别低（p.14）。先看看发病率最低的是不是也是小镇。",
+                  "en": "Extremes often come from small samples; check whether the lowest rates are also in small towns."
+                }
+              },
+              {
+                "text": {
+                  "zh": "经理在员工特别出色的一周后表扬了他；下一周表现变差，经理就认为表扬会让人变懒。",
+                  "en": "A manager praises an employee after an unusually great week; the next week is worse, so she decides that praise makes people lazy."
+                },
+                "answer": "regression-toward-the-mean",
+                "why": {
+                  "zh": "特别好的一周里有运气，下一周本来就容易往平均回落，不能算成表扬的效果（p.18）。",
+                  "en": "An unusually good week is partly luck; the drop would be expected without the praise."
+                }
+              },
+              {
+                "text": {
+                  "zh": "一对夫妻已经有四个女儿，觉得第五个孩子“该轮到”男孩了。",
+                  "en": "A couple with four daughters expects their fifth child to be a boy because 'it's our turn'."
+                },
+                "answer": "gamblers-fallacy",
+                "why": {
+                  "zh": "前面生了几个女孩，不会让这一胎是男孩的机会变大；以为“该轮到了”，就是赌徒谬误（p.16）。",
+                  "en": "Earlier births don't make a boy more likely this time."
+                }
+              },
+              {
+                "text": {
+                  "zh": "“CEO 会辞职并且移居国外”这个详细的预测，被认为比“CEO 会辞职”更可能。",
+                  "en": "A detailed forecast, 'The CEO will resign and move abroad', is judged more likely than 'The CEO will resign'."
+                },
+                "answer": "conjunction-fallacy",
+                "why": {
+                  "zh": "加了一个细节（移居国外），概率只会更低（p.12）。",
+                  "en": "Added details lower probability."
+                }
+              },
+              {
+                "text": {
+                  "zh": "听说 Leo 爱整洁、喜欢数字，大家就猜他是会计而不是零售店员，虽然零售店员多得多。",
+                  "en": "Told that Leo is tidy and loves numbers, people guess 'accountant' rather than 'retail worker', though retail workers are far more numerous."
+                },
+                "answer": "base-rate",
+                "why": {
+                  "zh": "只看像不像会计，忽略了零售店员的人数多得多（基础比率）。",
+                  "en": "It ignores the base rate: far more people work in retail."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "widget",
+          "name": "concept-sorter",
+          "config": {
+            "title": {
+              "zh": "分类练习二：可得性、锚定、框架和确认偏差",
+              "en": "Sorting drill 2: availability, anchoring, framing and confirmation"
+            },
+            "prompt": {
+              "zh": "每个情景主要是哪一种偏差？（情景是本站编的）",
+              "en": "Which bias does each scenario mainly show? (Our scenarios.)"
+            },
+            "categories": [
+              {
+                "id": "availability-heuristic",
+                "label": {
+                  "zh": "可得性启发法（p.20）",
+                  "en": "Availability heuristic (p.20)"
+                }
+              },
+              {
+                "id": "illusory-correlation",
+                "label": {
+                  "zh": "错觉相关（p.23）",
+                  "en": "Illusory correlation (p.23)"
+                }
+              },
+              {
+                "id": "illusory-truth-effect",
+                "label": {
+                  "zh": "虚幻真相效应（p.25）",
+                  "en": "Illusory truth effect (p.25)"
+                }
+              },
+              {
+                "id": "anchoring",
+                "label": {
+                  "zh": "锚定（p.27）",
+                  "en": "Anchoring (p.27)"
+                }
+              },
+              {
+                "id": "framing",
+                "label": {
+                  "zh": "框架效应（p.30）",
+                  "en": "Framing effect (p.30)"
+                }
+              },
+              {
+                "id": "confirmation-bias",
+                "label": {
+                  "zh": "确认偏差（p.31）",
+                  "en": "Confirmation bias (p.31)"
+                }
+              }
+            ],
+            "items": [
+              {
+                "text": {
+                  "zh": "上周朋友的手机在地铁上被偷，Jun 就觉得地铁偷手机很常见。",
+                  "en": "After a friend's phone was stolen on the subway last week, Jun thinks phone theft on the subway is very common."
+                },
+                "answer": "availability-heuristic",
+                "why": {
+                  "zh": "一个最近、生动的例子很容易想起，就被当成了“常见”（p.20–21）。",
+                  "en": "A recent, vivid example comes to mind easily."
+                }
+              },
+              {
+                "text": {
+                  "zh": "Lin 觉得坐飞机比开车危险，因为她很容易想起新闻里的几次空难。",
+                  "en": "Lin thinks flying is more dangerous than driving because she can easily remember several plane crashes from the news."
+                },
+                "answer": "availability-heuristic",
+                "why": {
+                  "zh": "空难因为罕见才上新闻；车祸死的人多得多，却很少上头条（p.21）。",
+                  "en": "News coverage makes plane crashes easy to recall."
+                }
+              },
+              {
+                "text": {
+                  "zh": "急诊室的员工说每逢 13 号星期五都特别忙，但医院记录显示没有差别。",
+                  "en": "Emergency-room staff say Friday the 13th is always busier, but hospital records show no difference."
+                },
+                "answer": "illusory-correlation",
+                "why": {
+                  "zh": "“13 号星期五＋特别忙”这一格好记，其他三格被忘了，和 p.23 的满月例子一样。",
+                  "en": "Like the full moon example: only the memorable combination stands out."
+                }
+              },
+              {
+                "text": {
+                  "zh": "出租车司机说放爵士乐时乘客给的小费更多，可他的记录本显示：放不放爵士乐，小费好的比例都一样。",
+                  "en": "A taxi driver says passengers tip more when jazz is playing, but his logbook shows the same share of good tips with and without jazz."
+                },
+                "answer": "illusory-correlation",
+                "why": {
+                  "zh": "两种情况的比例一样，就没有相关（第 8 讲 p.10）；他以为两件事常一起出现，和 p.22 的咖啡师一样。",
+                  "en": "The proportions are the same, so there is no correlation, as with the barista."
+                }
+              },
+              {
+                "text": {
+                  "zh": "“掰手指会得关节炎”这句话 Tom 在很多地方都看到过，于是他确信这是真的，虽然从没见过任何证据。",
+                  "en": "After seeing the claim 'cracking your knuckles causes arthritis' in many places, Tom feels sure it is true, though he has never seen any evidence for it."
+                },
+                "answer": "illusory-truth-effect",
+                "why": {
+                  "zh": "理由只是“见过很多次”：熟悉感被当成了证据（p.25）。",
+                  "en": "Familiarity from repetition is taken as evidence."
+                }
+              },
+              {
+                "text": {
+                  "zh": "一条传言被十个账号发出来，可它们都抄自同一条原帖，于是传言开始显得“很有根据”。",
+                  "en": "A rumour is posted by ten accounts that all copied the same original post, and it starts to feel well supported."
+                },
+                "answer": "illusory-truth-effect",
+                "why": {
+                  "zh": "重复只有在独立时才算证据；十条都出自同一个来源，只等于一个来源（p.25）。",
+                  "en": "Repetition that traces back to one source is only as reliable as that source."
+                }
+              },
+              {
+                "text": {
+                  "zh": "一辆二手车标价 $20,000。Ana 出价 $17,000，觉得自己砍价很狠，可同类车一般只卖 $14,000。",
+                  "en": "A used car is listed at $20,000. Ana offers $17,000 and feels she bargained hard, although similar cars sell for $14,000."
+                },
+                "answer": "anchoring",
+                "why": {
+                  "zh": "从 $20,000 出发往下调，调整太小（p.27）。",
+                  "en": "She adjusted down from the $20,000 anchor, but not far enough."
+                }
+              },
+              {
+                "text": {
+                  "zh": "先被问“多伦多人口比 1,000 万多还是少”的学生，估计的人口比先被问“比 100 万多还是少”的学生高。",
+                  "en": "Students first asked whether Toronto has more or fewer than 10 million people give higher estimates of its population than students first asked about 1 million."
+                },
+                "answer": "anchoring",
+                "why": {
+                  "zh": "先出现的数字成了锚，估计被它拉着走，和 p.26 的手机号活动一样。",
+                  "en": "The first number works as an anchor, as in the phone-number activity."
+                }
+              },
+              {
+                "text": {
+                  "zh": "同一块牛肉，标“75% 瘦肉”比标“25% 肥肉”更受欢迎。",
+                  "en": "Shoppers prefer beef labelled '75% lean' to the same beef labelled '25% fat'."
+                },
+                "answer": "framing",
+                "why": {
+                  "zh": "两个标签说的是同一件事，只是说法不同，判断却变了（p.30）。",
+                  "en": "The same beef, described differently."
+                }
+              },
+              {
+                "text": {
+                  "zh": "说手术“存活率 90%”时，病人比听到“死亡率 10%”时更愿意做。",
+                  "en": "Patients are more willing to have an operation described as having a '90% survival rate' than one described as having a '10% death rate'."
+                },
+                "answer": "framing",
+                "why": {
+                  "zh": "存活 90% 就是死亡 10%：同样的情况换个说法（p.30）。",
+                  "en": "A 90% survival rate is a 10% death rate."
+                }
+              },
+              {
+                "text": {
+                  "zh": "认定新饮食法有效的 Priya 只看成功故事，把发现没效果的研究说成“有偏见”。",
+                  "en": "Sure that a new diet works, Priya reads only success stories and dismisses studies that found no effect as 'biased'."
+                },
+                "answer": "confirmation-bias",
+                "why": {
+                  "zh": "只找支持的证据，把相反的证据往对自己有利的方向解读，这是确认偏差（p.31）。",
+                  "en": "She looks for and interprets evidence to favour what she already believes."
+                }
+              },
+              {
+                "text": {
+                  "zh": "侦探一开始就认定是管家干的，之后每条新线索都被他解读成指向管家。",
+                  "en": "A detective decides early that the butler did it, then reads every new clue as pointing to the butler."
+                },
+                "answer": "confirmation-bias",
+                "why": {
+                  "zh": "用偏向已有信念的方式解读证据（interpreting），这是确认偏差（p.31）。",
+                  "en": "Interpreting evidence in ways that favour what you already believe."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "偏差在人（judgment），谬误在论证（argument）。题目问“这个论证错在哪”，答谬误、假前提或无效；问“这个人为什么会这样判断”，答偏差和启发法。"
+            },
+            {
+              "zh": "名字带 fallacy 的（conjunction fallacy、gambler's fallacy）在第 10 讲是判断的错，属于代表性这一部分。"
+            },
+            {
+              "zh": "三类启发法：Representativeness、Availability、Anchoring & Framing（p.37）。偏差盲点不是启发法，是“在别人身上更容易看到偏差”的倾向。"
+            },
+            {
+              "zh": "“You're just biased”不是对论证的批评（p.36）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "有人批评说：“你支持多修自行车道的论证不成立，因为你自己骑车，你就是有偏见。”按第 10 讲，这个批评错在哪里？",
+            "en": "A critic says: 'Your argument for more bike lanes fails, because you ride a bike, so you're just biased.' According to Lecture 10, what is wrong with this criticism?"
+          },
+          "options": [
+            {
+              "zh": "没错：论证者有偏见，论证就不可靠",
+              "en": "Nothing: if the arguer is biased, the argument is unsound"
+            },
+            {
+              "zh": "它说明论证者的前提是假的",
+              "en": "It shows that the arguer's premises are false"
+            },
+            {
+              "zh": "就算论证者有偏见，也没说明论证为什么不可靠或在理性上没有说服力",
+              "en": "Even if the arguer is biased, that doesn't show why the argument is unsound or rationally unpersuasive"
+            },
+            {
+              "zh": "它犯了合取谬误",
+              "en": "It commits the conjunction fallacy"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选第三项，这是 p.36 的意思：“You're just biased” isn't a criticism。就算对方真有偏见，也没说明论证错在哪。第一项正是 p.36 否定的想法。第二项错：说人有偏见，并没有检查任何一个前提。第四项无关：合取谬误是把“两件事同时”判断得更可能。再补一句本站的联系：这种针对说话人的批评，很像第 9 讲 p.14 的攻击论证者（ad hominem）。",
+            "en": "Even if the arguer is biased, that doesn't show what is wrong with the argument (p.36)."
+          }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "zh": "启发法：用容易的判断代替难的判断的经验法则；认知偏差：由启发法造成的系统性判断错误。",
+      "en": "A heuristic is a rule of thumb that replaces a hard judgment with an easier judgment; a cognitive bias is a systematic error in judgment resulting from a heuristic."
+    },
+    {
+      "zh": "系统 A 快、凭直觉、不反思，偏重速度；系统 B 慢、刻意、反思，偏重准确。",
+      "en": "System A makes fast, intuitive, unreflective judgments and favours speed; System B makes slow, deliberate, reflective judgments and favours accuracy."
+    },
+    {
+      "zh": "卡片题：只有“元音＋奇数”能推翻规则，所以翻 E 和 7。",
+      "en": "In the card task, only a vowel with an odd number breaks the rule, so you turn over E and 7."
+    },
+    {
+      "zh": "代表性启发法用“像不像”判断概率，忽略基础比率和样本量。",
+      "en": "The representativeness heuristic judges probability by resemblance to a typical member of a group and ignores base rates and sample size."
+    },
+    {
+      "zh": "合取谬误：觉得两件事同时成立比其中一件单独成立更可能；加细节只会降低概率。",
+      "en": "The conjunction fallacy is judging that two things together are more probable than one of them alone; added details always lower probability."
+    },
+    {
+      "zh": "小样本波动大，极端值多来自小样本。",
+      "en": "Small samples vary more, so extremes often come from small samples."
+    },
+    {
+      "zh": "赌徒谬误：以为很久没出现的随机结果变得更可能；运气不会自我纠正（硬币题 50.3%）。",
+      "en": "The gambler's fallacy is thinking that an outcome of a random process has become more likely because it hasn't happened for a while; chance doesn't correct itself (50.3 per cent in the coin question)."
+    },
+    {
+      "zh": "均值回归：极端分数下次往平均靠，所以补习题的结果不能说明补习起了作用。",
+      "en": "Regression toward the mean: extreme scores tend to move towards the average next time, so the tutoring results don't show that the tutoring did anything."
+    },
+    {
+      "zh": "可得性启发法：用例子好不好想起来判断常见程度；新闻、生动、最近、好搜都不会让事情客观上更常见。",
+      "en": "The availability heuristic judges how common something is by how easily examples come to mind; news coverage, vividness, recency and ease of search don't make the thing objectively more common."
+    },
+    {
+      "zh": "错觉相关：以为两件事一起出现得比实际多（咖啡师 75% 对 75%）；虚幻真相效应：听过就觉得更可能是真的。",
+      "en": "Illusory correlation is believing that two things go together more often than they do (75% against 75% for the barista); the illusory truth effect is judging a claim more likely to be true because you've encountered it before."
+    },
+    {
+      "zh": "锚定：从一个数字出发再调整，调整通常太小，不相关的锚也起作用。",
+      "en": "Anchoring is estimating by starting from a number and adjusting away from it; the adjustment is usually too small, and irrelevant anchors work too."
+    },
+    {
+      "zh": "框架效应：同样的方案，说“救活 200 人”72% 选，说“死 400 人”只有 22% 选。",
+      "en": "The framing effect is judging the same situations differently because of how they're described: 72% chose '200 saved', but only 22% chose '400 die'."
+    },
+    {
+      "zh": "确认偏差：找、解读、记住证据都偏向已有信念。",
+      "en": "Confirmation bias is looking for, interpreting, and remembering evidence in ways that favour what you already believe."
+    },
+    {
+      "zh": "偏差盲点：在别人身上更容易看到偏差；学生评自己 5.31、评普通美国人 6.75（9 分制）。",
+      "en": "The bias blind spot is the tendency to see biases in other people more readily than in yourself: students rated themselves less prone to eight biases than the average American, 5.31 against 6.75 on a 9-point scale."
+    },
+    {
+      "zh": "偏差错在人的判断，谬误错在论证；“你就是有偏见”不算对论证的批评。",
+      "en": "A cognitive bias is an error in the thinker's judgment and a fallacy is a flaw in an argument; 'You're just biased' isn't a criticism of an argument."
+    }
+  ],
+  "examFocus": [
+    {
+      "en": "Define heuristic and cognitive bias in the course's words and explain how they are related.",
+      "zh": "简答题高频：两个定义都背原话，再写一句“偏差来自启发法”。",
+      "sectionId": "s02-heuristics-and-biases"
+    },
+    {
+      "en": "Solve the card task and explain why E and 7 must be turned over.",
+      "zh": "用条件句的定义说明：只有“元音＋奇数”能推翻规则，翻 4 没用。",
+      "sectionId": "s01-two-systems-card-task"
+    },
+    {
+      "en": "Spot the conjunction fallacy (Linda, the die) and explain why a conjunction can't be more probable.",
+      "zh": "关键词 two things together；用韦恩图或“GRGRRR 里藏着 RGRRR”说明。",
+      "sectionId": "s03-representativeness"
+    },
+    {
+      "en": "Explain why extremes come from small samples (the cafes, the schools).",
+      "zh": "看到“最高的都是小的”，先检查最低的那一头。",
+      "sectionId": "s04-sample-size"
+    },
+    {
+      "en": "Compute the coin answer (50.3 per cent) and name the gambler's fallacy.",
+      "zh": "(8 + 500) / 1,010；Chance doesn't correct itself。",
+      "sectionId": "s05-gamblers-fallacy"
+    },
+    {
+      "en": "Explain the tutoring results with regression toward the mean, and reconstruct and evaluate the tutoring argument.",
+      "zh": "高频陷阱：两组都是极端组，答“不能说明补习起了作用”；长答题可以照 s06 的标准形式写。",
+      "sectionId": "s06-regression-toward-the-mean"
+    },
+    {
+      "en": "Identify the availability heuristic and the four factors that make examples easy to recall.",
+      "zh": "news coverage、vividness、recency、ease of search，各配一个课件例子。",
+      "sectionId": "s07-availability"
+    },
+    {
+      "en": "Use proportions to test a claimed correlation (the barista's records) and explain illusory correlation and the illusory truth effect.",
+      "zh": "15/20 = 60/80 = 75%，所以答 No；重复只有独立时才算证据。",
+      "sectionId": "s08-illusory-correlation-truth"
+    },
+    {
+      "en": "Explain anchoring with the phone-number activity or the jacket.",
+      "zh": "不相关的锚也起作用，调整通常太小。",
+      "sectionId": "s09-anchoring"
+    },
+    {
+      "en": "Explain the framing effect with the disease programs and their numbers (72%, 22%, 78%), and define confirmation bias.",
+      "zh": "两行是同样的方案，期望都是救活 200 人；确认偏差三个动词写全。",
+      "sectionId": "s10-framing-confirmation"
+    },
+    {
+      "en": "Define the bias blind spot and naive realism, and report the study numbers exactly (5.31 against 6.75 on a 9-point scale).",
+      "zh": "数字和比较对象（average American）别记错；“你就是有偏见”不算批评。",
+      "sectionId": "s11-bias-blind-spot"
+    },
+    {
+      "en": "Distinguish a cognitive bias (in the thinker) from a fallacy (in the argument).",
+      "zh": "Part B 的 distinguish 题型：两个定义加各一个例子。",
+      "sectionId": "s12-summary-bias-vs-fallacy"
+    }
+  ]
+}

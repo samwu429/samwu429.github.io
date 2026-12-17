@@ -21,7 +21,7 @@ from pathlib import Path
 FOLDERS = {"lesson": "lessons", "questions": "practice", "glossary": "glossary", "review": "review"}
 # Unit kinds the engine names (engine/core/text/unit-labels.js).
 # 引擎能够命名的单元类型（见 engine/core/text/unit-labels.js）。
-UNIT_KINDS = ("lecture", "lab", "module", "chapter", "week", "tutorial", "workshop")
+UNIT_KINDS = ("final", "lecture", "module", "chapter", "week", "guest", "lab", "tutorial", "workshop")
 
 CJK = re.compile(r"[一-鿿]")
 HTML_TAG = re.compile(r"<\s*/?\s*[a-zA-Z][^>]*>")
@@ -763,8 +763,16 @@ def main():
 
     if args.kind == "all":
         course = json.loads((pack / "course.json").read_text(encoding="utf-8"))
-        targets = [(kind, unit["id"]) for unit in course["units"] for kind in ("lesson", "questions", "glossary")]
-        targets += [("review", name) for name in REVIEW_KEYS]
+        # Every unit has a lesson; a unit lists a question bank or glossary only when it has one
+        # (a final review unit, for example, may have no glossary of its own).
+        # 每个单元都有讲义；题库与术语表只有在 course.json 中列出时才校验（例如期末复习单元可以没有自己的术语表）。
+        fields = {"lesson": "lesson", "questions": "practice", "glossary": "glossary"}
+        targets = [(kind, unit["id"]) for unit in course["units"] for kind, field in fields.items()
+                   if kind == "lesson" or unit.get(field)]
+        # Review files: those course.json lists (a pack may have only a cheat sheet); a pack that lists none is checked for all three.
+        # 复习文件：校验 course.json 中列出的那些（课程包可以只有速记）；没有列出任何复习文件的课程包按三个文件全部校验。
+        listed = [Path(path).stem for path in (course.get("review") or {}).values() if isinstance(path, str)]
+        targets += [("review", name) for name in REVIEW_KEYS if name in listed or not listed]
     else:
         targets = [(args.kind, args.unit_id)]
 

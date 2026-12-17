@@ -89,6 +89,31 @@ export function splitUnits(units) {
   }));
 }
 
+// Tips of the home page's guide when course-overview.json is missing; each names the course features it
+// needs (core/data/course-features.js), so a pack without question banks is never told to practise.
+// course-overview.json 缺失时首页指南的提示；每条写明需要的课程功能（见 core/data/course-features.js），
+// 这样没有题库的课程包不会提示去刷题。
+const GUIDE_TIPS = Object.freeze([
+  { needs: [], zh: '先在“学习”里按顺序读讲义：中文把概念讲明白，英文术语跟着记。', en: 'Read the lessons in order: Chinese explains, English terms come along.' },
+  { needs: ['practice'], zh: '每学完一课就去“刷题”，做错的题会自动进“错题本”。', en: 'Practise after each lesson; wrong answers go to the mistake book.' },
+  { needs: ['glossary'], zh: '用“闪卡”和“术语表”记英文术语，因为考试只用英文。', en: 'Use flashcards and the glossary, because the tests are in English.' },
+  { needs: ['cheatsheet', 'toolkit', 'practice'], zh: '考前看“考前速记”和“英文答题工具箱”，再做一次模拟考。', en: 'Before a test: cheat sheet, exam toolkit, then a mock exam.' },
+  { needs: ['cheatsheet'], unless: ['toolkit', 'practice'], zh: '考前把“考前速记”从头到尾过一遍。', en: 'Before the test, go through the cheat sheet from top to bottom.' },
+]);
+
+/**
+ * The default guide for a course with the given features (see courseFeatures): every tip whose needs
+ * the course meets, except a tip whose `unless` features are all present (a fuller tip covers it).
+ * 按课程功能（见 courseFeatures）给出的默认指南：列出课程满足其需要的每条提示；若某条提示的 unless 功能全部具备，
+ * 说明已有更完整的提示，这条就不再显示。
+ */
+export function defaultGuide(features = {}) {
+  const has = (name) => Boolean(features?.[name]);
+  return GUIDE_TIPS
+    .filter((tip) => tip.needs.every(has) && !(tip.unless && tip.unless.every(has)))
+    .map(({ zh, en }) => ({ zh, en }));
+}
+
 /**
  * The unit a newcomer starts with: the lowest-numbered main unit (lecture or module), otherwise the
  * first unit in course order; null when there is none.

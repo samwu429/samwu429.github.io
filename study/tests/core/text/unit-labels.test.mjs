@@ -44,13 +44,28 @@ test('syllabus weeks are named like the other kinds', () => {
   assert.equal(isMainKind('week'), true);
 });
 
+test('final review units and guest lectures are named like the other kinds', () => {
+  assert.deepEqual(unitLabels({ id: 'final02', kind: 'final', number: 2 }), { zh: '期末复习 2', en: 'Final review 2', short: 'Final 2', known: true, numbered: true });
+  assert.deepEqual(unitLabels({ id: 'final09', kind: 'final', number: null }), { zh: '期末复习', en: 'Final review', short: 'FINAL09', known: true, numbered: false });
+  assert.deepEqual(unitLabels({ id: 'guest01', kind: 'guest', number: 1 }), { zh: '客座讲座 1', en: 'Guest lecture 1', short: 'Guest 1', known: true, numbered: true });
+  assert.deepEqual(unitName({ kind: 'guest', number: '2' }), { zh: '客座讲座 2', en: 'Guest lecture 2' });
+  assert.equal(whichUnitsZh('final'), '哪几个期末复习单元');
+  assert.equal(whichUnitsZh('guest'), '哪几次客座讲座');
+  assert.equal(isMainKind('final'), false);
+  assert.equal(isMainKind('guest'), false);
+  assert.deepEqual(kindsText([{ kind: 'lecture' }, { kind: 'final' }, { kind: 'guest' }, { kind: 'lab' }]),
+    { zh: '期末复习、讲课、客座讲座和实验', en: 'final review, lecture, guest lecture and lab' });
+});
+
 test('kinds have plural group titles, a display order and a main flag', () => {
-  assert.deepEqual(KIND_ORDER, ['lecture', 'module', 'chapter', 'week', 'lab', 'tutorial', 'workshop']);
+  assert.deepEqual(KIND_ORDER, ['final', 'lecture', 'module', 'chapter', 'week', 'guest', 'lab', 'tutorial', 'workshop']);
   assert.deepEqual(KIND_ORDER.map(kindGroupTitle), [
+    { zh: '期末复习', en: 'Final review' },
     { zh: '讲课', en: 'Lectures' },
     { zh: '模块', en: 'Modules' },
     { zh: '章节', en: 'Chapters' },
     { zh: '每周主题', en: 'Weeks' },
+    { zh: '客座讲座', en: 'Guest lectures' },
     { zh: '实验', en: 'Labs' },
     { zh: '辅导', en: 'Tutorials' },
     { zh: '工作坊', en: 'Workshops' },
@@ -90,6 +105,16 @@ test('groupByKind follows the display order, keeps the given order and gathers u
   assert.deepEqual(groups[4].units.map((unit) => unit.id), ['extra', 'misc']);
   assert.equal(groups[0].units[0], units[4]);
   assert.deepEqual(groupByKind(undefined), []);
+});
+
+test('groupByKind puts final review first and guest lectures between the main units and labs', () => {
+  const units = [
+    { id: 'lec01', kind: 'lecture', number: 1 },
+    { id: 'lab01', kind: 'lab', number: 1 },
+    { id: 'guest01', kind: 'guest', number: 1 },
+    { id: 'final01', kind: 'final', number: 1 },
+  ];
+  assert.deepEqual(groupByKind(units).map((group) => group.kind), ['final', 'lecture', 'guest', 'lab']);
 });
 
 test('kindsText names the kinds a course uses, or falls back to units', () => {

@@ -1,0 +1,2618 @@
+{
+  "id": "final11",
+  "kind": "final",
+  "number": 11,
+  "title": {
+    "en": "Lecture 11: Truth, Belief, and Knowledge",
+    "zh": "第 11 讲 真理、信念与知识"
+  },
+  "sources": [
+    {
+      "file": "2026C_PHL239_11_Knowledge.pdf",
+      "pages": 44
+    }
+  ],
+  "estimatedMinutes": 40,
+  "oneLiner": {
+    "zh": "同一句话在不同语境里可以表达不同的命题，所以先分清真分歧和表面分歧；按经典定义，知识是得到证成的真信念，但证成的每种结构都有问题（引出怀疑论），Gettier 案例还说明得到证成的真信念不一定是知识。",
+    "en": "One sentence can express different propositions, so tell genuine from apparent disagreement; on the classical account knowledge is justified true belief, but every structure of justification has problems that motivate skepticism, and Gettier cases show that justified true belief isn't always knowledge."
+  },
+  "outcomes": [
+    {
+      "en": "Tell indexical, implicitly relative and implicitly speaker-relative sentences apart, and genuine from apparent disagreement.",
+      "zh": "能分清含索引词的句子、隐含相对句和隐含说话人相对句，并分清真分歧和表面分歧。"
+    },
+    {
+      "en": "Explain why \"true for you\" fails in a genuine disagreement, why \"just your opinion\" and \"only a theory\" are poor replies, and the two strange consequences of moral relativism.",
+      "zh": "能解释为什么真分歧时不能说“对你真、对我不真”，为什么“只是你的看法”“只是个理论”是糟糕的回应，以及道德相对主义的两个怪结论。"
+    },
+    {
+      "en": "Distinguish the four stances towards a proposition, and lacking belief from believing that something is false.",
+      "zh": "能区分对命题的四种立场，以及“缺少信念”和“相信它是假的”。"
+    },
+    {
+      "en": "State the classical tripartite account of knowledge, match each structure of justification to its problem, and use Gettier's first case to show that justified true belief isn't always knowledge.",
+      "zh": "能写出经典三元知识定义，把证成的三种结构和各自的问题配对，并用 Gettier 的第一个案例说明得到证成的真信念不一定是知识。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01-rat-and-map",
+      "title": {
+        "zh": "RAT 和这一讲的地图",
+        "en": "The RAT and a map of the lecture"
+      },
+      "slides": "1-3",
+      "level": "extra",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第 11 讲（12 月 1 日）是这门课的最后一讲。课件里的 RAT（**Readiness Assessment Test**，课前小测）只有一张标题页，没有题目，所以这一讲没有 RAT 原题可练。第 10 讲 p.38 给这一讲布置的读物是 Bowell & Kemp 第 8 章和 Gettier 的论文“Is Justified True Belief Knowledge?”，并说课上照常先做 RAT。本站没有教材，下面只按课件讲。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "页码说明：本单元的 p.N 是幻灯片右下角印的编号（这一讲的 Question 页也印了编号）。PDF 里还有 6 张不带编号的分节标题页，所以 PDF 阅读器里的页数更大（印着 36 的 Final Exam Format 是 PDF 第 42 页）。选择题就用每节末尾的小测验来练：p.29 那道改编自课堂调查，其余是本站按课件定义出的题，都不是老师的原题。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.3）",
+            "en": "Course wording (p.3)"
+          },
+          "items": [
+            {
+              "en": "Today, we'll look at truth, justification, and knowledge.",
+              "zh": "今天讲真、证成和知识。"
+            },
+            {
+              "en": "Then, we'll consider a couple puzzles for knowledge from skepticism and Gettier cases.",
+              "zh": "然后看知识面临的两个难题：一个来自怀疑论，一个来自 Gettier 案例。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "proposition",
+              "zh": "命题",
+              "hint": "一句陈述句在某个场合说出的事实内容（第 2 讲 p.6）；可以真，也可以假。"
+            },
+            {
+              "en": "truth",
+              "zh": "真",
+              "hint": "说“X 是真的”就等于说 X（第 4 讲 p.14）；真不等于信念。"
+            },
+            {
+              "en": "belief",
+              "zh": "信念",
+              "hint": "你认为某个命题是真的（p.11）。"
+            },
+            {
+              "en": "justification",
+              "zh": "证成",
+              "hint": "你有多大资格相信一个命题为真（p.18）。"
+            },
+            {
+              "en": "knowledge",
+              "zh": "知识",
+              "hint": "经典定义：得到证成的真信念（p.17）；Gettier 说这还不够。"
+            },
+            {
+              "en": "skepticism",
+              "zh": "怀疑论",
+              "hint": "认为什么都不能知道，或者能知道的很少（p.23）。"
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "这一讲的五段（p.2 的目录）",
+            "en": "The five parts of the lecture (p.2)"
+          },
+          "items": [
+            {
+              "en": "Truth and Disagreement (p.4-10)",
+              "zh": "真与分歧：索引词、真分歧和表面分歧、不矛盾律、道德相对主义"
+            },
+            {
+              "en": "Belief (p.11-13)",
+              "zh": "信念：对命题的四种立场、缺少信念、信念的特点"
+            },
+            {
+              "en": "Knowledge and Skepticism (p.14-25)",
+              "zh": "知识与怀疑论：三元定义、证成的来源和结构、怀疑论和对它的回应"
+            },
+            {
+              "en": "Gettier Cases (p.26-33)",
+              "zh": "Gettier 案例：得到证成的真信念不一定是知识"
+            },
+            {
+              "en": "Conclusion and Course Review (p.34-38)",
+              "zh": "总结、全课复习和期末安排（每部分怎么答见期末复习 1）"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "这一讲在全课里的位置：p.35 的“全课四个问题”里，第 11 讲属于第三问 Are the reasons true or supported by the evidence?（理由是真的吗，有证据支持吗？）。第 4 讲 p.9 也说过：评价论证时，前提真不真由认识论回答，推理有效不有效由逻辑回答。"
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：认识论（**epistemology**）是哲学里研究知识和证成的分支：我们能知道什么？凭什么相信？这一讲的真、信念、证成和知识都属于它。"
+        }
+      ]
+    },
+    {
+      "id": "s02-indexicals-speaker-relativity",
+      "title": {
+        "zh": "索引词和隐含的说话人相对性",
+        "en": "Indexicals and implicit speaker-relativity"
+      },
+      "slides": "4-5",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "先复习命题（**proposition**）：第 2 讲 p.6 说，命题是一句陈述句在某个场合说出的事实内容。同一句话，换个人、换个时间地点说，可能是不同的命题。第 2 讲的例子：Ali、McEnroe 和 Pelé 都说“I am the greatest sportsman of all time.”，三句不可能都真。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.4）",
+            "en": "Course wording (p.4)"
+          },
+          "items": [
+            {
+              "en": "Recall from Lecture 2 that one sentence can express different propositions depending on the context of utterance if it includes one or more indexicals.",
+              "zh": "回忆第 2 讲：一句话如果含有一个或多个索引词，就会随说话的语境表达不同的命题。"
+            },
+            {
+              "en": "Indexical: A word whose referent (the thing it refers to) depends on the context.",
+              "zh": "索引词：一个词，它指的东西（所指）取决于语境。"
+            },
+            {
+              "en": "Common indexicals include pronouns (\"I\"), demonstratives (\"this\"), and adverbs of time and place (\"now,\" \"here\").",
+              "zh": "常见的索引词：代词（I）、指示代词（this）、时间和地点副词（now、here）。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "微信群里有人发“我现在在图书馆”。“我”是谁、“现在”是几点，要看是谁发的、什么时候发的。Jun 发和 Mia 发，说的是两件不同的事：这就是索引词（**indexical**）在起作用。",
+          "limit": "类比只说明“指谁、什么时候，要看语境”；它不告诉你这句话是真是假。"
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：所指（**referent**）是词指向的那个东西；语境（**context**）是谁说、什么时候说、在哪里说。课件例句“This class sucks.”：this class 指哪门课，要看说话人当时在哪门课上。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.5）",
+            "en": "Course wording (p.5)"
+          },
+          "items": [
+            {
+              "en": "Implicit Speaker-Relativity: A sentence is implicitly speaker-relative when it involves a relation to the person who utters it without saying so.",
+              "zh": "隐含的说话人相对性：一句话涉及和说话人自己的关系，却没有明说出来，就是隐含说话人相对的。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "句子 Sentence",
+            "类型 Kind",
+            "中立事实 Speaker-Neutral Fact",
+            "补了什么（本站说明）"
+          ],
+          "rows": [
+            [
+              "\"I'm at the library.\"",
+              "Indexical",
+              "Jun is at the UTM library at 3 p.m.",
+              "把 I 换成说话人 Jun，补上地点和时间"
+            ],
+            [
+              "\"Toronto is big.\"",
+              "Implicitly relative",
+              "Toronto is big for a Canadian city.",
+              "补上比较类：for a Canadian city"
+            ],
+            [
+              "\"Cilantro tastes like soap.\"",
+              "Implicitly speaker-relative",
+              "Cilantro tastes like soap to me.",
+              "补上和说话人的关系：to me"
+            ]
+          ],
+          "caption": {
+            "zh": "p.5 的表（前三列照抄课件，最后一列是本站说明）。",
+            "en": "The table on p.5; the last column is ours."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "怎么读这张表：中立事实（**speaker-neutral fact**）就是把句子里藏着的东西补出来。“Toronto is big” 是第 3 讲 p.12 讲过的隐含相对句（**implicitly relative**）：缺的是比较类，和谁说无关。“Cilantro tastes like soap” 缺的是“对我来说”（to me），所以是隐含说话人相对的。（本站补一句：严格说，to me 里的 me 还会随说话人变，要写成 to Jun 这样才谁说都一样。）"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "索引词是一个“词”（I、this、now、here）；隐含说话人相对是整句话的性质，句子里可以一个索引词都没有（Cilantro tastes like soap）。"
+            },
+            {
+              "zh": "索引词（indexical：I、this、now、here）≠ 第 2 讲的指示词（**indicator words**：so、because、therefore）。"
+            },
+            {
+              "zh": "“Toronto is big” 是 implicitly relative（相对于比较类），不是 speaker-relative：补上 for a Canadian city 就完整了，和谁说无关。"
+            },
+            {
+              "zh": "判断方法：试着把句子补成 p.5 第三列那样的中立事实。要把 I 换成说话人名字的，是索引词；要补比较类的，是 implicitly relative；要补 to me 的，是 implicitly speaker-relative。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which sentence is implicitly speaker-relative, as Lecture 11 uses the term (p.5)?",
+            "zh": "按第 11 讲 p.5 的说法，哪句话是隐含说话人相对的？"
+          },
+          "options": [
+            {
+              "en": "\"I'm at the library.\"",
+              "zh": "“我在图书馆。”"
+            },
+            {
+              "en": "\"Toronto is big.\"",
+              "zh": "“Toronto 很大。”"
+            },
+            {
+              "en": "\"Cilantro tastes like soap.\"",
+              "zh": "“香菜吃起来像肥皂。”"
+            },
+            {
+              "en": "\"The library closes at 9.\"",
+              "zh": "“图书馆 9 点关门。”"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C（Cilantro tastes like soap）。p.5 的表把它归为 implicitly speaker-relative：句子没写，但意思是“对我来说”像肥皂（to me）。A（I'm at the library）在表里归为 Indexical：和说话人的关系用 I 明说了，不是“没说出来”。B（Toronto is big）是 implicitly relative：缺的是比较类（for a Canadian city），和说话人无关。D（The library closes at 9）是普通的事实说法，p.6 拿它当真分歧的例子，里面没有藏着“对我来说”。",
+            "en": "C: it involves a relation to the speaker (to me) without saying so. A is an indexical sentence (\"I\" states the relation); B is implicitly relative to a comparison class; D is a plain factual claim."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which of these is NOT one of the common kinds of indexicals listed on p.4?",
+            "zh": "下面哪一项不是 p.4 列出的常见索引词？"
+          },
+          "options": [
+            {
+              "en": "Pronouns, such as \"I\"",
+              "zh": "代词，比如 I"
+            },
+            {
+              "en": "Demonstratives, such as \"this\"",
+              "zh": "指示代词，比如 this"
+            },
+            {
+              "en": "Adverbs of time and place, such as \"now\" and \"here\"",
+              "zh": "时间和地点副词，比如 now、here"
+            },
+            {
+              "en": "Proper names, such as \"Jun\"",
+              "zh": "人名这样的专有名字，比如 Jun"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。p.4 列的是代词、指示代词、时间地点副词三类。p.5 的表恰好把 I 换成名字 Jun，得到谁说都一样的中立事实：名字指谁不随说话人变，它是用来消掉索引词的，本身不是索引词。",
+            "en": "D. p.4 lists pronouns, demonstratives, and adverbs of time and place; p.5 replaces \"I\" with the name \"Jun\" to get a speaker-neutral fact."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s03-genuine-apparent-disagreement",
+      "title": {
+        "zh": "真分歧和表面分歧；“对你真、对我不真”；不矛盾律",
+        "en": "Genuine vs apparent disagreement; \"true for you\"; the law of non-contradiction"
+      },
+      "slides": "6-8",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "两个人说的话听起来相反，不一定真在争同一件事。真分歧（**genuine disagreement**）：一个人断言（**assert**）一个命题，另一个人否认（**deny**）的正是同一个命题。表面分歧（**apparent disagreement**）：两人其实在说不同的命题，只是听起来像在吵。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.6）",
+            "en": "Course wording (p.6)"
+          },
+          "items": [
+            {
+              "en": "A genuine disagreement occurs when one person asserts a proposition and another person denies that exact same proposition.",
+              "zh": "真分歧：一个人断言一个命题，另一个人否认的恰好是同一个命题。"
+            },
+            {
+              "en": "If they're actually discussing different propositions, it's an apparent disagreement.",
+              "zh": "如果他们其实在讨论不同的命题，那就是表面分歧。"
+            },
+            {
+              "en": "For instance, \"semantic disagreements\" occur when people are just using words in different ways.",
+              "zh": "比如“语义分歧”：人们只是把词用成了不同的意思。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "两个同学争奶茶：一个说“好喝”，一个说“不好喝”。如果意思是“我觉得好喝 / 我觉得不好喝”，两句可以同时为真，这是表面分歧。如果争的是“这家店 9 点关门 / 10 点关门”，只能有一个对，这是真分歧。",
+          "limit": "有些话题（比如道德）到底算不算口味，本身就是个大争论（p.10），不能靠类比一刀切。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "对话 Exchange",
+            "Genuine?（课件）",
+            "为什么（本站说明）"
+          ],
+          "rows": [
+            [
+              "\"The library closes at 9.\" / \"No, it closes at 10.\"",
+              "Yes",
+              "两人在争同一个命题（这个图书馆几点关门）：一个肯定，一个否认，不可能都对。"
+            ],
+            [
+              "\"Cilantro tastes like soap.\" / \"No, it tastes fresh.\"",
+              "No",
+              "两句都隐含“对我来说”（p.5），是两个不同的命题，可以同时为真。"
+            ]
+          ],
+          "caption": {
+            "zh": "p.6 的表（第三列是本站说明）。",
+            "en": "The table on p.6; the last column is ours."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "语义分歧（**semantic disagreement**）也是表面分歧。本站的例子：一个人说“番茄是水果”（按植物学的说法），另一个说“番茄不是水果，是蔬菜”（按做饭的说法）。把“水果”这个词的意思说清楚，两人可能都对。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.7）",
+            "en": "Course wording (p.7)"
+          },
+          "items": [
+            {
+              "en": "That's fine if it's not genuine disagreement: \"That's true for you\" = \"You believe that\"; \"That's not true for me\" = \"I don't believe that.\"",
+              "zh": "如果不是真分歧，这么说没问题：“对你是真的”＝“你相信这个”；“对我不是真的”＝“我不信这个”。"
+            },
+            {
+              "en": "Not ok if it's genuine disagreement because it violates the law of non-contradiction.",
+              "zh": "如果是真分歧，这么说就不行，因为它违反不矛盾律。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲 “That's true for you, but not for me.”：如果它只是在报告两个人的信念（**belief**）：你信、我不信，没毛病。但如果两人争的是同一个命题，说“对你真、对我假”，就等于说同一个命题又真又假，违反不矛盾律（**law of non-contradiction**）。第 4 讲 p.14 也说过：Truth isn't belief（真不等于信念）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.8）",
+            "en": "Course wording (p.8)"
+          },
+          "items": [
+            {
+              "en": "The Law of Non-Contradiction: A proposition can't be both true and false at the same time in the same sense.",
+              "zh": "不矛盾律：一个命题不能在同一时间、同一意义上既真又假。"
+            },
+            {
+              "en": "This is a foundational principle of reasoning:",
+              "zh": "这是推理的一条基本原则："
+            },
+            {
+              "en": "Denying the law requires it: \"The law is false\" wouldn't require us to reject it.",
+              "zh": "否认它也离不开它：如果这条定律不成立，那么“这条定律是假的”也不会逼我们放弃它。"
+            },
+            {
+              "en": "Meaning requires it: Otherwise words would be meaningless because they wouldn't rule anything out.",
+              "zh": "意义离不开它：否则词语什么也排除不了，就没有意义了。"
+            },
+            {
+              "en": "This reflects reality: Things can't both exist and not exist.",
+              "zh": "它反映现实：东西不能既存在又不存在。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "三条理由的大白话：① 想否认它，你得先靠它：假如一个命题可以又真又假，那“不矛盾律是假的”也可以同时是真的，你就没理由放弃它。② 说“下雨了”，就排除了“没下雨”；什么都不排除，话就等于没说。③ 现实里，一个东西不可能既存在又不存在。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Distinguish a genuine disagreement from an apparent disagreement, giving an example of each. When is it fine to say \"That's true for you, but not for me\"?",
+            "zh": "区分真分歧和表面分歧，各举一个例子。什么时候可以说“对你是真的，对我不是”？"
+          },
+          "answer": {
+            "en": "A genuine disagreement occurs when one person asserts a proposition and another person denies that exact same proposition, as in \"The library closes at 9\" / \"No, it closes at 10\": only one of them can be right. An apparent disagreement occurs when the two people are actually discussing different propositions, as in \"Cilantro tastes like soap\" / \"No, it tastes fresh\": each claim is implicitly speaker-relative (it tastes that way to me), so both can be true. Saying \"That's true for you, but not for me\" is fine when it only means \"You believe that, but I don't.\" It is not ok in a genuine disagreement, because then one proposition would be both true and false, which violates the law of non-contradiction.",
+            "zh": "得分点：① 真分歧的定义：同一个命题，一个断言、一个否认（p.6 原话）；② 表面分歧的定义：其实是不同的命题（语义分歧也算）；③ 两个课件例子，并说出理由（图书馆：只能一个对；香菜：都是“对我来说”，可以都真）；④ “true for you”只在没有真分歧时可以说（＝你信、我不信），真分歧时违反不矛盾律（p.7–8）。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "听起来相反 ≠ 真分歧。先问：两人是在肯定和否认“同一个命题”吗？"
+            },
+            {
+              "zh": "“That's true for you” 不是永远错：没有真分歧时，它只是“你相信这个”的意思（p.7）。"
+            },
+            {
+              "zh": "不矛盾律带两个限定：同一时间、同一意义（at the same time in the same sense）。写定义时别漏掉。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which exchange is a genuine disagreement?",
+            "zh": "哪一组对话是真分歧？"
+          },
+          "options": [
+            {
+              "en": "\"Cilantro tastes like soap.\" / \"No, it tastes fresh.\"",
+              "zh": "“香菜像肥皂味。”/“不，它很清新。”"
+            },
+            {
+              "en": "\"The library closes at 9.\" / \"No, it closes at 10.\"",
+              "zh": "“图书馆 9 点关门。”/“不，10 点关门。”"
+            },
+            {
+              "en": "Jun says \"I'm at the library.\" Mia says \"I'm not at the library.\"",
+              "zh": "Jun 说“我在图书馆”，Mia 说“我不在图书馆”。"
+            },
+            {
+              "en": "\"Toronto is big\" (for a Canadian city) / \"No, Toronto is small\" (for a world city)",
+              "zh": "“Toronto 很大”（在加拿大城市里）/“不，Toronto 很小”（在世界城市里）"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B：两人争的是同一个命题（这个图书馆几点关门），一个断言、一个否认，p.6 判为 Yes。A 是 p.6 判为 No 的例子：两句都隐含“对我来说”。C 里的 I 是索引词：Jun 说的是 Jun 在不在，Mia 说的是 Mia 在不在，两个不同的命题，可以都真。D 的“大”和“小”各自配了不同的比较类，也是不同的命题。",
+            "en": "B: one person denies exactly the proposition the other asserts. A, C and D express different propositions, so they are only apparent disagreements."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "According to p.7, when is it NOT ok to say \"That's true for you, but not for me\"?",
+            "zh": "按 p.7，什么时候不能说“对你是真的，对我不是”？"
+          },
+          "options": [
+            {
+              "en": "When the two people genuinely disagree about the same proposition",
+              "zh": "两人对同一个命题有真分歧时"
+            },
+            {
+              "en": "When it only means \"You believe that, but I don't\"",
+              "zh": "它只是“你信、我不信”的意思时"
+            },
+            {
+              "en": "When the two people are just using a word in different ways",
+              "zh": "两人只是把一个词用成不同意思时"
+            },
+            {
+              "en": "When the claim is about how cilantro tastes to each of them",
+              "zh": "说的是香菜对各自来说是什么味道时"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。p.7：在真分歧里说“对你真、对我不真”，就是让同一个命题又真又假，违反不矛盾律。B 正是 p.7 说“没问题”的情况。C 是语义分歧，属于表面分歧。D 是隐含说话人相对的口味话题，也只是表面分歧。",
+            "en": "A: in a genuine disagreement it violates the law of non-contradiction. B, C and D are not genuine disagreements, so the phrase is fine there."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s04-just-opinion-only-theory",
+      "title": {
+        "zh": "“那只是你的看法”和“那只是个理论”",
+        "en": "\"Just your opinion\" and \"only a theory\""
+      },
+      "slides": "9",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.9 讲两句常见的回嘴（**reply**），老师说要小心：“That's just your opinion.”（那只是你的看法）和 “It's only a theory.”（那只是个理论）。本站的概括：两句都想不碰证据，就把对方的说法打发掉。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.9，改正了拼写）",
+            "en": "Course wording (p.9, spelling fixed)"
+          },
+          "items": [
+            {
+              "en": "\"That's just your opinion.\" An opinion on a factual question is a claim that something is true.",
+              "zh": "“那只是你的看法。”在事实问题上，一个看法就是一个“某事为真”的主张。"
+            },
+            {
+              "en": "Treating it as if it were a taste denies that there's anything to disagree about.",
+              "zh": "把它当成口味来对待，等于否认这里有任何可争的东西。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "你说“这家店周一不开门”，朋友回一句“那只是你的看法”。可开不开门是事实问题（**factual question**），去看一眼就知道，不是“香菜好不好吃”那样的口味（**taste**）。",
+          "limit": "口味问题说“那是你的看法”没毛病；毛病出在把事实问题当成口味。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.9）",
+            "en": "Course wording (p.9)"
+          },
+          "items": [
+            {
+              "en": "\"It's only a theory.\" In everyday English, theory = guess.",
+              "zh": "“那只是个理论。”日常英语里，theory 就是“猜测”。"
+            },
+            {
+              "en": "In science, theories are well-developed claims that have some evidential support.",
+              "zh": "在科学里，理论是发展得很充分、有一定证据支持的说法。"
+            },
+            {
+              "en": "Rejecting the theory requires engaging with the evidence.",
+              "zh": "要否定这个理论，就得正面讨论它的证据。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲 “only a theory”：同一个词 theory 有两个意思。日常说法里是“瞎猜”；科学里是有证据支持（**evidential support**）的成熟说法。“只是个理论”拿日常的意思去贬低科学的意思。想反对一个科学理论，就得去看它的证据。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "事实问题上的 opinion ≠ 口味：它是“某事为真”的主张，可以对也可以错，可以拿证据来争。"
+            },
+            {
+              "zh": "科学里的 theory ≠ guess。考试写：In science, theories are well-developed claims that have some evidential support."
+            },
+            {
+              "zh": "这两句回嘴都没说清对方错在哪里：要反驳，就得给理由、看证据。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "A friend says, \"Evolution is only a theory.\" Following p.9, what is the best reply?",
+            "zh": "朋友说：“进化论只是个理论。”按 p.9，最好的回应是什么？"
+          },
+          "options": [
+            {
+              "en": "Agree, because a theory is just a guess.",
+              "zh": "同意，因为理论只是猜测。"
+            },
+            {
+              "en": "Say \"That's just your opinion\" and move on.",
+              "zh": "说“那只是你的看法”，然后不理他。"
+            },
+            {
+              "en": "Say that evolution is true for you but not for your friend.",
+              "zh": "说进化论对你是真的，对他不是。"
+            },
+            {
+              "en": "Point out that in science a theory is a well-developed claim with some evidential support, so rejecting it requires engaging with the evidence.",
+              "zh": "指出在科学里，理论是有一定证据支持的成熟说法，要否定它就得讨论证据。"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D，就是 p.9 讲 theory 的三句话（进化论这个例子是本站的）。A 用的是日常意思（theory = guess），正是 p.9 提醒要小心的说法。B 是 p.9 提醒要小心的另一句回嘴：把事实问题当成口味。C（说进化论对你真、对他不真）：进化论是不是真的是事实问题，两人如果在争它就是真分歧，这时说“对你真、对我不真”违反不矛盾律（p.7）。",
+            "en": "D restates p.9. A uses the everyday sense of \"theory\"; B is the other reply p.9 warns about; C misuses \"true for you\" in a genuine disagreement about a factual question."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Why is \"That's just your opinion\" a poor reply to a claim about a factual question (p.9)?",
+            "zh": "为什么在事实问题上回一句“那只是你的看法”不好（p.9）？"
+          },
+          "options": [
+            {
+              "en": "Because opinions are always false.",
+              "zh": "因为看法总是错的。"
+            },
+            {
+              "en": "Because it treats a claim that something is true as if it were a taste, denying that there's anything to disagree about.",
+              "zh": "因为它把“某事为真”的主张当成口味，否认了这里有可争的东西。"
+            },
+            {
+              "en": "Because factual questions can never be settled.",
+              "zh": "因为事实问题永远没法解决。"
+            },
+            {
+              "en": "Because only experts are allowed to have opinions.",
+              "zh": "因为只有专家才能有看法。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B（p.9 的意思）。A 错：看法可以对也可以错，所以才值得争。C 错：正因为事实问题有对错，才能拿证据来争。D 课件没说过。",
+            "en": "B. An opinion on a factual question is a claim that something is true; treating it as a taste denies that there's anything to disagree about."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s05-moral-relativism",
+      "title": {
+        "zh": "道德相对主义和它的两个怪结论",
+        "en": "Moral relativism and its two strange consequences"
+      },
+      "slides": "10",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "道德相对主义（**moral relativism**）把 p.5 的“隐含说话人相对”用到道德上：说“种族歧视是错的”，其实只是在说“我不喜欢种族歧视”，或者“西方文化不喜欢种族歧视”。老师说，道德判断（**moral claim**）是不是这样，是伦理学（**ethics**）里的一个大争论。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.10）",
+            "en": "Course wording (p.10)"
+          },
+          "items": [
+            {
+              "en": "There's a big debate in ethics about whether moral claims are implicitly speaker-relative.",
+              "zh": "伦理学里有一个大争论：道德判断是不是隐含说话人相对的。"
+            },
+            {
+              "en": "Moral Relativism: A moral claim (\"Racism is wrong\") is relative to the speaker or their culture (\"I don't like racism\"; \"Western culture doesn't like racism\").",
+              "zh": "道德相对主义：一个道德判断（“种族歧视是错的”）是相对于说话人或其文化的（“我不喜欢种族歧视”；“西方文化不喜欢种族歧视”）。"
+            },
+            {
+              "en": "This has at least two strange consequences:",
+              "zh": "这至少有两个奇怪的后果："
+            },
+            {
+              "en": "1. Moral disagreements aren't genuine disagreements: Modern people don't actually disagree with defenders of slavery.",
+              "zh": "1. 道德分歧不是真分歧：现代人和奴隶制的辩护者其实并没有分歧。"
+            },
+            {
+              "en": "2. There hasn't been any moral progress: Progress assumes a common standard.",
+              "zh": "2. 从来没有过道德进步：进步要以一个共同标准为前提。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "两个怪结论是怎么推出来的（本站拆解）",
+            "en": "How the two strange consequences follow"
+          },
+          "steps": [
+            {
+              "zh": "现代人说：“奴隶制是错的。”按相对主义，意思是：“我（或我的文化）不喜欢奴隶制。”",
+              "en": "A modern person says \"Slavery is wrong\"; on relativism this means \"I (or my culture) don't like slavery.\""
+            },
+            {
+              "zh": "过去为奴隶制辩护的人说：“奴隶制没有错。”按相对主义，意思是：“我（或我的文化）不反感奴隶制。”",
+              "en": "A defender of slavery says \"Slavery is not wrong\"; on relativism this means \"I (or my culture) don't mind slavery.\""
+            },
+            {
+              "zh": "两句说的是不同的命题，可以同时为真。按 p.6 的定义，这只是表面分歧：怪结论 1，双方其实没有分歧。",
+              "en": "These are different propositions and can both be true, so by p.6 the disagreement is only apparent: consequence 1."
+            },
+            {
+              "zh": "进步（**progress**）是“比以前更好”，这需要一把共同的尺子（**common standard**）。相对主义下每个人、每个文化只有自己的尺子，没法说今天比过去好：怪结论 2，没有道德进步。",
+              "en": "Progress assumes a common standard; relativism gives each speaker or culture its own standard, so there is no moral progress: consequence 2."
+            }
+          ],
+          "answer": {
+            "zh": "两个结论都和我们平常的看法相冲突，所以老师叫它们“奇怪的后果”。p.34 的总结：道德相对主义排除了真正的道德分歧和道德进步。",
+            "en": "Moral relativism rules out genuine moral disagreement and moral progress (p.34)."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "每年期末用的卷子不一样、评分也没有统一标准，你就没法说“我今年比去年进步了”。进步要有同一把尺子。",
+          "limit": "类比只说明“进步需要共同标准”；道德的共同标准到底是什么，课件没讲。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "本站整理的答题句",
+            "en": "Sentences to write (ours)"
+          },
+          "items": [
+            {
+              "en": "Moral relativism says that a moral claim, such as \"Racism is wrong,\" is relative to the speaker or their culture.",
+              "zh": "道德相对主义说：一个道德判断（比如“种族歧视是错的”）相对于说话人或其文化。"
+            },
+            {
+              "en": "If moral relativism is true, moral disagreements aren't genuine disagreements, because the two sides express different propositions.",
+              "zh": "如果道德相对主义成立，道德分歧就不是真分歧，因为双方说的是不同的命题。"
+            },
+            {
+              "en": "It also implies that there hasn't been any moral progress, because progress assumes a common standard.",
+              "zh": "它还推出从来没有过道德进步，因为进步要以共同标准为前提。"
+            }
+          ]
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "怪结论 1 用的是 p.6 的概念：相对主义下双方说的是不同的命题，所以只是 apparent disagreement。别写成“双方有真分歧”。"
+            },
+            {
+              "zh": "课件的定义说的是道德判断“是什么意思”（相对于说话人或其文化）。别把它写成“要尊重别的文化”这类口号。"
+            },
+            {
+              "zh": "别在考试里写“课件证明了相对主义是错的”：课件说的是它有两个奇怪的后果。第 4 讲 p.16 也说过：规范性判断（prescriptive claim，道德判断就是一种）也能被同意或反对，所以在本课的意义上有真假；但这并不解决道德判断是否客观（objective）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "According to p.10, which is one of the strange consequences of moral relativism?",
+            "zh": "按 p.10，下面哪一个是道德相对主义的奇怪后果之一？"
+          },
+          "options": [
+            {
+              "en": "Moral claims can't be put into words.",
+              "zh": "道德判断没法用语言表达。"
+            },
+            {
+              "en": "Everyone must agree about moral questions.",
+              "zh": "所有人在道德问题上必须一致。"
+            },
+            {
+              "en": "There hasn't been any moral progress.",
+              "zh": "从来没有过道德进步。"
+            },
+            {
+              "en": "Every moral claim is false.",
+              "zh": "每个道德判断都是假的。"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C（p.10 第 2 条：进步要以共同标准为前提）。另一个后果是“道德分歧不是真分歧”。A、B、D 都不是课件说的后果。",
+            "en": "C (p.10). The other consequence is that moral disagreements aren't genuine disagreements."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "On moral relativism, a modern person says \"Slavery is wrong\" and a defender of slavery says \"Slavery is not wrong.\" What kind of disagreement is this?",
+            "zh": "按道德相对主义，现代人说“奴隶制是错的”，奴隶制辩护者说“奴隶制没有错”。这是哪种分歧？"
+          },
+          "options": [
+            {
+              "en": "An apparent disagreement, because each claim is relative to the speaker or their culture, so they express different propositions",
+              "zh": "表面分歧：每句话都相对于说话人或其文化，所以说的是不同的命题"
+            },
+            {
+              "en": "A genuine disagreement, because one asserts exactly what the other denies",
+              "zh": "真分歧：一个人断言的正是另一个人否认的"
+            },
+            {
+              "en": "No disagreement of any kind, because moral claims are meaningless",
+              "zh": "根本不算分歧，因为道德判断没有意义"
+            },
+            {
+              "en": "A semantic disagreement about the meaning of the word \"slavery\"",
+              "zh": "关于 slavery 这个词是什么意思的语义分歧"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。这就是 p.10 的第 1 个怪结论：相对主义下，两句话的意思是“我（的文化）不喜欢奴隶制”和“我（的文化）不反感奴隶制”，是不同的命题，按 p.6 只是表面分歧。B 是我们平常的看法，正是相对主义推不出来的。C：相对主义没说道德判断没有意义，它说的是道德判断相对于说话人。D：双方对 slavery 指什么并没有争议。",
+            "en": "A: on relativism the two claims are about different speakers or cultures, so the disagreement is only apparent (p.10, consequence 1)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s06-belief",
+      "title": {
+        "zh": "信念：四种立场、缺少信念、信念的特点",
+        "en": "Belief: four stances, lacking belief, features of belief"
+      },
+      "slides": "11-13",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "对一个命题（**proposition**），你可以持不同的态度（**attitude**）。课件拿“There's life on other planets.”（别的星球上有生命）举例：至少有四种立场（**stance**）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "立场 Stance",
+            "课件原话（p.11）",
+            "大白话"
+          ],
+          "rows": [
+            [
+              "Believe it 相信",
+              "You think it's true.",
+              "你认为它是真的。"
+            ],
+            [
+              "Disbelieve it 认为它假",
+              "You think it's false (equivalently: you think its negation is true).",
+              "你认为它是假的，也就是认为它的否定（negation）是真的。"
+            ],
+            [
+              "Suspend judgment (agnosticism) 悬置判断（不可知论）",
+              "You don't think it's true or false because you lack sufficient evidence.",
+              "想过了，但证据不够，所以既不认为真，也不认为假。"
+            ],
+            [
+              "No attitude 没有态度",
+              "You haven't even considered it before.",
+              "压根没想过这个问题。"
+            ]
+          ],
+          "caption": {
+            "zh": "p.11：对“别的星球上有生命”的四种立场。",
+            "en": "Four stances towards a proposition (p.11)."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.12）",
+            "en": "Course wording (p.12)"
+          },
+          "items": [
+            {
+              "en": "Not believing X is different from believing that X is false.",
+              "zh": "不相信 X，和相信 X 是假的，不是一回事。"
+            },
+            {
+              "en": "Lacking belief that God exists is different from believing that God doesn't exist.",
+              "zh": "缺少“上帝存在”这个信念，不同于相信“上帝不存在”。"
+            },
+            {
+              "en": "Someone who lacks beliefs in X doesn't have a position to defend or evidence to provide. Someone who believes that X is false does.",
+              "zh": "缺少 X 这个信念的人，没有要辩护的立场，也不用拿出证据；相信 X 是假的人则有。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "室友问：“明天会下雨吗？”你说：“不知道，没看预报。”你只是没有“会下雨”这个信念。这和你说“明天肯定不下雨”不一样：说“肯定不下”的人，被问“凭什么？”就得拿出理由。",
+          "limit": "类比只讲“要不要拿出证据”的区别，不是说哪种态度更聪明。"
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：“我不信 X”（**lack belief** that X）只说明你没有“相信 X”。你可能是悬置判断，可能压根没想过，也可能真的认为 X 是假的。所以光凭“他不信 X”，推不出“他认为 X 是假的”。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.13）",
+            "en": "Course wording (p.13)"
+          },
+          "items": [
+            {
+              "en": "Beliefs have several features:",
+              "zh": "信念有几个特点："
+            },
+            {
+              "en": "They're involuntary: You can't choose to believe something.",
+              "zh": "不由自主：你不能选择去相信某件事。"
+            },
+            {
+              "en": "They can be conscious or unconscious.",
+              "zh": "可以是有意识的，也可以是无意识的。"
+            },
+            {
+              "en": "They're more readily revealed by actions than words.",
+              "zh": "行动比言语更能暴露一个人的信念。"
+            },
+            {
+              "en": "They come in degrees: I have a stronger belief that 1 + 1 = 2 than that 12² = 144.",
+              "zh": "信念有程度之分：我对 1 + 1 = 2 的信念比对 12² = 144 更强。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "四个特点的大白话（例子是本站的）：① 不由自主（**involuntary**）：你现在决定相信“月亮是奶酪做的”，做不到。② 有的信念连你自己都没意识到（**unconscious**）。③ 看行动（**actions**）：嘴上说坐飞机很安全、却死活不肯坐的人，行动说明他其实不信。④ 有程度（**degrees**）：12² = 144（12 × 12）你也信，但没有 1 + 1 = 2 那么确定。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“不相信 X” ≠ “相信 X 是假的”（p.12）。后者是一个立场，要拿证据。"
+            },
+            {
+              "zh": "Suspend judgment 是“想过了，证据不够，不下判断”；no attitude 是“根本没想过”。"
+            },
+            {
+              "zh": "Disbelieve X 也是一种信念：相信 X 的否定为真。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Mina has thought about whether there is life on other planets. Because she lacks sufficient evidence, she doesn't think it's true and doesn't think it's false. Which stance does she have (p.11)?",
+            "zh": "Mina 想过“别的星球上有没有生命”。因为证据不够，她既不认为这是真的，也不认为是假的。按 p.11 她是哪种立场？"
+          },
+          "options": [
+            {
+              "en": "Believe it",
+              "zh": "相信"
+            },
+            {
+              "en": "Disbelieve it",
+              "zh": "认为它是假的"
+            },
+            {
+              "en": "Suspend judgment (agnosticism)",
+              "zh": "悬置判断（不可知论）"
+            },
+            {
+              "en": "No attitude",
+              "zh": "没有态度"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C：因为缺少足够证据，不认为真也不认为假，这就是 p.11 的 suspend judgment。D 不对：no attitude 是“从来没想过”，而 Mina 想过。A、B 都要求她认为真或认为假。",
+            "en": "C: she doesn't think it's true or false because she lacks sufficient evidence. No attitude means she hasn't even considered it."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which statement is correct, according to p.12?",
+            "zh": "按 p.12，哪句话是对的？"
+          },
+          "options": [
+            {
+              "en": "Someone who believes that X is false has a position to defend and evidence to provide.",
+              "zh": "相信 X 是假的人，有立场要辩护，也要拿出证据。"
+            },
+            {
+              "en": "Not believing X is the same as believing that X is false.",
+              "zh": "不相信 X 就等于相信 X 是假的。"
+            },
+            {
+              "en": "Someone who lacks belief in X must prove that X is false.",
+              "zh": "缺少 X 这个信念的人，必须证明 X 是假的。"
+            },
+            {
+              "en": "You can lack belief in X only if you have never considered X.",
+              "zh": "只有从来没想过 X 的人，才算缺少 X 这个信念。"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A（p.12 最后一句）。B 正是 p.12 否定的说法。C 反了：缺少信念的人没有立场要辩护，也不用拿证据。D 错：悬置判断的人想过 X，同样缺少 X 这个信念。",
+            "en": "A (p.12). B is what p.12 denies; C reverses the point; D forgets suspending judgment."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which is NOT one of the features of belief on p.13?",
+            "zh": "下面哪一项不是 p.13 列出的信念特点？"
+          },
+          "options": [
+            {
+              "en": "They can be conscious or unconscious.",
+              "zh": "可以有意识，也可以无意识。"
+            },
+            {
+              "en": "They're more readily revealed by actions than words.",
+              "zh": "行动比言语更能暴露信念。"
+            },
+            {
+              "en": "They come in degrees.",
+              "zh": "有程度之分。"
+            },
+            {
+              "en": "You can choose to believe something whenever you want.",
+              "zh": "你想信什么，随时都能选择去信。"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D：p.13 说的正好相反，信念是不由自主的（involuntary），你不能选择去相信。A、B、C 都是 p.13 的原话。",
+            "en": "D. Beliefs are involuntary: you can't choose to believe something."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07-knowledge-tripartite",
+      "title": {
+        "zh": "知识和经典三元定义：信念＋真＋证成",
+        "en": "Knowledge and the classical tripartite account"
+      },
+      "slides": "14-17",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "知识（**knowledge**）为什么重要？p.14 给了三条理由：它指导行动；我们靠它评价信息来源；它是承担责任的条件。然后老师问：你什么时候才算“知道”一件事？"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.14，改正了拼写）",
+            "en": "Course wording (p.14, spelling fixed)"
+          },
+          "items": [
+            {
+              "en": "Knowledge guides our actions: You should only take a pill if you know that it will actually make you feel better.",
+              "zh": "知识指导行动：只有知道一颗药真能让你好受些，你才应该吃它。"
+            },
+            {
+              "en": "We evaluate sources by knowledge: We trust a source when we believe that it knows what it's telling us.",
+              "zh": "我们按知识评价来源：相信一个来源“知道”它在说什么，我们才信它。"
+            },
+            {
+              "en": "Knowledge is a condition for responsibility: You can't be held responsible for a result that you weren't in a position to know would happen.",
+              "zh": "知识是责任的条件：一个结果你当时没条件知道会发生，就不能让你为它负责。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "什么时候算知道？p.15 先说两样看起来必要（**necessary**：缺了它就一定不行）。真（**truth**）：课件这句写的是 “I don't know that Toronto is the capital of Toronto because it isn't.”（原文如此，是笔误）。本站猜原意是 Toronto is the capital of Canada，这句是假的（加拿大首都是 Ottawa）。要点：命题是假的，谁也不可能“知道”它。信念（**belief**）：航班真取消了，可你不信，你就不知道。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.15）",
+            "en": "Course wording (p.15)"
+          },
+          "items": [
+            {
+              "en": "Truth seems necessary.",
+              "zh": "真，看起来是必要的。"
+            },
+            {
+              "en": "Belief seems necessary: Even if my flight is cancelled, I don't know it if I don't believe it.",
+              "zh": "信念看起来也是必要的：就算航班真的取消了，我不相信，就不算知道。"
+            },
+            {
+              "en": "These aren't sufficient: I could have the true belief that my flight is cancelled because I read it in a fortune cookie, but I wouldn't know it.",
+              "zh": "但这两样不充分：我可能因为幸运饼干里的纸条，有了“航班取消了”这个真信念，可我并不知道。"
+            },
+            {
+              "en": "What's required for a true belief to be knowledge?",
+              "zh": "一个真信念还需要什么，才能成为知识？"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "幸运饼干（**fortune cookie**）里的纸条说“你的航班取消了”。你信了，结果真的取消了。你有一个真信念，可没人会说你“知道”：你是蒙对的。考试蒙对一道选择题也一样：答案对了，不等于你会。",
+          "limit": "蒙题的类比只说明“真＋信还不够”；还差的那一样是什么，看下面的三元定义。"
+        },
+        {
+          "type": "text",
+          "zh": "Plato 的对话录 Theaetetus 早就给了答案的雏形（p.16）：真意见（**true opinion**）加上理由（**reason**）就是知识；没有理由的意见，不在知识的范围里。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.16）",
+            "en": "Course wording (p.16)"
+          },
+          "items": [
+            {
+              "en": "He said that true opinion, combined with reason, was knowledge, but that the opinion which had no reason was out of the sphere of knowledge...",
+              "zh": "他说，真意见加上理由就是知识，而没有理由的意见在知识的范围之外……（Plato 的 Theaetetus 201c–d，说话的是 Theaetetus 这个人物。）"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.17）",
+            "en": "Course wording (p.17)"
+          },
+          "items": [
+            {
+              "en": "Classical Tripartite Account of Knowledge: S knows that P if and only if (i) S believes that P, (ii) P is true, and (iii) S is justified in believing that P.",
+              "zh": "经典三元知识定义：S 知道 P，当且仅当 (i) S 相信 P，(ii) P 是真的，(iii) S 相信 P 是得到证成的。"
+            },
+            {
+              "en": "This definition adds the important idea of justification.",
+              "zh": "这个定义加进了一个重要的概念：证成。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：S 是某个人，P 是某个命题。if and only if（当且仅当，iff）在第 3 讲 p.4 讲定义时出现过：if 给充分条件（**sufficient**：够了就算），only if 给必要条件（**necessary**：必须满足）。所以三个条件各自必要（缺一个就不是知识），合起来充分（都满足就一定是知识）。第 3 讲 p.4 还说：检验定义就找反例（**counterexample**）。找到一个“三条都满足、却不是知识”的例子，就推翻了这个定义：这正是后面 Gettier 做的事。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "条件 Condition",
+            "缺了它会怎样（p.15 的例子）"
+          ],
+          "rows": [
+            [
+              "(i) S believes that P 信念",
+              "航班真取消了，可你不信：你不知道。"
+            ],
+            [
+              "(ii) P is true 真",
+              "假的事（p.15 的 Toronto 那句）：谁也不知道。"
+            ],
+            [
+              "(iii) S is justified in believing that P 证成",
+              "幸运饼干告诉你航班取消，碰巧是真的：你还是不知道。"
+            ]
+          ],
+          "caption": {
+            "zh": "三个条件各配一个 p.15 的例子。第三行是本站的对应：p.15 只说真＋信不够，p.17 补上的就是证成。",
+            "en": "Each condition of the tripartite account with a case from p.15; the third row is our matching."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "真＋信 ≠ 知识（p.15 幸运饼干）。问“还差什么”，答 justification（证成）。"
+            },
+            {
+              "zh": "三元定义是 if and only if：三个条件各自必要、合起来充分。Gettier 攻击的是“充分”这一半（p.31）。"
+            },
+            {
+              "zh": "你可以相信假的事，但不能“知道”假的事：belief 可以假，knowledge 不行。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "On the classical tripartite account (p.17), which is NOT one of the conditions for S to know that P?",
+            "zh": "按经典三元定义（p.17），下面哪一项不是“S 知道 P”的条件？"
+          },
+          "options": [
+            {
+              "en": "S believes that P.",
+              "zh": "S 相信 P。"
+            },
+            {
+              "en": "S is certain that P could never be false.",
+              "zh": "S 确信 P 永远不可能为假。"
+            },
+            {
+              "en": "P is true.",
+              "zh": "P 是真的。"
+            },
+            {
+              "en": "S is justified in believing that P.",
+              "zh": "S 相信 P 是得到证成的。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。三元定义只有三个条件：相信（A）、为真（C）、得到证成（D）。“确信永远不可能为假”不在里面；p.18 还说证成是程度问题，而且可以有“得到证成的假信念”。",
+            "en": "B. The three conditions are belief, truth and justification; certainty is not one of them."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "You believe that your flight is cancelled because a fortune cookie said so, and it really is cancelled. Why isn't this knowledge (p.15)?",
+            "zh": "幸运饼干说你的航班取消了，你信了，而且真的取消了。为什么这不算知识（p.15）？"
+          },
+          "options": [
+            {
+              "en": "Because the belief is false",
+              "zh": "因为这个信念是假的"
+            },
+            {
+              "en": "Because you don't really believe it",
+              "zh": "因为你其实不信"
+            },
+            {
+              "en": "Because true belief isn't sufficient: the belief lacks justification",
+              "zh": "因为真信念还不够：这个信念缺少证成"
+            },
+            {
+              "en": "Because no one can ever know anything about flights",
+              "zh": "因为关于航班的事谁也不可能知道"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。题目说航班真取消了（所以 A 错），你也信了（所以 B 错）。p.15 说真＋信不充分，p.17 补上的就是证成：幸运饼干的纸条也算一个理由，但只是坏理由（第 1 讲 p.14：坏理由要么是假的，要么其实不支持这个信念），所以这个信念缺少证成。D 是夸张的怀疑论说法，和题目无关。",
+            "en": "C. The belief is true and believed, but true belief isn't sufficient; a fortune cookie gives no justification."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s08-justification",
+      "title": {
+        "zh": "证成（justification）：定义、来源、缺少证成、证成和论证",
+        "en": "Justification: definition, sources, lack of it, and arguments"
+      },
+      "slides": "18-20",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "证成（**justification**）是三元定义新加的那一条（p.17）。p.18 的定义：一个人“有资格”（**entitled**）相信某命题为真的程度（**degree**）。注意“程度”两个字：证成可多可少，不是只有“有”和“没有”两档。别把它和第 1 讲的理由（**reason**）混：理由是为一个信念的真给出的考虑，有好有坏（第 1 讲 p.14）；证成说的是你有多大资格相信它。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.18）",
+            "en": "Course wording (p.18)"
+          },
+          "items": [
+            {
+              "en": "Justification: The degree to which a person is entitled to believe that a proposition is true.",
+              "zh": "证成（justification）：一个人有资格相信某命题为真的程度。"
+            },
+            {
+              "en": "You can have a justified false belief.",
+              "zh": "你可以有一个得到证成、但却是假的信念。"
+            },
+            {
+              "en": "There are various possible sources of justification: Perception, Introspection, Memory, Testimony, Intuition, Reasoning.",
+              "zh": "证成有多种可能的来源：感知、内省、记忆、证言、直觉、推理。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "来源 Source",
+            "大白话",
+            "例子（本站）"
+          ],
+          "rows": [
+            [
+              "Perception 感知",
+              "用眼睛、耳朵等感官",
+              "我看到窗外在下雨。"
+            ],
+            [
+              "Introspection 内省",
+              "往自己心里看",
+              "我觉得自己饿了。"
+            ],
+            [
+              "Memory 记忆",
+              "记得以前的事",
+              "我记得昨天交了作业。"
+            ],
+            [
+              "Testimony 证言",
+              "别人告诉你（人、书、新闻）",
+              "课件写着期末在 Gym C。"
+            ],
+            [
+              "Intuition 直觉",
+              "一想就觉得明显是真的",
+              "一个东西不能既存在又不存在。"
+            ],
+            [
+              "Reasoning 推理",
+              "从别的信念推出来",
+              "从前提 P1、P2 推出结论 C。"
+            ]
+          ],
+          "caption": {
+            "zh": "p.18 的六种证成来源（例子是本站的）。",
+            "en": "Six sources of justification (p.18); the examples are ours."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "得到证成的假信念（**justified false belief**）：天气预报说明天晴，你相信明天晴，这个信念是得到证成的，结果下雨了。证成再强，信念也可能是假的。记住这一条，Gettier 要用它（p.27 的原则 a）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.19）",
+            "en": "Course wording (p.19)"
+          },
+          "items": [
+            {
+              "en": "Your belief can lack justification for several reasons:",
+              "zh": "你的信念可能因为几种原因缺少证成："
+            },
+            {
+              "en": "You lack any evidence for the belief.",
+              "zh": "你根本没有任何证据。"
+            },
+            {
+              "en": "You have evidence, but it's too weak to support the belief.",
+              "zh": "你有证据，但太弱，撑不起这个信念。"
+            },
+            {
+              "en": "You have evidence, but it's defeated by stronger evidence against the belief.",
+              "zh": "你有证据，但被更强的反面证据推翻了。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "三种“缺少证成”（本站例子）",
+            "en": "Three ways to lack justification (our examples)"
+          },
+          "steps": [
+            {
+              "zh": "没有任何证据（**lack any evidence**）：凭空觉得期末一定会考某一页。",
+              "en": "No evidence at all: you just feel that the final will test one particular page."
+            },
+            {
+              "zh": "证据太弱（**too weak**）：看到一个同学带了伞，就相信明天一定下雨。",
+              "en": "Evidence too weak: one classmate carries an umbrella, so you believe it will surely rain tomorrow."
+            },
+            {
+              "zh": "证据被推翻（**defeated**）：朋友说期末在另一栋楼，可学校的考试时间表写的是 Gym C；更强的证据推翻了朋友的话。",
+              "en": "Evidence defeated: a friend says the final is in another building, but the official exam schedule says Gym C."
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.20）",
+            "en": "Course wording (p.20)"
+          },
+          "items": [
+            {
+              "en": "Argumentation—the process of providing and criticizing reasons given in support of beliefs—is essentially people trying to establish that their beliefs are justified (or more justified than others' beliefs).",
+              "zh": "论辩（为信念提出理由、批评理由的过程），本质上就是人们努力证明自己的信念是得到证成的（或者比别人的信念得到更多证成）。"
+            },
+            {
+              "en": "Rational persuasiveness is basically justification: An argument is rationally persuasive for a person iff they are justified in believing its premises and the validity of the logic.",
+              "zh": "理性说服力基本上就是证成：一个论证对某人有理性说服力，当且仅当他相信它的前提是得到证成的，相信它的逻辑有效也是得到证成的。"
+            },
+            {
+              "en": "Rational persuasiveness doesn't guarantee that the conclusion is true. If the argument is sound, then rational persuasiveness means that you know the conclusion.",
+              "zh": "理性说服力不保证结论为真。如果论证还是可靠的（sound），那么有理性说服力就意味着你知道结论。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲理性说服力（**rational persuasiveness**）：它是“对某个人”说的，要两样：他相信每个前提（**premise**）是得到证成的，相信推理有效（**validity**）也是得到证成的。它不保证结论真，因为前提可能是得到证成的假信念。论证如果还是可靠的（**sound**：有效＋前提都真，第 4 讲 p.9），结论就一定真；你相信它又是得到证成的，所以你知道结论。"
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "从论证到知识（p.20）",
+            "en": "From an argument to knowledge (p.20)"
+          },
+          "items": [
+            {
+              "en": "Justified in believing the premises and the validity of the logic",
+              "zh": "相信前提是得到证成的，相信逻辑有效也是得到证成的"
+            },
+            {
+              "en": "The argument is rationally persuasive for you",
+              "zh": "这个论证对你有理性说服力"
+            },
+            {
+              "en": "If it is also sound (valid with true premises)",
+              "zh": "如果它还 sound（有效，前提都真）"
+            },
+            {
+              "en": "Then you know the conclusion",
+              "zh": "那你就知道结论"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "p.20 最后提了一个问题：Don't Reasons Themselves Require Justifications?（理由本身不也需要证成吗？）你相信 A，因为 B；那 B 又凭什么？这个问题引出下一节：证成的结构。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "得到证成 ≠ 真：可以有 justified false belief（p.18）。"
+            },
+            {
+              "zh": "有理性说服力 ≠ 可靠：说服力只要求相信前提和有效性是“得到证成的”；sound 要求前提真的为真。有说服力的论证，结论也可能是假的。"
+            },
+            {
+              "zh": "Justification 是程度（degree），不是要么有、要么没有。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "According to p.20, an argument is rationally persuasive for a person iff...",
+            "zh": "按 p.20，一个论证对某人有理性说服力，当且仅当……"
+          },
+          "options": [
+            {
+              "en": "its conclusion is true",
+              "zh": "它的结论是真的"
+            },
+            {
+              "en": "it is sound",
+              "zh": "它是可靠的（sound）"
+            },
+            {
+              "en": "most people accept its conclusion",
+              "zh": "大多数人接受它的结论"
+            },
+            {
+              "en": "they are justified in believing its premises and the validity of the logic",
+              "zh": "这个人相信它的前提和逻辑的有效性，是得到证成的"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D（p.20 原话）。A 错：p.20 明说理性说服力不保证结论为真。B 错：sound 要求前提真的为真，比“相信前提是得到证成的”更强；p.20 说的是“如果还 sound，你就知道结论”。C 说的是多数人接受，跟证成无关。",
+            "en": "D (p.20). Rational persuasiveness doesn't guarantee a true conclusion, and it doesn't require soundness."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "A friend told Ali that the café opens at 8, but the café's own sign says it opens at 9. Ali still believes it opens at 8. Which reason for lack of justification fits best (p.19)?",
+            "zh": "朋友告诉 Ali 咖啡店 8 点开门，可店门口自己的牌子写着 9 点。Ali 还是相信 8 点开门。按 p.19，哪一种“缺少证成”最贴切？"
+          },
+          "options": [
+            {
+              "en": "He lacks any evidence for the belief.",
+              "zh": "他根本没有证据。"
+            },
+            {
+              "en": "He has evidence, but it's too weak to support the belief.",
+              "zh": "他有证据，但太弱。"
+            },
+            {
+              "en": "He has evidence, but it's defeated by stronger evidence against the belief.",
+              "zh": "他有证据，但被更强的反面证据推翻了。"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。朋友的话是证据（证言 testimony），所以 A 错。但店自己的牌子是更强的反面证据，把它推翻了。B 说的是证据本身太弱；这里的问题不是朋友的话太弱，而是有更强的证据跟它相反。",
+            "en": "C. The friend's testimony is evidence, but the café's own sign is stronger evidence against the belief."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09-structures-skepticism",
+      "title": {
+        "zh": "证成的三种结构和怀疑论",
+        "en": "Three structures of justification, and skepticism"
+      },
+      "slides": "21-25",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "接着 p.20 的问题：理由本身也需要证成，那理由链最后长什么样？p.21 画了证成的三种结构（**structures of justification**），p.22 给每种配了一个问题；这些问题推动了怀疑论（**skepticism**）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "结构 Structure",
+            "p.21 的图",
+            "一句话（p.21）",
+            "它的问题（p.22）"
+          ],
+          "rows": [
+            [
+              "Infinitism 无穷主义",
+              "四个圆圈竖着排，箭头一路往上，最下面接一段虚线：没有尽头",
+              "The chain never ends（理由链永不结束）",
+              "As finite creatures, we can't have infinitely many reasons.（我们是有限的生物，不可能有无穷多个理由）"
+            ],
+            [
+              "Coherentism 融贯主义",
+              "六个圆圈围成一圈，彼此用双向箭头相连",
+              "Beliefs support one another（信念互相支持）",
+              "A set of coherent beliefs could be completely false.（一套彼此融贯的信念可能全是假的）"
+            ],
+            [
+              "Foundationalism 基础主义",
+              "像金字塔：最底下三个橙色圆圈往上撑起两个，再撑起最上面一个",
+              "Chains end in basic beliefs（理由链止于基本信念）",
+              "Basic beliefs seem unjustified.（基本信念看起来没有得到证成）"
+            ]
+          ],
+          "caption": {
+            "zh": "p.21–22：三种结构和它们各自的问题（图的描述是本站的）。",
+            "en": "Three structures of justification and their problems (p.21-22)."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "像一个一直问“为什么”的小孩：“为什么带伞？”“会下雨。”“为什么会下雨？”“预报说的。”“为什么信预报？”……无穷主义说，这串“为什么”可以永远接下去；融贯主义说，答案们绕成一圈互相撑着；基础主义说，问到某处就到底了（比如“我亲眼看到满天乌云”），那就是基本信念（**basic belief**）。",
+          "limit": "小孩的“为什么”有时问的是原因；这里问的是“凭什么相信”，也就是这个信念靠什么得到证成。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.22）",
+            "en": "Course wording (p.22)"
+          },
+          "items": [
+            {
+              "en": "Infinitism: As finite creatures, we can't have infinitely many reasons.",
+              "zh": "无穷主义：我们是有限的生物，不可能有无穷多个理由。"
+            },
+            {
+              "en": "Coherentism: A set of coherent beliefs could be completely false.",
+              "zh": "融贯主义：一套彼此融贯的信念可能完全是假的。"
+            },
+            {
+              "en": "Foundationalism: Basic beliefs seem unjustified.",
+              "zh": "基础主义：基本信念看起来没有得到证成。"
+            },
+            {
+              "en": "These problems motivate skepticism.",
+              "zh": "这些问题推动了怀疑论。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.23，改正了拼写）",
+            "en": "Course wording (p.23, spelling fixed)"
+          },
+          "items": [
+            {
+              "en": "Skepticism: The view that nothing, or at least very little, can be known.",
+              "zh": "怀疑论：认为什么都不能被知道，或者至少能被知道的很少。"
+            },
+            {
+              "en": "Reasons to be a skeptic: It's impossible for beliefs to be adequately justified.",
+              "zh": "当怀疑论者的理由：信念不可能得到充分的证成。"
+            },
+            {
+              "en": "There's always the possibility of error (e.g., Descartes' evil demon).",
+              "zh": "总存在出错的可能（比如 Descartes 的恶魔）。"
+            },
+            {
+              "en": "There's no ability to check that you aren't in error.",
+              "zh": "你没有办法检查自己没出错。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：Descartes 的恶魔（**Descartes' evil demon**）是 Descartes 设想的一个思想实验：假如有一个强大的恶魔一直在骗你，你看到、听到的一切都是它造的假象。你没法排除这种可能，怀疑论者就说：你不能确定任何事。"
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "finite creatures",
+              "zh": "有限的生物",
+              "hint": "我们的时间和脑子都有限，给不出无穷多个理由。"
+            },
+            {
+              "en": "coherent",
+              "zh": "融贯的",
+              "hint": "一组信念彼此一致、互相支持。"
+            },
+            {
+              "en": "basic beliefs",
+              "zh": "基本信念",
+              "hint": "基础主义说理由链在这里停下，它们撑起其他信念。"
+            },
+            {
+              "en": "adequately justified",
+              "zh": "得到充分证成的",
+              "hint": "支持它的理由和证据够多、够好。"
+            },
+            {
+              "en": "reliable process",
+              "zh": "可靠的过程",
+              "hint": "通常会产生真信念的过程，比如正常的视力。"
+            },
+            {
+              "en": "delusions",
+              "zh": "幻觉、错觉",
+              "hint": "以为是真的，其实不是。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "第 1 讲 p.21 说过：批判性推理不是怀疑论（Not skepticism）。目标不是怀疑一切、对什么都不下判断，而是为了对的理由，相信对的事。p.24 接着在课上问：我们怎么回应怀疑论？p.25 给了三种回应。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.25）",
+            "en": "Course wording (p.25)"
+          },
+          "items": [
+            {
+              "en": "Contextualism: The meaning of \"knowledge\" depends on the context. In ordinary contexts, we know things. When someone raises a skeptical possibility, we no longer know those things.",
+              "zh": "语境主义：“知识”的意思取决于语境。平常的语境里，我们知道很多事；有人提出怀疑的可能性时，我们就不再知道这些事了。"
+            },
+            {
+              "en": "Externalism: You can have \"external\" justification for your beliefs that aren't accessible to you. For instance, if your belief is formed through a reliable process that tends to produce true beliefs, then it's externally justified.",
+              "zh": "外在主义：你的信念可以有你自己接触不到的“外在”证成。比如信念来自一个往往产生真信念的可靠过程，它就是外在地得到证成的。"
+            },
+            {
+              "en": "Abductivism: The best (simplest) explanation of our experiences is that they are accurate rather than delusions.",
+              "zh": "溯因主义：对我们经验最好（最简单）的解释，是它们准确，而不是幻觉。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "三种回应怎么对付怀疑论（本站解读）：语境主义（**contextualism**）承认，有人较真地提出恶魔这类可能时，我们确实不再“知道”了，但平常的知识保住了。外在主义（**externalism**）不要求你自己能检查有没有出错，正好对着怀疑论的第三条理由。溯因主义（**abductivism**）说：比起“一切都是恶魔造的幻觉”，“我的经验大体准确”是更简单、更好的解释。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "How can we respond to skepticism? (p.24)",
+            "zh": "我们怎么回应怀疑论？（p.24 的课堂提问）"
+          },
+          "answer": {
+            "en": "Skepticism is the view that nothing, or at least very little, can be known, for example because there's always the possibility of error, as with Descartes' evil demon. Contextualism replies that the meaning of \"knowledge\" depends on the context: in ordinary contexts we know things, and we only stop knowing them when someone raises a skeptical possibility. Externalism replies that a belief can have external justification that isn't accessible to us: if it is formed through a reliable process that tends to produce true beliefs, it is externally justified. Abductivism replies that the best (simplest) explanation of our experiences is that they are accurate rather than delusions.",
+            "zh": "得分点：① 先写怀疑论的定义（p.23 原话）和一条理由（比如 Descartes 的恶魔：总有出错的可能）；② 写出回应的名字和意思，最好三种都写：contextualism（知识随语境变）、externalism（可靠过程给外在证成）、abductivism（最佳、最简单的解释）；③ 说清每种回应怎样保住我们的日常知识。课件没给这道题的标准答案，本站按 p.25 作答。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "三种结构各配一个问题，别配错：无穷主义：有限的生物给不出无穷多个理由；融贯主义：一套融贯的信念可能全假；基础主义：基本信念似乎没有得到证成。"
+            },
+            {
+              "zh": "怀疑论的定义是 nothing, or at least very little, can be known；它不是“凡事多想想”的好习惯。第 1 讲 p.21：批判性推理不是怀疑论。"
+            },
+            {
+              "zh": "Contextualism、externalism、abductivism 是对怀疑论的回应；infinitism、coherentism、foundationalism 是证成的三种结构。别混成一组。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which structure of justification faces the problem that \"a set of coherent beliefs could be completely false\" (p.22)?",
+            "zh": "哪种证成结构面临“一套融贯的信念可能全是假的”这个问题（p.22）？"
+          },
+          "options": [
+            {
+              "en": "Infinitism",
+              "zh": "无穷主义"
+            },
+            {
+              "en": "Coherentism",
+              "zh": "融贯主义"
+            },
+            {
+              "en": "Foundationalism",
+              "zh": "基础主义"
+            },
+            {
+              "en": "Contextualism",
+              "zh": "语境主义"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。融贯主义说信念互相支持（p.21），它的问题是一整套互相支持的信念也可能全是假的（p.22）。A 的问题是我们给不出无穷多个理由；C 的问题是基本信念似乎没有得到证成。D 不是证成的结构，而是对怀疑论的回应（p.25）。",
+            "en": "B (p.22). Infinitism's problem is that we can't have infinitely many reasons; foundationalism's is that basic beliefs seem unjustified; contextualism is a response to skepticism."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"In ordinary contexts, we know things. When someone raises a skeptical possibility, we no longer know those things.\" Which response to skepticism is this (p.25)?",
+            "zh": "“平常语境里我们知道很多事；有人提出怀疑的可能时，我们就不再知道了。”这是哪种对怀疑论的回应（p.25）？"
+          },
+          "options": [
+            {
+              "en": "Contextualism",
+              "zh": "语境主义"
+            },
+            {
+              "en": "Externalism",
+              "zh": "外在主义"
+            },
+            {
+              "en": "Abductivism",
+              "zh": "溯因主义"
+            },
+            {
+              "en": "Foundationalism",
+              "zh": "基础主义"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A：“知识”的意思随语境变，就是 contextualism。B 讲的是可靠过程给的外在证成；C 讲的是最佳（最简单）的解释；D 是证成的一种结构，不是对怀疑论的回应。",
+            "en": "A. Contextualism: the meaning of \"knowledge\" depends on the context."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10-gettier-first-case",
+      "title": {
+        "zh": "Gettier 的方法和第一个案例：Smith 和十枚硬币",
+        "en": "Gettier's method and first case: Smith and the ten coins"
+      },
+      "slides": "26-29",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "Edmund Gettier（1963）论证：一个信念可以满足知识的全部三个条件，却仍然不是真正的知识（p.26）。p.26 还讲了个小故事：他当时是年轻讲师，同事催他发表点东西好拿终身教职（**tenure**）。他写了一篇三页的论文，成了史上被引用最多的哲学论文之一。他拿到了终身教职，之后再也没发表过论文。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.26–27）",
+            "en": "Course wording (p.26-27)"
+          },
+          "items": [
+            {
+              "en": "Gettier (1963) argues that a belief can meet all three conditions for knowledge without being genuine knowledge.",
+              "zh": "Gettier（1963）论证：一个信念可以满足知识的全部三个条件，却不是真正的知识。"
+            },
+            {
+              "en": "Gettier's argument relies on two plausible principles:",
+              "zh": "Gettier 的论证靠两条看起来合理的原则："
+            },
+            {
+              "en": "(a) You can be justified in believing something false.",
+              "zh": "(a) 你相信一件假的事，也可以是得到证成的。"
+            },
+            {
+              "en": "(b) Justification holds across deduction: If you're justified in believing P, and you validly deduce Q from P, then you're justified in believing Q.",
+              "zh": "(b) 证成能顺着演绎传下去：如果你相信 P 是得到证成的，又从 P 有效地推出 Q，那你相信 Q 也是得到证成的。"
+            },
+            {
+              "en": "Method: Someone has a justified false belief and deduces a justified true belief from it.",
+              "zh": "方法：某人有一个得到证成的假信念，并从它推出一个得到证成的真信念。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：(a) 就是 p.18 说过的 justified false belief。(b) 里的“有效地推出”（**validly deduce**）用的是第 4 讲的有效性：前提都真时，结论不可能假。方法很巧：先让人有一个得到证成的假信念，再让他从中推出一个碰巧为真的结论。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.28）",
+            "en": "Course wording (p.28)"
+          },
+          "items": [
+            {
+              "en": "Smith and Jones have applied for a job.",
+              "zh": "Smith 和 Jones 申请了同一份工作。"
+            },
+            {
+              "en": "Smith has a justified (false) belief in P (company's president told him) and deduces C from it:",
+              "zh": "Smith 对 P 有一个得到证成的（假）信念（是公司总裁告诉他的），并从 P 推出 C："
+            },
+            {
+              "en": "P) Jones will get the job, and Jones has ten coins in his pocket.\n--------\nC) The man who will get the job has ten coins in his pocket.",
+              "zh": "P) Jones 会得到这份工作，而且 Jones 口袋里有十枚硬币。\n--------\nC) 会得到这份工作的那个人，口袋里有十枚硬币。"
+            },
+            {
+              "en": "By Gettier's principles, Smith has a justified true belief in C, but he doesn't know C!",
+              "zh": "按 Gettier 的原则，Smith 对 C 有一个得到证成的真信念，可他并不知道 C！"
+            },
+            {
+              "en": "Upshot: Knowledge ≠ justified true belief.",
+              "zh": "结论：知识 ≠ 得到证成的真信念。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：课件没说 C 为什么是真的。Gettier 原文的设定是：最后得到工作的其实是 Smith 自己，而 Smith 自己口袋里碰巧也有十枚硬币，只是他不知道。所以 C 是真的，但让它为真的是 Smith 的硬币，不是 Smith 心里想的 Jones 的硬币。考试按课件答就够了，不必写这个细节。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "逐条检查 Smith 对 C 的信念（本站拆解）",
+            "en": "Checking Smith's belief in C, condition by condition"
+          },
+          "steps": [
+            {
+              "zh": "(i) 信念：Smith 从 P 推出了 C，他相信 C。满足。",
+              "en": "(i) Belief: Smith deduces C from P, so he believes C."
+            },
+            {
+              "zh": "(ii) 真：C 是真的（课件说他对 C 有 justified true belief）。满足。",
+              "en": "(ii) Truth: C is true."
+            },
+            {
+              "zh": "(iii) 证成：他相信 P 是得到证成的（总裁告诉他的），又从 P 有效地推出 C；按原则 (b)，他相信 C 也是得到证成的。满足。",
+              "en": "(iii) Justification: he is justified in believing P and validly deduces C, so by principle (b) he is justified in believing C."
+            },
+            {
+              "zh": "三条都满足，按三元定义他应该“知道”C。可他并不知道：P 假而 C 真，只能说明得到工作的不是 Jones，而是另一个口袋里碰巧也有十枚硬币的人（本站从课件推出）。他的理由说的是 Jones，C 之所以真却跟 Jones 没关系。",
+              "en": "All three conditions are met, yet he doesn't know C. Since P is false but C is true, the man who will get the job is not Jones but someone else who also has ten coins in his pocket; Smith's reasons are about Jones, so what makes C true has nothing to do with them."
+            }
+          ],
+          "answer": {
+            "zh": "得到证成的真信念不一定是知识：三个条件不充分（p.28 的 Upshot）。",
+            "en": "Knowledge ≠ justified true belief: the three conditions aren't sufficient."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "用第 4 讲的工具看 Smith 的推理：从 P 到 C 是有效的（**valid**）：要是 P 真（Jones 得到工作、口袋里有十枚硬币），“得到工作的人有十枚硬币”就一定真。但 P 是假的，所以论证是有效但不可靠的（**valid but unsound**，第 5 讲 p.40 的判语）。第 4 讲 p.10：论证不可靠时，你对结论什么也没学到；C 碰巧为真，是运气。按 p.20 的定义，这个论证对 Smith 有理性说服力（他相信 P 是得到证成的，相信推理有效也是得到证成的）；可它不 sound，所以“sound 就能知道结论”那句帮不上他。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Adapted from the class survey on p.29, which also asked where you grew up: by Gettier's principles (p.28), does Smith know that the man who will get the job has ten coins in his pocket?",
+            "zh": "（改编自 p.29 的课堂调查：原题的选项还要你说明在哪里长大，答案因人而异，这里去掉了这一半。）按 Gettier 的原则（p.28），Smith 知道“会得到这份工作的那个人口袋里有十枚硬币”吗？"
+          },
+          "options": [
+            {
+              "en": "Yes.",
+              "zh": "知道。"
+            },
+            {
+              "en": "No.",
+              "zh": "不知道。"
+            },
+            {
+              "en": "Not sure.",
+              "zh": "不确定。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 No。p.28 原话：By Gettier's principles, Smith has a justified true belief in C, but he doesn't know C! p.30 的结论也是：Most people agree with Gettier's assessment. Yes 错：Smith 的确三条都满足，按经典三元定义他算“知道”，可这正是 Gettier 要推翻的；让 C 为真的东西和证成这个信念的东西不相连（p.31）。Not sure 在课堂调查里是正常的回答，但课件给了明确的判断。原题为什么还问你在哪里长大：p.30 的 2001 年研究发现，西方学生和东亚、南亚学生答得不一样；可后来（2013–2017）的研究发现，各个群体的多数人都否认这是知识。",
+            "en": "No. By Gettier's principles, Smith has a justified true belief in C, but he doesn't know C (p.28), and most people agree with Gettier's assessment (p.30). \"Yes\" is what the classical tripartite account would say, which is exactly what the case refutes; \"Not sure\" is a fine survey reply, but the slides give a verdict."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "别把 P 和 C 搞混：得到证成的假信念是 P（Jones 会得到工作……）；得到证成的真信念是 C（得到工作的那个人有十枚硬币）。"
+            },
+            {
+              "zh": "Smith 的推理是有效的，毛病不在逻辑，而在于让 C 为真的东西和证成 Smith 这个信念的东西不相连（p.31）。"
+            },
+            {
+              "zh": "Gettier 说三个条件“不充分”，没说它们“不必要”（p.31：may still be necessary）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "In Gettier's first case (p.28), which of Smith's beliefs is justified but false?",
+            "zh": "在 Gettier 的第一个案例里（p.28），Smith 的哪个信念得到证成、却是假的？"
+          },
+          "options": [
+            {
+              "en": "C) The man who will get the job has ten coins in his pocket.",
+              "zh": "C) 会得到工作的那个人口袋里有十枚硬币。"
+            },
+            {
+              "en": "P) Jones will get the job, and Jones has ten coins in his pocket.",
+              "zh": "P) Jones 会得到工作，而且 Jones 口袋里有十枚硬币。"
+            },
+            {
+              "en": "Both P and C",
+              "zh": "P 和 C 都是"
+            },
+            {
+              "en": "Neither P nor C",
+              "zh": "P 和 C 都不是"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B（P 那一句）。p.28 写得很清楚：Smith 对 P 有 justified (false) belief，对 C 有 justified true belief。A（C 那一句）错：C 是真的。“Both P and C”错：C 不是假的。“Neither P nor C”错：P 正是那个得到证成的假信念。",
+            "en": "B. P is the justified false belief; C is the justified true belief."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Using the course's terms, how should we assess Smith's argument from P to C?",
+            "zh": "用本课的术语，Smith 从 P 推出 C 的论证该怎么评价？"
+          },
+          "options": [
+            {
+              "en": "Valid and sound",
+              "zh": "有效，而且可靠"
+            },
+            {
+              "en": "Invalid but sound",
+              "zh": "无效，但可靠"
+            },
+            {
+              "en": "Valid but unsound, because P is false",
+              "zh": "有效，但不可靠，因为 P 是假的"
+            },
+            {
+              "en": "Invalid and unsound, because C is false",
+              "zh": "无效且不可靠，因为 C 是假的"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 Valid but unsound, because P is false。有效：要是 P 真，结论 C 就不可能假（p.27 的原则 (b) 也说 Smith 是 validly deduce）。不可靠：sound 要求有效＋前提全真（第 4 讲 p.9），而 P 是假的。Valid and sound 错在 P 是假的。Invalid but sound 错：这个推理是有效的；而且演绎可靠本来就要求有效（第 4 讲 p.9）。Invalid and unsound, because C is false 错：推理有效，而且结论 C 是真的。",
+            "en": "Valid but unsound: if P were true, C would have to be true, so the argument is valid; but P is false, so it is unsound."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11-what-gettier-cases-show",
+      "title": {
+        "zh": "普通人怎么看、Gettier 案例的定义、之后怎么修改知识的定义",
+        "en": "What people think, what Gettier cases show, and knowledge after Gettier"
+      },
+      "slides": "30-33",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "研究者拿类似的案例去问普通人（p.30）。p.29 的调查题问你在哪里长大，原因就在这里：2001 年的一项研究发现，西方学生和东亚、南亚学生的回答不一样。可后来（2013–2017）的研究发现，各个群体的多数人其实都否认这是知识。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.30）",
+            "en": "Course wording (p.30)"
+          },
+          "items": [
+            {
+              "en": "Bob believes that his friend Jill drives an American car, because she has driven a Buick for years. Her Buick was stolen, and she replaced it with a Pontiac, another American car. Does Bob really know that Jill drives an American car?",
+              "zh": "Bob 相信他的朋友 Jill 开美国车，因为她开 Buick 好多年了。她的 Buick 被偷了，她换了一辆 Pontiac，也是美国车。Bob 真的知道 Jill 开美国车吗？"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "Bob 和 Jill：也是一个 Gettier 案例（本站拆解）",
+            "en": "Bob and Jill: another Gettier case"
+          },
+          "steps": [
+            {
+              "zh": "信念：Bob 相信 Jill 开美国车。",
+              "en": "Belief: Bob believes that Jill drives an American car."
+            },
+            {
+              "zh": "证成：Jill 开 Buick 开了好几年（Buick 是美国车）。",
+              "en": "Justification: Jill has driven a Buick for years."
+            },
+            {
+              "zh": "真：Jill 现在开的 Pontiac 也是美国车，所以 Bob 的信念是真的。",
+              "en": "Truth: her new Pontiac is also an American car, so the belief is true."
+            },
+            {
+              "zh": "但让它为真的是 Pontiac，证成它的却是那辆已经被偷的 Buick：让它为真的东西和证成它的东西不相连。所以是“只是相信”（only believes），不是“真的知道”（really knows）。",
+              "en": "But what makes it true (the Pontiac) is unconnected with what justifies it (the Buick), so Bob only believes it."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Study",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "Weinberg, Nichols, and Stich (2001)",
+              "74% of Western students said \"only believes.\" Most East and South Asian students said \"really knows.\""
+            ],
+            [
+              "Later studies (2013–2017)",
+              "Most people in every group, and in Brazil, India, Japan, and the US, denied knowledge."
+            ]
+          ],
+          "caption": {
+            "zh": "p.30 的表。结论（Upshot）：Most people agree with Gettier's assessment.（大多数人同意 Gettier 的判断。）",
+            "en": "The table on p.30. Upshot: Most people agree with Gettier's assessment."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.31）",
+            "en": "Course wording (p.31)"
+          },
+          "items": [
+            {
+              "en": "Gettier Case: A case in which someone has a justified true belief that isn't knowledge because what makes the belief true is unconnected with what justifies it.",
+              "zh": "Gettier 案例：某人有一个得到证成的真信念，却不是知识，因为让这个信念为真的东西，和证成它的东西，没有联系。"
+            },
+            {
+              "en": "The three conditions aren't sufficient for knowledge, but may still be necessary.",
+              "zh": "三个条件对知识来说不充分，但可能仍然是必要的。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "对照（本站）",
+            "Smith（p.28）",
+            "Bob（p.30）"
+          ],
+          "rows": [
+            [
+              "证成信念的东西 what justifies it",
+              "总裁告诉他的 P：Jones 会得到工作，而且 Jones 口袋里有十枚硬币",
+              "Jill 开 Buick 开了好几年"
+            ],
+            [
+              "让信念为真的东西 what makes it true",
+              "得到工作的那个人口袋里有十枚硬币，而他不是 Jones（P 假而 C 真，只能如此）",
+              "Jill 现在开的 Pontiac"
+            ],
+            [
+              "两者有联系吗？",
+              "没有（unconnected）",
+              "没有（unconnected）"
+            ]
+          ],
+          "caption": {
+            "zh": "用 p.31 的定义对照两个案例（Smith 一列第二行是本站从 p.28 推出的）。",
+            "en": "Applying the p.31 definition to both cases; the second Smith cell is our inference from p.28."
+          }
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "safety",
+              "zh": "安全性",
+              "hint": "信念不会“很容易就是假的”。"
+            },
+            {
+              "en": "sensitivity",
+              "zh": "敏感性",
+              "hint": "如果它是假的，你就不会相信它。"
+            },
+            {
+              "en": "deviant (causal link)",
+              "zh": "偏离正轨的（因果联系）",
+              "hint": "不是正常的那种因果联系。"
+            },
+            {
+              "en": "fallible",
+              "zh": "可错的",
+              "hint": "可能出错的。"
+            },
+            {
+              "en": "primitive concept",
+              "zh": "基本概念",
+              "hint": "不能再拆成更简单部分的概念。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.32–33）",
+            "en": "Course wording (p.32-33)"
+          },
+          "items": [
+            {
+              "en": "How should we modify our account of knowledge to handle Gettier cases?",
+              "zh": "（p.32 的课堂提问）我们该怎样修改知识的定义，来应对 Gettier 案例？"
+            },
+            {
+              "en": "Anti-luck conditions: Beliefs can't be based on false beliefs, couldn't have been easily false (safety), or you wouldn't have held the belief if it were false (sensitivity).",
+              "zh": "反运气条件：信念不能建立在假信念上；或者不能是“很容易就会假”的（安全性）；或者“如果它是假的，你就不会相信它”（敏感性）。"
+            },
+            {
+              "en": "Externalism: The causal link between P and C is deviant and so P doesn't justify C.",
+              "zh": "外在主义：P 和 C 之间的因果联系偏离了正轨，所以 P 并不证成 C。"
+            },
+            {
+              "en": "Fallibilism: The belief is knowledge, it's just that the justification is fallible.",
+              "zh": "可错论：这个信念就是知识，只不过它的证成是可错的。"
+            },
+            {
+              "en": "Knowledge First: Knowledge is a primitive concept that can't be analyzed into conditions.",
+              "zh": "知识优先：知识是一个基本概念，不能被拆解成几个条件。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "四种回应对 Smith 案怎么说（本站解读）：反运气条件（**anti-luck conditions**）：C 建立在假的 P 上，所以不是知识。外在主义（**externalism**）：P 和 C 的因果联系偏离正轨，P 其实没有证成 C。可错论（**fallibilism**）：干脆承认 Smith 知道 C，只是证成可错（这和 p.30 多数人的判断相反）。知识优先（**knowledge first**）：别再用几个条件去定义知识。p.33 还说，想多学知识论可以修 PHL103 或 PHL333。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "What is a Gettier case? Use Gettier's first case (p.28) to explain why justified true belief isn't always knowledge, and give one way to modify the account of knowledge (p.33).",
+            "zh": "什么是 Gettier 案例？用 Gettier 的第一个案例（p.28）说明为什么得到证成的真信念不一定是知识，并给出一种修改知识定义的办法（p.33）。"
+          },
+          "answer": {
+            "en": "A Gettier case is a case in which someone has a justified true belief that isn't knowledge because what makes the belief true is unconnected with what justifies it. In Gettier's first case, Smith has a justified (false) belief in P because the company's president told him, and he validly deduces C from it:\nP) Jones will get the job, and Jones has ten coins in his pocket.\n--------\nC) The man who will get the job has ten coins in his pocket.\nBy Gettier's principles, Smith has a justified true belief in C, but he doesn't know C. Since P is false but C is true, the man who will get the job is not Jones, yet he also has ten coins in his pocket, so what makes C true is unconnected with Smith's reasons, which are about Jones. So the three conditions aren't sufficient for knowledge, though they may still be necessary; one response is an anti-luck condition: beliefs can't be based on false beliefs.",
+            "zh": "得分点：① Gettier case 的定义（p.31 原话，关键词 unconnected）；② 写出 Smith 的推理（P 和 C 用标准形式）：P 得到证成但是假的，C 是从 P 有效推出的，所以 Smith 对 C 有 justified true belief；③ 为什么不是知识：P 假而 C 真，说明得到工作的不是 Jones，可那个人也有十枚硬币，让 C 为真的东西和 Smith 关于 Jones 的理由不相连；④ 结论：三个条件不充分（但可能仍然必要）；⑤ 一种修改：反运气条件、外在主义、可错论或知识优先，任选一个，用 p.33 的话写清楚。Gettier 原文里得到工作的是谁（上一节的补充）不必写。"
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "外在主义在本讲出现两次：p.25 是回应怀疑论（可靠过程给外在证成）；p.33 是回应 Gettier（P 和 C 的因果联系偏离，P 不证成 C）。看清题目问的是哪一个。"
+            },
+            {
+              "zh": "Gettier 案例的关键词是 unconnected：光说“他运气好”不够，要说清“让信念为真的东西”和“证成信念的东西”不是一回事。"
+            },
+            {
+              "zh": "p.30 的结果别记反：2001 年的研究里，74% 的西方学生说 only believes，多数东亚和南亚学生说 really knows；后来（2013–2017）的研究里，各个群体的多数人都否认是知识。"
+            },
+            {
+              "zh": "四种回应里，只有可错论（fallibilism）说 Gettier 案例里的信念“是知识”。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "According to p.31, what do Gettier cases show?",
+            "zh": "按 p.31，Gettier 案例说明了什么？"
+          },
+          "options": [
+            {
+              "en": "The three conditions aren't sufficient for knowledge, but may still be necessary.",
+              "zh": "三个条件不充分，但可能仍然必要。"
+            },
+            {
+              "en": "The three conditions aren't necessary for knowledge.",
+              "zh": "三个条件都不是必要的。"
+            },
+            {
+              "en": "Nothing, or at least very little, can be known.",
+              "zh": "什么都不能知道，或者能知道的很少。"
+            },
+            {
+              "en": "Justification is not needed for knowledge.",
+              "zh": "知识不需要证成。"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A（p.31 原话）。“aren't necessary”说反了：Gettier 攻击的是“充分”，课件说三个条件可能仍然必要。“Nothing, or at least very little, can be known”是怀疑论的定义（p.23），不是 Gettier 的结论。“Justification is not needed”也错：Gettier 案例里的信念是得到证成的，问题是得到证成还不够。",
+            "en": "A (p.31). \"Aren't necessary\" reverses it; \"nothing can be known\" is the definition of skepticism (p.23); the cases don't say justification is unneeded."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "In Weinberg, Nichols, and Stich (2001), what did 74% of Western students say about Bob (p.30)?",
+            "zh": "在 Weinberg, Nichols, and Stich（2001）的研究里，74% 的西方学生怎么说 Bob（p.30）？"
+          },
+          "options": [
+            {
+              "en": "\"really knows\"",
+              "zh": "真的知道"
+            },
+            {
+              "en": "\"only believes\"",
+              "zh": "只是相信"
+            },
+            {
+              "en": "\"doesn't believe\"",
+              "zh": "不相信"
+            },
+            {
+              "en": "\"not sure\"",
+              "zh": "不确定"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B：74% 的西方学生说 only believes。说 really knows 的是多数东亚和南亚学生。doesn't believe 和 not sure 都不是表里的说法。后来（2013–2017）的研究发现各个群体的多数人都否认是知识，所以 p.30 的结论是：大多数人同意 Gettier。",
+            "en": "B. In that study most East and South Asian students said \"really knows\"; later studies found that most people in every group denied knowledge."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"The belief is knowledge, it's just that the justification is fallible.\" Which response to Gettier is this (p.33)?",
+            "zh": "“这个信念就是知识，只不过证成是可错的。”这是哪种对 Gettier 的回应（p.33）？"
+          },
+          "options": [
+            {
+              "en": "Anti-luck conditions",
+              "zh": "反运气条件"
+            },
+            {
+              "en": "Externalism",
+              "zh": "外在主义"
+            },
+            {
+              "en": "Fallibilism",
+              "zh": "可错论"
+            },
+            {
+              "en": "Knowledge First",
+              "zh": "知识优先"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C（Fallibilism）。Anti-luck conditions 给知识加“不能靠运气”的条件（不能建立在假信念上、safety、sensitivity）；Externalism 说 P 和 C 的因果联系偏离，所以 P 不证成 C；Knowledge First 说知识是基本概念，不能拆成条件。四种回应里只有可错论承认 Gettier 案例里的信念是知识。",
+            "en": "C. Only fallibilism says that the belief is knowledge."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s12-summary-course-review",
+      "title": {
+        "zh": "本讲总结、全课地图和期末安排",
+        "en": "Summary, the course in four questions, and the final"
+      },
+      "slides": "34-38",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.34 是本讲总结，p.35 把整门课收成四个问题，p.36–38 是期末题型、怎么准备和接下来的安排。下面照抄课件方便核对；每部分怎么答、时间怎么分，见“期末复习 1”（考试攻略）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.34）",
+            "en": "Course wording (p.34)"
+          },
+          "items": [
+            {
+              "en": "Indexical and implicitly speaker-relative sentences express different propositions in different contexts.",
+              "zh": "含索引词的句子和隐含说话人相对的句子，在不同语境里表达不同的命题。"
+            },
+            {
+              "en": "Genuine disagreement vs. apparent disagreement.",
+              "zh": "真分歧 vs 表面分歧。"
+            },
+            {
+              "en": "Moral relativism rules out genuine moral disagreement and moral progress.",
+              "zh": "道德相对主义排除了真正的道德分歧和道德进步。"
+            },
+            {
+              "en": "On the classical tripartite account, knowledge is justified true belief.",
+              "zh": "按经典三元定义，知识就是得到证成的真信念。"
+            },
+            {
+              "en": "Justification may be infinitist, coherentist, or foundationalist. Each faces problems that motivate skepticism.",
+              "zh": "证成可能是无穷主义的、融贯主义的或基础主义的；每种都有问题，这些问题推动了怀疑论。"
+            },
+            {
+              "en": "Gettier cases show that justified true belief isn't always knowledge.",
+              "zh": "Gettier 案例说明，得到证成的真信念不一定是知识。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Questions（p.35）",
+            "Analysis",
+            "Lectures",
+            "本站单元"
+          ],
+          "rows": [
+            [
+              "Is this person making an argument?",
+              "Tell arguments from assertions, explanations, and rhetorical ploys",
+              "2–3",
+              "期末复习 2、3"
+            ],
+            [
+              "If so, what's their argument?",
+              "Put it charitably in standard form",
+              "2–4, 6",
+              "期末复习 2、3、4、6"
+            ],
+            [
+              "Are the reasons true or supported by the evidence?",
+              "Assess premises, causal and statistical claims, and your own biases",
+              "7–8, 10–11",
+              "期末复习 8、10、11（第 7 讲的课件本站没有）"
+            ],
+            [
+              "Do the reasons actually support the belief?",
+              "Test validity and inductive force, and identify fallacies",
+              "4–5, 7, 9",
+              "期末复习 4、5、9（第 7 讲同上）"
+            ]
+          ],
+          "caption": {
+            "zh": "p.35：全课四个问题（前三列照抄课件，最后一列是本站对应的复习单元）。",
+            "en": "The course in four questions (p.35); the last column maps each row to this site's units."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "第 11 讲属于第三问：理由是真的吗、有证据支持吗？本站的理解：长答题评价论证时，除了看推理有没有效（第四问），还要看前提可不可信；这一讲的真、信念、证成和知识，就是谈“前提可不可信”的词。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Part",
+            "Questions",
+            "Marks",
+            "Suggested time"
+          ],
+          "rows": [
+            [
+              "A. Multiple choice",
+              "30",
+              "30",
+              "40 minutes"
+            ],
+            [
+              "B. Short answer",
+              "7",
+              "30",
+              "45 minutes"
+            ],
+            [
+              "C. Long answer",
+              "2 passages",
+              "40",
+              "60 minutes"
+            ],
+            [
+              "Total",
+              "",
+              "100",
+              "145 minutes"
+            ]
+          ],
+          "caption": {
+            "zh": "p.36 的期末题型表 Final Exam Format（照抄课件；Total 一行课件没写题数）。p.38 写明：Thursday, December 17 — Final Exam, 1–4pm in Gym C (Check schedule)。p.38 前三行是 12 月 4 日的 Application Session、12 月 8 日停课（Monday make-up day）、12 月 9 日的 Exam Jam Review Session，都已过去。",
+            "en": "Final Exam Format (p.36). p.38: Thursday, December 17 — Final Exam, 1–4pm in Gym C (Check schedule)."
+          }
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "title": {
+            "zh": "怎么准备期末（p.37 课件原话）",
+            "en": "Preparing for the Final Exam (p.37)"
+          },
+          "items": [
+            {
+              "en": "Review the slides (concepts, RATs, questions).",
+              "zh": "复习课件（概念、RAT、课上的问题）。"
+            },
+            {
+              "en": "Review the worksheets.",
+              "zh": "复习 worksheet。"
+            },
+            {
+              "en": "Do practice questions on Quercus.",
+              "zh": "做 Quercus 上的练习题。"
+            },
+            {
+              "en": "Do textbook questions.",
+              "zh": "做课本上的题。"
+            },
+            {
+              "en": "Read some letters to the editor and practice reconstructing them.",
+              "zh": "读几封读者来信（letters to the editor），练习重构它们（写成标准形式）。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "容易混的一对",
+            "一句话分清"
+          ],
+          "rows": [
+            [
+              "genuine vs apparent disagreement",
+              "同一个命题一肯定一否认 vs 其实是不同的命题"
+            ],
+            [
+              "lacking belief vs disbelief",
+              "没有“相信 X” vs 相信 X 是假的（要拿证据）"
+            ],
+            [
+              "suspend judgment vs no attitude",
+              "想过但证据不够 vs 压根没想过"
+            ],
+            [
+              "justified vs true",
+              "得到证成的信念也可能是假的（p.18）"
+            ],
+            [
+              "rationally persuasive vs sound",
+              "相信前提和有效性是得到证成的 vs 有效＋前提真的为真"
+            ],
+            [
+              "structures of justification vs responses to skepticism",
+              "infinitism / coherentism / foundationalism vs contextualism / externalism / abductivism"
+            ],
+            [
+              "not sufficient vs not necessary",
+              "Gettier：三个条件不充分，但可能仍然必要"
+            ],
+            [
+              "externalism (p.25) vs externalism (p.33)",
+              "回应怀疑论：可靠过程给外在证成 vs 回应 Gettier：因果联系偏离，P 不证成 C"
+            ]
+          ],
+          "caption": {
+            "zh": "本讲最容易在选择题里丢分的几对（本站整理）。",
+            "en": "Pairs from this lecture that are easy to mix up (our list)."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "考前复习顺序（本站建议，不代表考试范围）：先背 p.17 三元定义和 p.31 Gettier case 定义，会讲 Smith 案；再看 p.6 真分歧和表面分歧、p.12 lacking belief、p.22 三种结构的问题，最后认清 p.25 和 p.33 各种回应的名字。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "Which statement matches the Lecture 11 summary (p.34)?",
+            "zh": "哪句话和第 11 讲的总结（p.34）一致？"
+          },
+          "options": [
+            {
+              "en": "Indexical sentences express the same proposition in every context.",
+              "zh": "含索引词的句子在任何语境里都表达同一个命题。"
+            },
+            {
+              "en": "Moral relativism explains moral progress.",
+              "zh": "道德相对主义解释了道德进步。"
+            },
+            {
+              "en": "Coherentism faces no problems.",
+              "zh": "融贯主义没有任何问题。"
+            },
+            {
+              "en": "Gettier cases show that justified true belief isn't always knowledge.",
+              "zh": "Gettier 案例说明得到证成的真信念不一定是知识。"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D（p.34 最后一条）。A 反了：在不同语境里表达不同的命题。B 反了：相对主义排除了道德进步。C 错：每种结构都有问题，这些问题推动了怀疑论。",
+            "en": "D. A, B and C each reverse a line of the summary."
+          }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "en": "An indexical is a word whose referent depends on the context; a sentence is implicitly speaker-relative when it involves a relation to the person who utters it without saying so.",
+      "zh": "索引词：所指取决于语境的词；隐含说话人相对：句子暗中和说话人有关，却没有明说。"
+    },
+    {
+      "en": "A genuine disagreement occurs when one person asserts a proposition and another person denies that exact same proposition; if they're discussing different propositions, it's only an apparent disagreement.",
+      "zh": "真分歧：同一个命题，一个断言、一个否认；说的是不同命题，就只是表面分歧。"
+    },
+    {
+      "en": "\"That's true for you, but not for me\" is fine if it only reports beliefs, but in a genuine disagreement it violates the law of non-contradiction: a proposition can't be both true and false at the same time in the same sense.",
+      "zh": "“对你真、对我不真”只报告信念时没问题；真分歧时违反不矛盾律：命题不能在同一时间、同一意义上既真又假。"
+    },
+    {
+      "en": "An opinion on a factual question is a claim that something is true, and in science theories are well-developed claims that have some evidential support.",
+      "zh": "事实问题上的看法是“某事为真”的主张；科学里的理论是有一定证据支持的成熟说法。"
+    },
+    {
+      "en": "Moral relativism makes a moral claim relative to the speaker or their culture, so it rules out genuine moral disagreement and moral progress.",
+      "zh": "道德相对主义让道德判断相对于说话人或其文化，于是排除了真正的道德分歧和道德进步。"
+    },
+    {
+      "en": "Not believing X is different from believing that X is false; beliefs are involuntary, can be conscious or unconscious, are more readily revealed by actions than words, and come in degrees.",
+      "zh": "不相信 X ≠ 相信 X 是假的；信念不由自主、可以无意识、行动比言语更能暴露它、有程度之分。"
+    },
+    {
+      "en": "On the classical tripartite account, S knows that P iff S believes that P, P is true, and S is justified in believing that P.",
+      "zh": "三元定义：S 知道 P，当且仅当 S 相信 P、P 为真、S 相信 P 是得到证成的。"
+    },
+    {
+      "en": "Justification is the degree to which a person is entitled to believe that a proposition is true, and you can have a justified false belief.",
+      "zh": "证成是一个人有资格相信某命题为真的程度；得到证成的信念也可能是假的。"
+    },
+    {
+      "en": "Justification may be infinitist, coherentist, or foundationalist; each faces a problem, and these problems motivate skepticism, the view that nothing, or at least very little, can be known.",
+      "zh": "证成的结构：无穷主义、融贯主义、基础主义，各有问题，推动了怀疑论（什么都不能知道，或能知道的很少）。"
+    },
+    {
+      "en": "A Gettier case is a case in which someone has a justified true belief that isn't knowledge because what makes the belief true is unconnected with what justifies it, so the three conditions aren't sufficient for knowledge.",
+      "zh": "Gettier 案例：某人有得到证成的真信念，却不是知识，因为让它为真的东西和证成它的东西没有联系；所以三个条件不充分。"
+    }
+  ],
+  "examFocus": [
+    {
+      "en": "Classify a sentence as indexical, implicitly relative or implicitly speaker-relative.",
+      "zh": "适合出选择题：给一句话，判断是 indexical、implicitly relative 还是 implicitly speaker-relative（p.5 的表）。",
+      "sectionId": "s02-indexicals-speaker-relativity"
+    },
+    {
+      "en": "Distinguish genuine from apparent disagreement with examples, and explain when \"true for you\" violates the law of non-contradiction.",
+      "zh": "简答题“区分两个概念”的典型题：定义＋各举一个例子＋不矛盾律。",
+      "sectionId": "s03-genuine-apparent-disagreement"
+    },
+    {
+      "en": "Define moral relativism and state its two strange consequences.",
+      "zh": "定义＋两个怪结论（不是真分歧；没有道德进步），适合简答题。",
+      "sectionId": "s05-moral-relativism"
+    },
+    {
+      "en": "Distinguish lacking belief from believing that X is false; name the four stances towards a proposition.",
+      "zh": "p.12 的区分和 p.11 的四种立场，适合选择题。",
+      "sectionId": "s06-belief"
+    },
+    {
+      "en": "State the classical tripartite account and explain why true belief isn't sufficient for knowledge.",
+      "zh": "三元定义要能原样写出；幸运饼干说明真＋信不够。",
+      "sectionId": "s07-knowledge-tripartite"
+    },
+    {
+      "en": "Explain rational persuasiveness and why it differs from soundness; list the three ways a belief can lack justification.",
+      "zh": "说服力 vs 可靠性；缺少证成的三种情况。",
+      "sectionId": "s08-justification"
+    },
+    {
+      "en": "Match infinitism, coherentism and foundationalism to their problems; define skepticism and name the responses to it.",
+      "zh": "结构和问题配对、怀疑论定义、三种回应的名字，都很适合出选择题。",
+      "sectionId": "s09-structures-skepticism"
+    },
+    {
+      "en": "Explain Gettier's first case: why Smith has a justified true belief in C but doesn't know it.",
+      "zh": "很适合出简答题：用 Smith 案说明知识 ≠ 得到证成的真信念。",
+      "sectionId": "s10-gettier-first-case"
+    },
+    {
+      "en": "Define a Gettier case and name the responses to Gettier (anti-luck conditions, externalism, fallibilism, knowledge first).",
+      "zh": "p.31 的定义要会写；p.33 四种回应要能对上号。",
+      "sectionId": "s11-what-gettier-cases-show"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import { announcementChannels } from '../core/text/course-channels.js';
 import { segmented, setSegmentedValue } from '../components/controls/segmented.js';
 import { themeToggle } from '../components/controls/theme-toggle.js';
 import { revealToggle } from './language-reveal.js';
+import { courseFeatures, offers } from '../core/data/course-features.js';
 import { NAV_ITEMS } from './routes.js';
 
 const LANGUAGE_OPTIONS = [
@@ -35,8 +36,9 @@ function trackHeaderHeight(header) {
 
 export function createShell(root, { course, studyRoot, preferences }) {
   const navLinks = new Map();
+  const features = courseFeatures(course);
   const nav = h('nav', { class: 'shell-nav', 'aria-label': '课程导航 Course navigation' },
-    h('div', { class: 'shell-nav__inner' }, NAV_ITEMS.map((item) => {
+    h('div', { class: 'shell-nav__inner' }, NAV_ITEMS.filter((item) => offers(features, item.needs)).map((item) => {
       const link = h('a', { class: 'shell-nav__link', href: item.href },
         icon(item.iconName, { size: 16 }),
         h('span', { class: 'shell-nav__zh', lang: 'zh-CN' }, item.zh),

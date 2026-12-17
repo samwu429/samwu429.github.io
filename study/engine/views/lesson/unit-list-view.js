@@ -1,7 +1,8 @@
 /**
  * Lesson index (#/learn): a "continue" banner, overall progress, then the unit cards grouped by kind
- * (lectures or modules, labs...) with their branch, section progress and links to learn or practise each unit.
- * 课程目录页（#/learn）：“继续学习”横幅、总进度，然后是按类型分组的单元卡片（讲课或模块、实验等），
+ * (final review first, then lectures or modules, guest lectures, labs...) with their branch, section progress and
+ * links to learn or practise each unit.
+ * 课程目录页（#/learn）：“继续学习”横幅、总进度，然后是按类型分组的单元卡片（期末复习在最前，然后是讲课或模块、客座讲座、实验等），
  * 显示所属方向、小节进度以及学习、练习入口。
  */
 import { h, replaceContent } from '../../core/dom/element.js';
@@ -67,14 +68,23 @@ function unitCard(unit, { progress, branches }) {
         size: 'sm',
         ariaLabel: `开始学习 Learn: ${plainTitle}`,
       }),
-      linkButton({
+      // A unit without a question bank (no "practice" file in course.json) has nothing to practise.
+      // 没有题库的单元（course.json 中没有 "practice" 文件）没有可练的题，不显示练习按钮。
+      unit.practice ? linkButton({
         label: '练习 Practice',
         href: practiceHref(unit.id),
         iconName: 'pencil',
         size: 'sm',
         ariaLabel: `练习 Practice: ${plainTitle}`,
-      }))));
+      }) : null)));
 }
+
+// One line under a group heading that says what the group is for; only kinds that need it have one.
+// 分组标题下的一行说明，讲清这一组的用途；只有需要说明的类型才有。
+const GROUP_INTROS = Object.freeze({
+  final: '考前从这里开始：这一组按期末考试的方式复习整门课。Start here before the final exam: these units review the course the way the exam tests it.',
+  guest: '客座嘉宾在讲课时间做的讲座。是否考、考多少，以老师在课程官方渠道的说明为准。Talks by guest speakers; check the course announcements for whether they are tested.',
+});
 
 function overallProgress(units, progress) {
   let done = 0;
@@ -158,10 +168,12 @@ export async function render(container, context) {
     overallProgress(units, context.progress),
     groups.length ? groups.map((group) => {
       const headingId = `unit-list-group-${group.kind}`;
-      return h('section', { class: 'unit-list__group', 'aria-labelledby': headingId },
+      const intro = GROUP_INTROS[group.kind];
+      return h('section', { class: ['unit-list__group', `unit-list__group--${group.kind}`], 'aria-labelledby': headingId },
         h('h2', { class: ['section-heading', 'unit-list__group-title'], id: headingId },
           biTitle(group.title),
           h('span', { class: 'unit-list__group-count' }, `${group.units.length}`)),
+        intro ? h('p', { class: 'unit-list__group-intro' }, intro) : null,
         h('ul', { class: 'unit-list__grid', role: 'list' }, group.units.map((unit) => unitCard(unit, { progress: context.progress, branches }))));
     }) : emptyState({ title: '还没有课程内容 No lessons yet', body: '课程内容正在准备中。Lessons are being prepared.' })));
 

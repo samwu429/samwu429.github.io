@@ -1,0 +1,1900 @@
+{
+  "id": "final08",
+  "kind": "final",
+  "number": 8,
+  "title": {
+    "zh": "第 8 讲 因果与统计推理",
+    "en": "Lecture 8: Causal and Statistical Reasoning"
+  },
+  "sources": [
+    {
+      "file": "2026C_PHL239_8_Causation_Statistics.pdf",
+      "pages": 37
+    }
+  ],
+  "estimatedMinutes": 45,
+  "oneLiner": {
+    "zh": "很多日常论证的结论是“X 导致 Y”，证据常常是统计数字。本单元按第 8 讲的顺序讲：因果结论怎么论证（列出可能的原因，排除其他的）；为什么相关不等于因果（还可能是反向因果、混杂因素或巧合）；显著性检验、Hill 的九个观点、随机对照试验各排除哪一种；以及读统计数字的三个坑：相对风险、检出、误差范围。",
+    "en": "Many everyday arguments conclude that X causes Y, often from statistics. This unit follows Lecture 8: how to argue for a cause, why a correlation alone doesn't establish causation, what significance tests, Hill's viewpoints and RCTs each rule out, and how to read risk figures, detection rates and margins of error."
+  },
+  "outcomes": [
+    {
+      "zh": "能用因果论证模式重构“X 导致 Y”的论证，补出隐含的“可能原因”前提，并通过找出被漏掉的原因来批评它。",
+      "en": "Reconstruct an argument for a cause with the causal argument pattern, supply its implicit list of possible causes, and criticize it by naming a cause it leaves out."
+    },
+    {
+      "zh": "能解释为什么相关不能证明因果，说出另外三种可能：反向因果、混杂因素、巧合。",
+      "en": "Explain why a correlation doesn't establish causation, naming the other three possibilities: reverse causation, a confounder and coincidence."
+    },
+    {
+      "zh": "能说出显著性检验、Hill 的观点和随机对照试验各处理哪一种对手解释，以及 p 值的三个问题。",
+      "en": "Say which rival explanation significance tests, Hill's viewpoints and randomized controlled trials each address, and give the three problems with p values."
+    },
+    {
+      "zh": "能正确读统计数字：算出绝对变化和相对变化，区分发病和检出，读懂误差范围。",
+      "en": "Read reported statistics correctly: compute absolute and relative changes, tell incidence from detection, and read a margin of error."
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01-plan-for-today",
+      "title": {
+        "zh": "本讲地图：RAT 页和今天的计划",
+        "en": "Map of the lecture: the RAT page and the plan for today"
+      },
+      "slides": "1-3",
+      "level": "extra",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第 8 讲（2026 年 11 月 10 日）讲因果与统计推理（**causal and statistical reasoning**）。课件里 RAT（**Readiness Assessment Test**，课前小测）那一部分只有一页标题，没有题目，所以本讲没有 RAT 题可练。讲课中间的 6 道课堂题（**Question**）本单元全部做成了小测验。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.3）",
+            "en": "Course wording (p.3)"
+          },
+          "items": [
+            {
+              "zh": "到目前为止，我们学了怎样重构论证，以及怎样评价论证的逻辑和前提。",
+              "en": "So far, we've learned to reconstruct arguments and to assess their logic and their premises."
+            },
+            {
+              "zh": "很多日常论证的结论是因果结论“X 导致 Y”，而支持它的证据常常是统计数字。",
+              "en": "Many everyday arguments have a causal conclusion, X causes Y, and the evidence for it is often statistical."
+            },
+            {
+              "zh": "今天讲四件事：因果断言说的是什么；为什么相关不能确立因果；怎样排除其他可能；怎样读报道里的统计数字。",
+              "en": "Today, we'll look at what a causal claim says, why a correlation doesn't establish one, how to rule out the alternatives, and how to read reported statistics."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "先说清两个词：因果结论（**causal conclusion**）＝结论说“某事导致某事”；统计（**statistics**）＝从很多人、很多次里数出来的数字，比如百分比。第 11 讲 p.35 把第 8 讲归在“理由是真的吗、有证据支持吗”（**Are the reasons true or supported by the evidence?**）这一问下：本讲教的是怎样评价前提（**premise**，论证给出的理由）里的因果和统计说法。"
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "p.3 的四个问题，在本单元哪几节",
+            "en": "The four questions of p.3 and where this unit teaches them"
+          },
+          "items": [
+            {
+              "zh": "因果断言说的是什么（p.4–9）→ s02、s03",
+              "en": "What a causal claim says (p.4-9): s02, s03"
+            },
+            {
+              "zh": "为什么相关不能确立因果（p.10–14）→ s04、s05",
+              "en": "Why a correlation doesn't establish causation (p.10-14): s04, s05"
+            },
+            {
+              "zh": "怎样排除其他可能：显著性检验、Hill 的观点、随机对照试验（p.15–23）→ s06–s08",
+              "en": "How to rule out the alternatives: significance tests, Hill's viewpoints, RCTs (p.15-23): s06-s08"
+            },
+            {
+              "zh": "怎样读统计数字：风险、检出、误差范围（p.24–30）→ s09、s10",
+              "en": "How to read reported statistics: risk, detection, the margin of error (p.24-30): s09, s10"
+            },
+            {
+              "zh": "总结（p.31）和长答题演练 → s11",
+              "en": "Summary (p.31) and a Part C practice: s11"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "考前先背三句课件原话：① X causes Y means that X raises the probability of Y.（p.31）② Causation entails correlation. Correlation doesn't entail causation.（p.11）③ \"Within the margin of error\" doesn't mean \"tied.\"（p.31）然后把 6 道课堂题都做一遍，每道题都要能说出“其他选项错在哪”。"
+        }
+      ]
+    },
+    {
+      "id": "s02-causal-argument-pattern",
+      "title": {
+        "zh": "因果论证模式：把“为什么”当结论来论证",
+        "en": "The causal argument pattern: arguing for an explanation"
+      },
+      "slides": "4-6",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "先复习第 2 讲：解释（**explanation**）回答“为什么会这样”，给出原因，而被解释的那件事大家已经当真了（**taken for granted**）。论证（**argument**）是给出理由（前提 **premise**），去支持一个还需要证明的说法（结论 **conclusion**）。第 8 讲 p.4 的新意：有些论证的结论本身就是一个解释。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（第 2 讲 p.12；第 8 讲 p.4）",
+            "en": "Course wording (Lecture 2, p.12; Lecture 8, p.4)"
+          },
+          "items": [
+            {
+              "zh": "解释：通过给出某个事实或事件的原因，来回答它为什么是这样、为什么会发生。（第 2 讲 p.12）",
+              "en": "Explanation: An attempt to answer why something is so or happened by giving the cause of that fact or event."
+            },
+            {
+              "zh": "解释给出的是一件“大家已经当真”的事情的原因。（p.4）",
+              "en": "An explanation gives the cause of something that's taken for granted (Lecture 2)."
+            },
+            {
+              "zh": "有些论证的结论就是一个解释。（p.4）",
+              "en": "Some arguments have an explanation as their conclusion."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "手机电池的例子（p.4）",
+            "en": "The phone battery (p.4)"
+          },
+          "steps": [
+            {
+              "zh": "原文：“My phone's battery has been dying by noon. The screen isn't too bright, and I haven't installed any new apps. So last week's software update is what's draining it.”",
+              "en": "My phone's battery has been dying by noon. The screen isn't too bright, and I haven't installed any new apps. So last week's software update is what's draining it."
+            },
+            {
+              "zh": "电池到中午就没电：这件事没人怀疑（Nobody doubts that the battery is draining）。它是大家同意的事实（**agreed fact**）。",
+              "en": "Nobody doubts that the battery is draining: that is the agreed fact."
+            },
+            {
+              "zh": "说话人要证明的是“为什么”（The arguer is trying to show why）：是上周的系统更新在耗电。",
+              "en": "The arguer is trying to show why: last week's update is draining it."
+            },
+            {
+              "zh": "他给了理由：排除了屏幕太亮、装了新 App 这两个可能的原因。有理由在支持“原因是更新”，所以这是论证，结论是一个解释。",
+              "en": "Reasons are given for the cause (two other causes are ruled out), so this is an argument whose conclusion is an explanation."
+            }
+          ],
+          "answer": {
+            "zh": "事实本身不需要证明；需要证明的是“原因是什么”。",
+            "en": "The fact needs no argument; the cause does."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话：因果论证模式（p.5）",
+            "en": "Course wording: the causal argument pattern (p.5)"
+          },
+          "items": [
+            {
+              "zh": "P1) 大家同意的事实。\nP2) 这个事实是 A、B 或 C 造成的。\nP3) 不是 B，也不是 C。\n--------\nC) 这个事实是 A 造成的。",
+              "en": "P1) The agreed fact.\nP2) The agreed fact was caused by A, B, or C.\nP3) B and C aren't the case.\n--------\nC) The agreed fact was caused by A."
+            },
+            {
+              "zh": "P2 通常靠一个覆盖概括来支撑：“每当发生这种事，原因都是……”（第 6 讲）",
+              "en": "P2 is usually backed by a covering generalization (Lecture 6): Whenever this happens, it's caused by..."
+            },
+            {
+              "zh": "如果 P2 只是“几乎总是”成立，或者 P3 只说 B 和 C“不太可能”，这个论证就是归纳的（第 5 讲）。",
+              "en": "If P2 holds only almost always, or P3 says only that B and C are unlikely, the argument is inductive (Lecture 5)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：P2 列出所有可能的原因，P3 把别的排除掉，剩下的就是结论。按第 4 讲，有效（**valid**）＝前提都真时结论不可能假；这个模式是有效的，和第 4 讲 p.34 的选言三段论（**disjunctive syllogism**：P or Q；Not-P；所以 Q）是同一个道理。所以攻击因果论证，一般攻击前提：P2 漏了原因，或者 P3 没排除干净。"
+        },
+        {
+          "type": "text",
+          "zh": "覆盖概括（**covering generalization**，第 6 讲 p.12：A generalization of which a given conditional is an instance）就是“每当……原因都是……”这种一般性的说法，P2 是它的一个特例。P2 里只要“几乎总是”或 P3 里只要“不太可能”，论证就从演绎（**deductive**，保证结论）变成归纳（**inductive**，只让结论更可能）。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "把电池论证写成标准形式（本站的重构）",
+            "en": "The battery argument in standard form (our reconstruction)"
+          },
+          "steps": [
+            {
+              "zh": "找大家同意的事实，写成 P1：电池到中午就没电。"
+            },
+            {
+              "zh": "找说话人考虑过的原因：屏幕太亮、新装的 App、上周的系统更新。原文没说“原因只有这三个”，这是隐含前提（**implicit premise**，说话人默认但没说出口的前提），写成 P2，并标上 Implicit:。"
+            },
+            {
+              "zh": "找被排除的原因，写成 P3：屏幕不太亮，也没装新 App。"
+            },
+            {
+              "zh": "剩下的就是结论 C：是系统更新在耗电。"
+            }
+          ],
+          "answer": {
+            "zh": "P1) 电池到中午就没电。\nP2) Implicit（隐含）：耗电是屏幕太亮、新 App 或上周的系统更新造成的。\nP3) 屏幕不太亮，也没装新 App。\n--------\nC) 是上周的系统更新在耗电。\n最弱的一环是 P2：真的只有这三个可能吗？比如电池本身老化了呢？",
+            "en": "P1) My phone's battery has been dying by noon.\nP2) Implicit: The drain was caused by a too-bright screen, new apps, or last week's software update.\nP3) The screen isn't too bright, and I haven't installed any new apps.\n--------\nC) Last week's software update is what's draining the battery."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "课堂题（p.6）：Leila 开咖啡馆：“10 月以来销售额掉了三分之一。我没改价格，员工也没换。所以是新菜单导致了下滑。”下面哪一条是对这个论证最好的批评？",
+            "en": "Leila owns a café: \"Sales have fallen by a third since October. I haven't changed my prices, and my staff are the same. So the new menu is what's causing the drop.\" Which would be the best criticism of this argument?"
+          },
+          "options": [
+            {
+              "zh": "它无效，因为只有结论提到了原因",
+              "en": "It's invalid, since only its conclusion mentions a cause"
+            },
+            {
+              "zh": "Leila 不能确定是菜单的错",
+              "en": "Leila can't be certain that the menu is to blame"
+            },
+            {
+              "zh": "Leila 选新菜单时没问顾客",
+              "en": "Leila chose the new menu without asking her customers"
+            },
+            {
+              "zh": "隔壁的写字楼 10 月关门了",
+              "en": "The office building next door closed in October"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。按 p.5 的模式重构：\nP1) 10 月以来销售额掉了三分之一。\nP2) Implicit（隐含）：下滑是价格、员工或菜单造成的。\nP3) 价格没改，员工也没换。\n--------\nC) 是新菜单导致了下滑。\nD（The office building next door closed in October）给出了 P2 漏掉的一个原因：隔壁写字楼 10 月关门，来买咖啡的上班族少了，时间也正好对得上。所以 P2 是假的，论证就垮了。A（It's invalid...）不是好批评：照字面看确实缺一步，但按宽容原则（**charity**）重构时要先补上隐含的 P2；补上后论证符合 p.5 的模式，是有效的，所以毛病不在逻辑，而在 P2 是否为真。B（can't be certain）太弱：它没指出哪个前提有问题；日常的因果论证常常本来就只是归纳的（p.5），“不能百分之百确定”几乎对所有论证都成立。C（without asking her customers）跑题：菜单是怎么选的，和它是不是下滑的原因无关。",
+            "en": "D names a cause that the implicit P2 leaves out, and it began in October too, so P2 is false. A: once the implicit P2 is supplied, as charity requires, the argument is valid, so its logic isn't the problem. B names no particular flaw; everyday causal arguments are often only inductive. C is irrelevant to what caused the drop."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "解释 vs 结论是解释的论证：只说出原因、没给理由，是解释；给理由去证明“原因是 A”（比如排除别的原因），就是论证，结论是一个解释（p.4）。",
+              "en": "An explanation alone is not an argument; an argument can have an explanation as its conclusion."
+            },
+            {
+              "zh": "重构时忘了补 P2：原文常常只说事实、排除了什么和结论，列举可能原因的 P2 是隐含前提，要写出来并标 Implicit:。"
+            },
+            {
+              "zh": "批评只写“不能确定”（Leila 题的 B）：要指出具体哪个前提有问题，最好给出一个被漏掉的可能原因（攻击 P2），或说明被排除的原因其实没排除掉（攻击 P3）。"
+            },
+            {
+              "zh": "看到“almost always”“unlikely”，论证就是归纳的，评价时用归纳力度（**inductive force**），不用有效性（p.5）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s03-causal-generalizations",
+      "title": {
+        "zh": "因果概括：X 导致 Y ＝ X 提高 Y 的概率",
+        "en": "Causal generalizations: X causes Y means X raises the probability of Y"
+      },
+      "slides": "7-9",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "“The update caused my battery drain”说的是一件事（**one case**）。很多因果断言是一般性的，比如“边开车边发短信导致车祸”（**Texting while driving causes crashes**）。这种说法叫因果概括（**causal generalization**）。概括（**generalization**）＝对一整类事情的说法（p.7）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.7）",
+            "en": "Course wording (p.7)"
+          },
+          "items": [
+            {
+              "zh": "因果概括：说“X 导致 Y”的断言。它的意思是：一个东西如果是 X，它是 Y 的可能性，比同一个东西不是 X 时要大。也就是说，X 提高了 Y 的概率。",
+              "en": "Causal Generalization: A claim that X causes Y. It says that a thing is more likely to be Y if it's X than that same thing would be if it weren't X: X raises the probability of Y."
+            },
+            {
+              "zh": "大多数边开车边发短信的司机都安全到家了，所以这句话既不是硬概括，也不是软概括（第 3 讲）。",
+              "en": "Most drivers who text get home safely, so this is neither a hard nor a soft generalization (Lecture 3)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：概率（**probability**）＝一件事发生的可能性，在 0 和 1 之间。“提高概率”是一个比较：同一个司机，发短信时出车祸的可能性，比他不发短信时大。注意定义比的是“同一个东西”（**that same thing**）在是 X 和不是 X 两种情况下，不是随便拿两群人比。"
+        },
+        {
+          "type": "text",
+          "zh": "为什么既不硬也不软？第 3 讲 p.19：硬概括（**hard generalization**）说“全部、无例外”（all, every, no, always, never）；软概括（**soft generalization**）说“大多数、通常”（most, usually, typically）。“发短信导致车祸”既没说发短信的人全都出车祸，也没说大多数出车祸，只说发短信让车祸“更可能”。"
+        },
+        {
+          "type": "analogy",
+          "zh": "“下雨导致外卖迟到”：下雨天并不是每一单都迟到，也不一定大多数单都迟到；它只是说，同一家店下雨天迟到的可能性比它晴天时大。这就是“提高概率”。",
+          "limit": "外卖店可以晴天、雨天各送一次来比较；很多因果问题没法让同一个人既是 X 又不是 X，所以才需要后面讲的相关、检验和实验。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "部分 Part",
+            "左边的论证 Left (p.8)",
+            "右边的论证 Right (p.8)"
+          ],
+          "rows": [
+            [
+              "P1",
+              "Texting while driving causes crashes.",
+              "Texting while driving causes crashes."
+            ],
+            [
+              "--------",
+              "--------",
+              "--------"
+            ],
+            [
+              "C",
+              "If you text while driving, you'll probably crash.",
+              "You're more likely to crash if you text while driving than if you don't."
+            ],
+            [
+              "判断 Verdict",
+              "Not forceful.（没有归纳力度）",
+              "Valid.（有效）"
+            ],
+            [
+              "理由 Why",
+              "Most drivers who text don't crash, so P1 can be true and C false.（发短信的司机大多不出车祸，P1 真时 C 可以假。）",
+              "This is the definition.（结论就是 p.7 的定义。）"
+            ]
+          ],
+          "caption": {
+            "zh": "What Follows from a Causal Generalization（p.8）：从“X 导致 Y”推不出“X 的人很可能 Y”，只推得出“X 的人比不 X 时更可能 Y”。",
+            "en": "What follows from a causal generalization (p.8)."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "用定义检查判断：有效（**valid**，第 4 讲 p.25）＝前提都真时结论不可能假；有归纳力度（**forceful**，第 5 讲 p.10）＝不是有效的，但给定前提，结论为真的条件概率（**conditional probability**）大于 1/2。左边：P1 只说发短信提高车祸的概率，没说提高到一半以上；事实上发短信的司机大多不出车祸，所以 P1 真时 C 可以假（不有效），给定 P1，C 也不比它的反面更可能（没有力度）。右边：结论只是把定义说了一遍，所以有效。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "课堂题（p.9）：假设每晚睡不到六小时会导致流感。Ana 每晚睡五小时。哪个结论能有效地推出？",
+            "en": "Suppose that sleeping under six hours a night causes the flu. Ana sleeps five hours a night. Which conclusion follows validly?"
+          },
+          "options": [
+            {
+              "zh": "如果 Ana 睡八小时，她得流感的可能性会降低",
+              "en": "Ana's chance of the flu would drop if she slept eight hours"
+            },
+            {
+              "zh": "Ana 这个冬天很可能会得流感",
+              "en": "Ana will probably catch the flu at some point this winter"
+            },
+            {
+              "zh": "如果 Ana 每晚睡八小时，她就不会得流感",
+              "en": "If Ana slept eight hours a night, she wouldn't catch the flu"
+            },
+            {
+              "zh": "大多数得流感的人每晚睡不到六小时",
+              "en": "Most people who catch the flu sleep under six hours a night"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。按 p.7 的定义，“X 导致 Y”＝同一个东西是 X 时比不是 X 时更可能是 Y。Ana 现在是 X（睡五小时）；睡八小时就不是 X 了，所以她得流感的可能性会下降。A 就是把定义用在 Ana 身上，和 p.8 右边一样有效。B（will probably catch the flu）是 p.8 左边的错误：导致只是“提高概率”，不等于“很可能”。C（she wouldn't catch the flu）太强：X 只提高概率，没说没有 X 就没有 Y，睡够的人也可能得流感。第 9 讲 p.20 把这种推理叫 **Inversion of cause and effect**，它依赖的假的一般前提就是 If X causes Y, then without X there's no Y。D（Most people who catch the flu...）推不出：定义只比较同一个人睡不够和睡够时的可能性，没说得流感的人里大多数睡不到六小时；如果睡不到六小时的人本来就少，大多数流感病人仍可能睡得够。",
+            "en": "A applies the definition to Ana. B confuses 'raises the probability' with 'more likely than not'. C assumes that without X there's no Y, the false premise behind inversion of cause and effect (Lecture 9). D doesn't follow: the definition compares the same person with and without X and says nothing about most flu cases."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "“X 导致 Y”不等于“X 的人很可能 Y”（p.8 左边），更不等于“X 的人全都 Y”，也不等于“没有 X 就没有 Y”（Ana 题的 C）。它只等于“X 提高 Y 的概率”。",
+              "en": "X causes Y means X raises the probability of Y, not that X will probably lead to Y."
+            },
+            {
+              "zh": "不能把“X 提高 Y 的概率”倒过来说成“大多数 Y 都是 X”（Ana 题的 D）。"
+            },
+            {
+              "zh": "“我认识一个发短信也没出车祸的人”反驳不了因果概括：一个反例（**counterexample**）只能推翻硬概括（第 3 讲 p.19），而因果概括本来就不说“全部”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s04-correlation-four-meanings",
+      "title": {
+        "zh": "相关：为什么相关不等于因果（四种可能）",
+        "en": "Correlation: why it doesn't entail causation (the four things it can mean)"
+      },
+      "slides": "10-11",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "相关（**correlation**，也叫关联 **associated**）是一个比较：是 X 的东西里 Y 的比例，比不是 X 的东西里 Y 的比例高。比例（**proportion**）＝一部分占全部的多少，比如 100 人里有 30 人，就是 30%。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.10）",
+            "en": "Course wording (p.10)"
+          },
+          "items": [
+            {
+              "zh": "相关：如果“是 X 的东西”里是 Y 的比例，比“不是 X 的东西”里是 Y 的比例高，X 和 Y 就相关（关联）。注意：X 和 Y 相关，那么 Y 和 X 也相关。",
+              "en": "Correlation: X and Y are correlated (associated) when the proportion of things that are Y is higher among things that are X than among things that aren't X. Note: If X and Y are correlated, then Y and X are correlated."
+            },
+            {
+              "zh": "“X 和 Y 相关，所以 X 导致 Y”这个模式既不有效，也没有归纳力度！",
+              "en": "The pattern \"X is correlated with Y, so X causes Y\" is neither valid nor forceful!"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "社交媒体与焦虑（p.10）",
+            "en": "Social media and anxiety (p.10)"
+          },
+          "steps": [
+            {
+              "zh": "原文：“Teens who use social media over three hours a day are twice as likely to report anxiety as other teens. So social media is making teens anxious.”",
+              "en": "Teens who use social media over three hours a day are twice as likely to report anxiety as other teens. So social media is making teens anxious."
+            },
+            {
+              "zh": "X＝每天用社交媒体超过三小时；Y＝报告自己焦虑。前提说：X 的青少年里报告焦虑的比例，是其他青少年的两倍。这是一个相关。"
+            },
+            {
+              "zh": "结论说：社交媒体让青少年焦虑。这是一个因果结论（X 导致 Y）。"
+            },
+            {
+              "zh": "从前提跳到结论，用的正是“X 和 Y 相关，所以 X 导致 Y”。p.10 说这个模式既不有效也没有力度：前提真时，结论可以假。"
+            }
+          ],
+          "answer": {
+            "zh": "相关只是一半的故事。要得出因果，必须排除另外三种可能（下表）。",
+            "en": "A correlation is only half the story: the other three possibilities must be ruled out."
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            "图 Diagram",
+            "意思 Meaning (p.11)",
+            "p.11 的例子 Example",
+            "叫法 Name"
+          ],
+          "rows": [
+            [
+              "X → Y",
+              "X causes Y.",
+              "Social media causes anxiety.",
+              "X 导致 Y：论证想要的结论"
+            ],
+            [
+              "X ← Y",
+              "Y causes X.",
+              "Anxious teens spend more time online.",
+              "反向因果 reverse causation（p.17、p.31 的说法）"
+            ],
+            [
+              "X ← Z → Y",
+              "Z causes both.",
+              "Loneliness could lead to both.",
+              "混杂因素 confounder，即共同原因 common cause（p.13）"
+            ],
+            [
+              "X - - - Y",
+              "Coincidence.",
+              "Compare enough pairs, and some will correlate by chance.",
+              "巧合 coincidence（chance）"
+            ]
+          ],
+          "caption": {
+            "zh": "Four Things a Correlation Can Mean（p.11）。箭头表示“导致”，虚线表示没有因果联系。后三种都会让相关出现，而 X 并不导致 Y。",
+            "en": "Four things a correlation can mean (p.11)."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.11）",
+            "en": "Course wording (p.11)"
+          },
+          "items": [
+            {
+              "zh": "因果蕴涵相关；相关不蕴涵因果。",
+              "en": "Causation entails correlation. Correlation doesn't entail causation."
+            },
+            {
+              "zh": "要论证 X 导致 Y，就必须排除另外三种可能。",
+              "en": "An argument that X causes Y has to rule out the other three possibilities."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：蕴涵（**entail**）＝前一个为真，后一个就一定为真。“因果蕴涵相关”：如果 X 真的提高 Y 的概率，那么是 X 的东西里 Y 就会更多，于是有相关。反过来不行：相关也可能来自反向因果、混杂因素或巧合。所以“相关，所以因果”前提真时结论可以假，不有效。第 9 讲 p.20 把它叫作谬误 **Mistaking correlation for cause**，它依赖的假的一般前提是 Whenever X and Y are correlated, X causes Y。"
+        },
+        {
+          "type": "analogy",
+          "zh": "宿舍里“常点外卖的人更常熬夜”。可能是外卖让作息乱了（X → Y）；可能是熬夜的人半夜饿了才点外卖（Y → X）；可能是作业太多，既没空做饭又只能熬夜（Z 导致两者）；也可能你只问了 5 个人，碰巧如此（巧合）。",
+          "limit": "这是本站编的例子，只用来记住四种可能；考试请用课件的社交媒体例子。"
+        },
+        {
+          "type": "widget",
+          "name": "concept-sorter",
+          "config": {
+            "title": {
+              "zh": "速认练习：这个相关属于四种里的哪一种？",
+              "en": "Quick drill: which of the four does this correlation mean?"
+            },
+            "prompt": {
+              "zh": "每条给出一个相关和一个说法。按这个说法判断：它描述的是哪一种？",
+              "en": "Each item gives a correlation and a story. Which of the four does the story describe?"
+            },
+            "categories": [
+              {
+                "id": "x-causes-y",
+                "label": {
+                  "zh": "X 导致 Y",
+                  "en": "X causes Y"
+                }
+              },
+              {
+                "id": "y-causes-x",
+                "label": {
+                  "zh": "Y 导致 X（反向因果）",
+                  "en": "Y causes X (reverse causation)"
+                }
+              },
+              {
+                "id": "z-causes-both",
+                "label": {
+                  "zh": "Z 导致两者（混杂因素）",
+                  "en": "Z causes both (confounder)"
+                }
+              },
+              {
+                "id": "coincidence",
+                "label": {
+                  "zh": "巧合",
+                  "en": "Coincidence"
+                }
+              }
+            ],
+            "items": [
+              {
+                "text": {
+                  "zh": "X＝大量使用社交媒体，Y＝焦虑。说法：社交媒体让青少年焦虑。",
+                  "en": "X = heavy social media use, Y = anxiety. Story: social media makes teens anxious."
+                },
+                "answer": "x-causes-y",
+                "why": {
+                  "zh": "p.11 的第一种：Social media causes anxiety。",
+                  "en": "p.11's first case."
+                }
+              },
+              {
+                "text": {
+                  "zh": "X＝大量使用社交媒体，Y＝焦虑。说法：焦虑的青少年花更多时间上网。",
+                  "en": "X = heavy social media use, Y = anxiety. Story: anxious teens spend more time online."
+                },
+                "answer": "y-causes-x",
+                "why": {
+                  "zh": "焦虑（Y）导致上网多（X），方向反了：p.11 的第二种。",
+                  "en": "Y causes X: p.11's second case."
+                }
+              },
+              {
+                "text": {
+                  "zh": "X＝大量使用社交媒体，Y＝焦虑。说法：孤独可能同时导致两者。",
+                  "en": "X = heavy social media use, Y = anxiety. Story: loneliness could lead to both."
+                },
+                "answer": "z-causes-both",
+                "why": {
+                  "zh": "孤独是第三个因素 Z：p.11 的第三种。",
+                  "en": "Loneliness is the third factor Z: p.11's third case."
+                }
+              },
+              {
+                "text": {
+                  "zh": "X＝冰淇淋销量，Y＝溺水人数。说法：两者都在夏天更多。",
+                  "en": "X = ice cream sales, Y = drownings. Story: both are more common in summer."
+                },
+                "answer": "z-causes-both",
+                "why": {
+                  "zh": "夏天是混杂因素（p.13）。",
+                  "en": "Summer is the confounder (p.13)."
+                }
+              },
+              {
+                "text": {
+                  "zh": "X＝不和家人吃晚饭，Y＝抽电子烟。说法：开始抽电子烟的青少年之后往往不再和家人吃晚饭。",
+                  "en": "X = skipping family dinners, Y = vaping. Story: teens who start vaping tend to skip family dinners afterwards."
+                },
+                "answer": "y-causes-x",
+                "why": {
+                  "zh": "抽电子烟（Y）在前，导致不吃家庭晚餐（X）：反向因果（p.14 课堂题的 B 选项）。",
+                  "en": "Vaping comes first and causes the skipped dinners: reverse causation (p.14, option B)."
+                }
+              },
+              {
+                "text": {
+                  "zh": "X＝上夜班，Y＝糖尿病。说法：收入低使人既更可能上夜班，又更可能得糖尿病。",
+                  "en": "X = night-shift work, Y = diabetes. Story: low income makes people both more likely to work night shifts and more likely to get diabetes."
+                },
+                "answer": "z-causes-both",
+                "why": {
+                  "zh": "收入是同时影响 X 和 Y 的第三个因素（p.21 课堂题提到的差别之一）。这是本站按题目编的说法，不是研究结论。",
+                  "en": "Income is a third factor behind both (one of the differences in the p.21 question); our own story."
+                }
+              },
+              {
+                "text": {
+                  "zh": "有人比较了几千对年度统计数字，找到两个毫不相干的数字，十年里一起涨跌。",
+                  "en": "Someone compares thousands of pairs of yearly statistics and finds two unrelated ones that rose and fell together for ten years."
+                },
+                "answer": "coincidence",
+                "why": {
+                  "zh": "比较的数据对足够多，总有一些碰巧相关（p.11 的第四种）。这是本站的例子。",
+                  "en": "Compare enough pairs and some will correlate by chance (p.11). Our own example."
+                }
+              },
+              {
+                "text": {
+                  "zh": "X＝穿红鞋，Y＝小测得 A。一个 10 人的小班里，穿红鞋的 3 个人都得了 A，另外 7 个人只有 1 个得 A。说法：人这么少，又只考了一次，纯属碰巧。",
+                  "en": "X = wearing red shoes, Y = an A on a quiz. In a class of 10, all 3 students who wear red shoes got an A, but only 1 of the other 7 did. Story: with so few students and one quiz, it's just chance."
+                },
+                "answer": "coincidence",
+                "why": {
+                  "zh": "人很少、只看一次，这种相关很可能只是碰巧。这是本站的例子。",
+                  "en": "Very few people and one quiz: most likely chance. Our own example."
+                }
+              },
+              {
+                "text": {
+                  "zh": "X＝开车发短信，Y＝车祸。说法：发短信让司机的眼睛离开路面，所以更容易出车祸。",
+                  "en": "X = texting while driving, Y = crashes. Story: texting takes drivers' eyes off the road, so they crash more."
+                },
+                "answer": "x-causes-y",
+                "why": {
+                  "zh": "X 通过一个机制提高 Y 的概率（p.7 的例子；机制是本站补的说法）。",
+                  "en": "X raises the probability of Y (p.7's example; the mechanism is our wording)."
+                }
+              }
+            ]
+          },
+          "caption": {
+            "zh": "把每个说法归到 p.11 的四种之一。考试里每遇到“相关，所以因果”，都要问：另外三种排除了吗？",
+            "en": "Sort each story into one of the four things a correlation can mean (p.11)."
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "zh": "区分相关和因果。为什么“X 和 Y 相关，所以 X 导致 Y”这个模式既不有效，也没有归纳力度？",
+            "en": "Distinguish correlation from causation. Why is the pattern 'X is correlated with Y, so X causes Y' neither valid nor forceful?"
+          },
+          "answer": {
+            "zh": "得分点：① 相关的定义：比例的比较（p.10）；② 因果的定义：X 提高 Y 的概率（p.7）；③ 另外三种可能：Y 导致 X（反向因果）、Z 导致两者（混杂因素）、巧合（p.11）；④ 所以前提真时结论可以假，不有效；只知道有相关、不知道另外三种排没排除，也没有理由认为因果比它们更可能，所以没有力度（这是本站对“not forceful”的解释）；⑤ 加分：举课件的社交媒体例子，并写出“要论证 X 导致 Y，必须排除另外三种可能”（p.11）。",
+            "en": "X and Y are correlated when the proportion of things that are Y is higher among things that are X than among things that aren't X. X causes Y when X raises the probability of Y: a thing is more likely to be Y if it's X than that same thing would be if it weren't X. Causation entails correlation, but correlation doesn't entail causation, because a correlation can also come from Y causing X, a confounder that causes both, or coincidence. For example, teens who use social media over three hours a day are twice as likely to report anxiety, but anxious teens may spend more time online, or loneliness could lead to both. So the premise of 'X is correlated with Y, so X causes Y' can be true while its conclusion is false: the pattern is not valid. And since the correlation alone doesn't show which of the four explanations is right, it doesn't make the conclusion more likely than not: the pattern is not forceful either. An argument that X causes Y has to rule out the other three possibilities."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "两个定义比的东西不一样（本站的对比）：相关比的是两群东西（是 X 的和不是 X 的）里 Y 的比例（p.10）；因果比的是同一个东西是 X 和不是 X 时的可能性（p.7）。两群东西可能在别的方面也不一样，所以相关不等于因果。"
+            },
+            {
+              "zh": "相关是对称的（p.10 的 Note）：X 和 Y 相关，Y 和 X 也相关；因果有方向：X 导致 Y 不等于 Y 导致 X。"
+            },
+            {
+              "zh": "别把 p.11 那句背反：是“因果蕴涵相关”，不是“相关蕴涵因果”。"
+            },
+            {
+              "zh": "“twice as likely”（两倍）只说明相关很明显，不说明因果；p.20 说，来自共同原因的相关也可能又强又一致。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "本站练习：按第 8 讲，下面哪句话是对的？",
+            "en": "Which statement is true, according to Lecture 8?"
+          },
+          "options": [
+            {
+              "zh": "相关蕴涵因果，但因果不蕴涵相关",
+              "en": "Correlation entails causation, but causation doesn't entail correlation"
+            },
+            {
+              "zh": "因果蕴涵相关，但相关不蕴涵因果",
+              "en": "Causation entails correlation, but correlation doesn't entail causation"
+            },
+            {
+              "zh": "如果 X 和 Y 相关，那么不是 X 导致 Y，就是 Y 导致 X",
+              "en": "If X is correlated with Y, then either X causes Y or Y causes X"
+            },
+            {
+              "zh": "X 和 Y 相关时，Y 和 X 不一定相关",
+              "en": "If X and Y are correlated, Y and X need not be correlated"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B，这是 p.11 原话。A 把方向说反了。C 漏了 p.11 的另外两种可能：混杂因素（Z 导致两者）和巧合。D 和 p.10 的 Note 相反：相关是对称的。",
+            "en": "B is p.11's own wording. A reverses it; C leaves out a confounder and coincidence; D contradicts p.10's note that correlation is symmetric."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s05-spurious-correlations-confounders",
+      "title": {
+        "zh": "虚假相关与混杂因素",
+        "en": "Spurious correlations and confounders"
+      },
+      "slides": "12-14",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "上一节四种可能里，后两种（Z 导致两者、巧合）造成的相关有一个统称：虚假相关（**spurious correlation**），相关是真的有，但不是因为 X 和 Y 之间有直接的因果关系（p.12）。第三种里的 Z 也有专门的名字：混杂因素（**confounder**），藏在背后、同时导致 X 和 Y 的第三个因素，也叫共同原因（**common cause**，p.13）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.12、p.13）",
+            "en": "Course wording (p.12, 13)"
+          },
+          "items": [
+            {
+              "zh": "虚假相关：由巧合或共同原因产生的相关，而不是因为 X 和 Y 之间有任何直接的因果关系。（p.12）",
+              "en": "Spurious Correlation: A correlation that arises by coincidence or a common cause rather than because of any direct causal relationship between X and Y."
+            },
+            {
+              "zh": "混杂因素：第三个因素（共同原因），它同时导致两个相关的特征，所以两者一起出现，但谁也没有导致谁。（p.13）",
+              "en": "Confounder: A third factor, or common cause, that causes both of two correlated features, so that they occur together without either causing the other."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "冰淇淋和溺水（p.13）",
+            "en": "Ice cream and drownings (p.13)"
+          },
+          "steps": [
+            {
+              "zh": "冰淇淋吃得多的时候，溺水也多：两者相关（Ice cream and drownings are correlated）。"
+            },
+            {
+              "zh": "是吃冰淇淋导致溺水吗？不是。"
+            },
+            {
+              "zh": "背后的第三个因素是夏天：两者都在夏天更常见（both are more common in summer）。夏天就是混杂因素（**the confounder**）。",
+              "en": "The explanation is that both are more common in summer (the confounder)."
+            },
+            {
+              "zh": "所以这是虚假相关：它来自共同原因，冰淇淋和溺水之间没有直接的因果关系。"
+            }
+          ],
+          "answer": {
+            "zh": "夏天（Z）同时导致冰淇淋（X）多和溺水（Y）多，X 和 Y 谁也没导致谁。",
+            "en": "Summer (Z) causes both; neither X nor Y causes the other."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "p.12 还附了一个链接，里面是一些（好笑的）虚假相关例子。按 p.12 的定义，虚假相关有两种来源：巧合（**coincidence**，p.11：比较的数据对足够多，总有一些碰巧相关）和共同原因。反向因果不算虚假相关：那里 Y 真的导致 X，X 和 Y 之间有直接的因果关系。"
+        },
+        {
+          "type": "analogy",
+          "zh": "下雨天，雨伞卖得多，外卖迟到也多。雨伞不会让外卖迟到，背后的“幕后老板”是下雨：下雨同时导致两件事。混杂因素就是这个幕后老板。",
+          "limit": "现实中的混杂因素往往不像下雨这么明显，而且可能根本没人想到，所以才需要后面讲的 Hill 观点和随机对照试验。"
+        },
+        {
+          "type": "text",
+          "zh": "怎么对付一个想得到的混杂因素？看看把它“对齐”以后相关还在不在：如果在可能的混杂因素都相同（**match**）的人里，差距仍然存在，这个混杂因素就被排除了。这是 p.14 题目 C 选项的思路（本站的说明）。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "课堂题（p.14）：大多数晚上和家人一起吃晚饭的青少年，抽电子烟的可能性更低。下面哪个发现最能支持“家庭晚餐让青少年不去抽电子烟”？",
+            "en": "Teens who eat dinner with their family most nights are less likely to vape. Which finding would best support the claim that family dinners keep teens from vaping?"
+          },
+          "options": [
+            {
+              "zh": "调查覆盖了每个省的 30,000 名青少年",
+              "en": "The survey covered 30,000 teens in every province"
+            },
+            {
+              "zh": "开始抽电子烟的青少年之后往往不再和家人吃晚饭",
+              "en": "Teens who start vaping tend to skip family dinners afterwards"
+            },
+            {
+              "zh": "在父母收入和工作时间相同的情况下，这个差距仍然存在",
+              "en": "The gap holds when parents' income and work hours match"
+            },
+            {
+              "zh": "大多数青少年说他们喜欢和家人吃晚饭",
+              "en": "Most teens say that they enjoy eating dinner with their family"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。父母的收入和工作时间是可能的混杂因素（p.13）：比如它们可能既影响一家人有没有空一起吃晚饭，又影响孩子会不会抽电子烟。C（The gap holds when parents' income and work hours match）说把这些因素对齐以后差距还在，就排除了这两个共同原因。A（30,000 teens）样本大，最多帮忙排除巧合，排除不了混杂因素和反向因果：一个混杂的相关，样本再大也还是混杂的。B（start vaping... skip family dinners afterwards）支持的是反向因果（抽电子烟导致不吃家庭晚餐），反而削弱了结论。D（enjoy eating dinner）跑题：喜不喜欢吃晚饭，和晚饭能不能防止抽电子烟无关。",
+            "en": "C rules out two likely confounders. A only helps rule out coincidence; B supports reverse causation, which weakens the claim; D is irrelevant."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "混杂因素是第三个因素 Z，同时导致 X 和 Y；反向因果是 Y 导致 X。两者都会造成“相关但 X 不导致 Y”，但不是一回事。"
+            },
+            {
+              "zh": "样本大只对付巧合，对付不了混杂因素（p.14 的 A；p.17：显著的相关仍可能来自混杂因素）。"
+            },
+            {
+              "zh": "p.12 和 p.31 的说法不完全一样：p.12 的定义说虚假相关来自巧合或共同原因（coincidence or a common cause）；p.31 的总结却把“(spurious correlation)”只放在 coincidence 后面，看起来像只指巧合。按 p.12 学：冰淇淋和溺水这种共同原因造成的相关也是虚假相关。写定义时写 p.12 的原话；选择题问“哪个是虚假相关”时，巧合和共同原因两种都算。"
+            },
+            {
+              "zh": "别和第 10 讲 p.23 的错觉相关（**illusory correlation**）混淆：那是一种认知偏差（Believing that two things go together more often than they do, because they're linked in your mind），以为两件事一起出现得比实际更频繁；虚假相关是相关真的存在，只是不来自直接因果。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06-significance-tests",
+      "title": {
+        "zh": "显著性检验：p 值能说明什么、不能说明什么",
+        "en": "Significance tests: what p values do and don't tell you"
+      },
+      "slides": "15-17",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.15 用一个历史上很重要的例子开头：吸烟会导致肺癌吗（**Does smoking cause lung cancer?**）？烟草公司正确地指出（**rightly pointed out**）：光凭吸烟和肺癌之间的相关，并不一定能确立“吸烟导致肺癌”。那后来是怎么弄清楚的？接下来几页依次讲三种工具：显著性检验（**significance test**，p.16–17）、Hill 的九个观点（**viewpoints**，p.18–20）、随机对照试验（**randomized controlled trial**，p.22）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.16）",
+            "en": "Course wording (p.16)"
+          },
+          "items": [
+            {
+              "zh": "R. A. Fisher 在 20 世纪 20 年代提出了显著性检验的想法。",
+              "en": "R. A. Fisher developed the idea of a significance test in the 1920s."
+            },
+            {
+              "zh": "第一步：先设一个零假设：“吸烟和肺癌不相关。”",
+              "en": "1. You start with a null hypothesis: \"Smoking isn't correlated with lung cancer.\""
+            },
+            {
+              "zh": "第二步：算出 p 值：假定零假设为真时，出现“至少这么极端”的证据的条件概率。",
+              "en": "2. You calculate a p value: The conditional probability of evidence at least this extreme, given the null hypothesis."
+            },
+            {
+              "zh": "第三步：如果 p 值低于某个门槛（通常是 0.05 或 0.01），就拒绝零假设。",
+              "en": "3. If the p value is below some threshold (commonly 0.05 or 0.01), you reject the null hypothesis."
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "significance test",
+              "zh": "显著性检验",
+              "hint": "用 p 值判断一个相关是不是可能只是巧合。"
+            },
+            {
+              "en": "null hypothesis",
+              "zh": "零假设",
+              "hint": "“什么都没有”的假设：两者不相关，看到的差别只是碰巧。"
+            },
+            {
+              "en": "conditional probability",
+              "zh": "条件概率",
+              "hint": "在某些命题成立的前提下，另一个命题为真的概率（第 5 讲 p.9）。"
+            },
+            {
+              "en": "p value",
+              "zh": "p 值",
+              "hint": "假如零假设为真，还能看到这么极端（或更极端）的证据的概率。"
+            },
+            {
+              "en": "threshold",
+              "zh": "门槛",
+              "hint": "常用 0.05 或 0.01；p 值低于它就拒绝零假设。"
+            },
+            {
+              "en": "significant",
+              "zh": "显著的",
+              "hint": "p 值低于门槛；意思只是“不太像巧合”。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "你怀疑室友的骰子做了手脚。零假设：骰子是公平的。结果连掷 10 次都是 6。如果骰子真是公平的，出现这种结果的概率极小（p 值很小），于是你拒绝“骰子公平”这个零假设。",
+          "limit": "p 值小只说明“纯属碰巧”很难解释这些结果，说明不了为什么会这样。对应到因果：显著只排除巧合，排除不了混杂因素和反向因果（p.17）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.17）",
+            "en": "Course wording (p.17)"
+          },
+          "items": [
+            {
+              "zh": "p 值不告诉你零假设有多大可能为真！要知道这个，得先知道实验之前这个假设有多大可能。",
+              "en": "They don't tell you how probable the null hypothesis is! That requires knowing how probable the hypothesis was before your experiment."
+            },
+            {
+              "zh": "门槛是随意定的。p 值 0.011 被当成失败，0.009 却被当成成功。",
+              "en": "Thresholds are arbitrary. A p value of 0.011 is treated as a failure, while 0.009 is treated as a success."
+            },
+            {
+              "zh": "p-hacking（p 值操纵）：研究者可以不停地换分析方法，直到得出一个低于门槛的 p 值。",
+              "en": "P-hacking. Researchers can keep trying different analyses until they get a p value below the threshold."
+            },
+            {
+              "zh": "即使用得正确，显著性检验也只处理巧合。一个显著的相关仍然可能来自混杂因素或反向因果。",
+              "en": "Even if used properly, they only address coincidence. A significant correlation can still come from a confounder or from reverse causation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "第一个问题最容易考：p 值是“假定零假设为真，看到至少这么极端的证据的概率”，不是“看到这种证据以后，零假设为真的概率”，两者方向相反。p＝0.03 不等于“零假设只有 3% 的可能为真”；要算后者，得先知道实验前这个假设有多大可能（p.17）。这个“实验前的可能性”，第 9 讲 p.12 叫 base rate（基础比率）或 prior probability（先验概率）。"
+        },
+        {
+          "type": "text",
+          "zh": "第二个问题：门槛只是约定。门槛是 0.01 时，0.011 和 0.009 只差 0.002，判决却一个“失败”一个“成功”。第三个问题：试的分析方法够多，总有一个会碰巧低于门槛，这就是 p-hacking。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "p 值不是“零假设为真的概率”，也不是“结论为真的概率”（p.17 第一条）。",
+              "en": "A p value doesn't tell you how probable the null hypothesis is."
+            },
+            {
+              "zh": "“显著”只表示“不太像巧合”，不表示“X 导致 Y”：显著的相关仍可能来自混杂因素或反向因果（p.17）。"
+            },
+            {
+              "zh": "显著性检验只对付四种可能里的“巧合”这一种（p.31：Significance tests address chance）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "本站练习：一项研究发现 X 和 Y 之间有相关，p < 0.01。这个显著性检验处理的是哪个问题？",
+            "en": "A study finds a correlation between X and Y with p < 0.01. Which question has the significance test addressed?"
+          },
+          "options": [
+            {
+              "zh": "这个相关会不会只是巧合",
+              "en": "Whether the correlation could be a coincidence"
+            },
+            {
+              "zh": "是不是有一个混杂因素同时导致 X 和 Y",
+              "en": "Whether a confounder causes both X and Y"
+            },
+            {
+              "zh": "会不会是 Y 导致 X，而不是 X 导致 Y",
+              "en": "Whether Y causes X rather than X causing Y"
+            },
+            {
+              "zh": "零假设为真的概率有多大",
+              "en": "How probable it is that the null hypothesis is true"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A：显著性检验只处理巧合（p.17、p.31）。B（a confounder）和 C（Y causes X）正是 p.17 说它处理不了的：显著的相关仍可能来自混杂因素或反向因果。D（How probable... the null hypothesis）是 p.17 的第一个问题：p 值不告诉你零假设有多大可能为真。",
+            "en": "Significance tests address only coincidence (p.17, 31). They don't rule out a confounder or reverse causation, and a p value doesn't give the probability of the null hypothesis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07-hills-viewpoints",
+      "title": {
+        "zh": "Hill 的九个观点：什么时候相关能说明因果",
+        "en": "Hill's nine viewpoints: when does correlation show causation?"
+      },
+      "slides": "18-21",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "Austin Bradford Hill（1897–1991）是英国统计学家和流行病学家（**epidemiologist**，研究疾病在人群中的分布和原因的人）。20 世纪 50 年代，他帮助确立了“吸烟导致肺癌”。1965 年，他提出了九个“观点”（**viewpoints**，也叫标准 **criteria**），用来判断一个相关是不是因果（p.18）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "观点 Viewpoint",
+            "问的问题 Question (p.19)",
+            "中文意思"
+          ],
+          "rows": [
+            [
+              "1. Strength 强度",
+              "How large is the difference between the groups?",
+              "两组之间的差别有多大？"
+            ],
+            [
+              "2. Consistency 一致性",
+              "Has it been found by other people, using other methods?",
+              "别人用别的方法也发现了吗？"
+            ],
+            [
+              "3. Specificity 特异性",
+              "Is it limited to particular exposures and particular diseases?",
+              "是不是只限于特定的暴露和特定的疾病？"
+            ],
+            [
+              "4. Temporality 时间顺序",
+              "Does the cause come before the effect?",
+              "原因是不是在结果之前？"
+            ],
+            [
+              "5. Biological gradient 生物梯度",
+              "Does more exposure go with more of the effect?",
+              "暴露越多，效果是不是也越多？"
+            ],
+            [
+              "6. Plausibility 合理性",
+              "Is there a likely mechanism, given what's known now?",
+              "按现有知识，有没有一个可能的机制？"
+            ],
+            [
+              "7. Coherence 连贯性",
+              "Does it fit what's known about the disease?",
+              "和对这种病的已有认识吻合吗？"
+            ],
+            [
+              "8. Experiment 实验",
+              "If you change the exposure, does the effect change?",
+              "改变暴露，效果会跟着变吗？"
+            ],
+            [
+              "9. Analogy 类比",
+              "Is it like a cause that's already established?",
+              "像不像一个已经确立的原因？"
+            ]
+          ],
+          "caption": {
+            "zh": "Hill's question: When does correlation show causation?（p.19）暴露（exposure）＝接触到可能的原因，比如吸烟；机制（mechanism）＝原因怎样一步步产生结果。",
+            "en": "Hill's nine viewpoints (p.19)."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "p.31 的总结说：Hill's criteria address reverse causation and confounders。本站举两个最好用的对应：时间顺序（Temporality）对付反向因果（**reverse causation**）：原因必须在结果之前。强度（Strength）对付混杂因素（**confounder**）：差别越大，越难用别的因素解释；p.26 说，每天吸 25 支以上的医生约三十倍的差别“很难用别的方式解释”。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.20）",
+            "en": "Course wording (p.20)"
+          },
+          "items": [
+            {
+              "zh": "Hill 的原话：“我的九个观点，没有一个能为因果假说提供无可争辩的支持或反对证据，也没有一个可以被要求为必不可少的条件。”",
+              "en": "\"None of my nine viewpoints can bring indisputable evidence for or against the cause-and-effect hypothesis and none can be required as a sine qua non.\""
+            },
+            {
+              "zh": "这些标准帮助我们在相互竞争的解释之间做出裁决，确立一个合理的因果联系。",
+              "en": "These criteria help us to adjudicate between the rival explanations and establish a plausible causal link."
+            },
+            {
+              "zh": "它们会出错。一个真正的原因可能不满足（比如）特异性或合理性；而一个来自共同原因的相关，仍然可能又强又一致。",
+              "en": "They're fallible. A real cause can fail, say, specificity or plausibility, and a correlation with a common cause can still be strong and consistent."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：sine qua non 是拉丁语，意思是“必不可少的条件”，也就是没有它就不行的条件（必要条件 **necessary condition**）。Hill 说九条里没有一条是必不可少的，满足了也不保证是因果。会出错（**fallible**）＝可能出错。所以九个观点是帮我们裁决对手解释（**rival explanations**）的指南，不是证明。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "课堂题（p.21）：一项对 20 万名成年人的研究发现，上夜班的人得糖尿病的比率是上白班的人的 1.4 倍（p < 0.001）。上夜班的人还睡得更少、收入更低、饮食也不同。现在先不下“夜班导致糖尿病”这个结论，最好的理由是什么？",
+            "en": "A study of 200,000 adults finds that night-shift workers develop diabetes at 1.4 times the rate of day workers (p < 0.001). Night-shift workers also sleep less, earn less, and eat differently. What's the best reason not to conclude yet that night work causes diabetes?"
+          },
+          "options": [
+            {
+              "zh": "有 20 万人，这么大的联系很容易是巧合",
+              "en": "With 200,000 people, a link this size could easily be chance"
+            },
+            {
+              "zh": "睡眠、收入或饮食就可能解释 1.4 这么小的比率",
+              "en": "Sleep, income, or diet could explain a ratio as small as 1.4"
+            },
+            {
+              "zh": "没人说明过夜班怎么会导致糖尿病",
+              "en": "Nobody has shown how night work could cause diabetes"
+            },
+            {
+              "zh": "夜班也和别的疾病有关，所以这个联系不具特异性",
+              "en": "Night work is linked to other diseases too, so the link isn't specific"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B。两组人除了班次，还在睡眠、收入、饮食上不同，这些都是可能的混杂因素（p.13）；而 1.4 倍是一个比较小的差别（Hill 的 Strength），很容易被这些因素解释掉。对比 p.26：三十倍的差别很难用别的方式解释。A（could easily be chance）说反了：20 万人、p < 0.001，恰恰说明不太像巧合，而显著性检验处理的正是巧合（p.17）。C（Nobody has shown how）用的是合理性（Plausibility），D（isn't specific）用的是特异性（Specificity）；p.20 说这些标准会出错：真正的原因也可能不满足特异性或合理性。所以 C、D 不是最好的理由。",
+            "en": "B: the groups differ in sleep, income and diet (possible confounders), and a ratio of 1.4 is small enough for them to explain. A is wrong because 200,000 people and p < 0.001 make chance unlikely; C and D rely on plausibility and specificity, which a real cause can fail (p.20)."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "九个观点不是必要条件，也不能“证明”因果；满足得再多，也只是“合理的因果联系”（p.20）。"
+            },
+            {
+              "zh": "不满足特异性或合理性，不等于不是原因（A real cause can fail, say, specificity or plausibility）。"
+            },
+            {
+              "zh": "又强又一致的相关也可能来自共同原因（p.20），所以光看强度和一致性不够。"
+            },
+            {
+              "zh": "分工别配错：Hill 的观点对付反向因果和混杂因素；显著性检验对付巧合（p.31）。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "九个观点按顺序记一句口诀（本站编的）：“强一特时梯，合连实类”＝Strength、Consistency、Specificity、Temporality、Biological gradient、Plausibility、Coherence、Experiment、Analogy。"
+        }
+      ]
+    },
+    {
+      "id": "s08-rcts-causal-modelling",
+      "title": {
+        "zh": "随机对照试验与因果建模",
+        "en": "Randomized controlled trials and causal modelling"
+      },
+      "slides": "22-23",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.22 的问题：怎样确定我们排除了所有可能的混杂因素（**confounder**），包括根本没想到的那些？答案：随机对照试验（**randomized controlled trial**，简称 **RCT**）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.22）",
+            "en": "Course wording (p.22)"
+          },
+          "items": [
+            {
+              "zh": "问题：怎样确定我们已经排除了所有可能的混杂因素？答案：随机对照试验（RCT）。",
+              "en": "Problem: How do we make sure that we've ruled out all possible confounders? Answer: The randomized controlled trial (RCT)."
+            },
+            {
+              "zh": "第一步：把参与者随机分到处理组（X）或对照组（非 X）。不要告诉他们自己在哪一组（安慰剂效应）。",
+              "en": "1. Randomly assign participants to the treatment group (X) or the control group (not X). Don't tell them which they're in (placebo effect)."
+            },
+            {
+              "zh": "第二步：如果两组够大，随机分组让两组很可能除了处理以外各方面都相似（混杂因素相互抵消）。",
+              "en": "2. If the groups are large enough, randomization makes it very likely that they're similar in every way except for the treatment (confounders cancel out)."
+            },
+            {
+              "zh": "第三步：如果处理组的效果（Y）比对照组多，而且多出来的超出了巧合能解释的范围，就可以得出 X 导致 Y。",
+              "en": "3. If the treatment group has more of the effect (Y) than the control group, by more than chance would explain, we can conclude that X causes Y."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：处理组（**treatment group**）＝接受 X 的一组；对照组（**control group**）＝不接受 X 的一组。随机（**randomly**）＝像抽签一样分，谁也不能挑。为什么管用：收入、性格这类因素会被抽签差不多平均地分到两组，于是两组之间系统性的差别只剩 X。"
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：安慰剂效应（**placebo effect**）指人只因为相信自己接受了治疗，感觉或表现就变好。RCT 不告诉参与者分组，就是为了不让“知道自己被治疗”本身造成差别。课件只在括号里提到这个词。"
+        },
+        {
+          "type": "analogy",
+          "zh": "想知道一个复习 App 有没有用。如果让同学自己选用不用，爱学习的人更可能用（混杂因素）。RCT 的做法是抽签决定谁用：人够多时，爱学习的人会差不多平均地落在两组，最后两组成绩的差别就只能归于 App 或者巧合。",
+          "limit": "有些事没法抽签决定（比如不能抽签让人吸烟），这时只能靠观察到的相关加上 Hill 的观点来判断。"
+        },
+        {
+          "type": "text",
+          "zh": "p.31 的分工：Significance tests address chance；Hill's criteria address reverse causation and confounders；RCTs address unthought of confounders。RCT 的强项是“没想到的混杂因素”：把收入对齐（p.14 的 C）只能排除你想到的那几个，随机分组连没想到的也一起抵消了。第三步“by more than chance would explain”说明 RCT 也还要排除巧合。"
+        },
+        {
+          "type": "text",
+          "zh": "因果建模（**causal modelling**，p.23）：20 世纪 80 年代以来，哲学家和计算机科学家用数学研究因果，这类文献叫因果建模。Judea Pearl 关于因果图（**causal diagrams**）和反事实（**counterfactuals**，“如果当时不是 X，会怎样”）的研究特别有影响；课件配图是他和 Dana Mackenzie 的书 The Book of Why。这一页是背景，知道即可。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "三种工具的分工别配错：显著性检验→巧合；Hill 的观点→反向因果和混杂因素；RCT→没想到的混杂因素（p.31）。"
+            },
+            {
+              "zh": "RCT 的组要“够大”（p.22 第二步）：人太少时，两组可能碰巧不一样。"
+            },
+            {
+              "zh": "处理组只多一点点不够，要多到“超出巧合能解释的范围”（p.22 第三步）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "本站练习：按第 8 讲，随机对照试验最突出的优点是什么？",
+            "en": "According to Lecture 8, what is the main strength of a randomized controlled trial?"
+          },
+          "options": [
+            {
+              "zh": "它能处理连研究者都没想到的混杂因素",
+              "en": "It addresses confounders that nobody has thought of"
+            },
+            {
+              "zh": "它不用考虑巧合",
+              "en": "It doesn't need to consider chance"
+            },
+            {
+              "zh": "它不需要对照组",
+              "en": "It doesn't need a control group"
+            },
+            {
+              "zh": "它会告诉参与者自己在哪一组",
+              "en": "It tells participants which group they are in"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A：p.31 说 RCTs address unthought of confounders；够大的随机分组让两组除了处理以外各方面都相似，连没想到的混杂因素也抵消了（p.22）。B 错：第三步仍要判断差别是否“超出巧合能解释的范围”。C 错：RCT 就是拿处理组和对照组比。D 说反了：p.22 说不要告诉参与者分组（安慰剂效应）。",
+            "en": "A (p.31, p.22). B is wrong because step 3 still rules out chance; C is wrong because an RCT compares a treatment group with a control group; D reverses p.22's advice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09-absolute-relative-risk",
+      "title": {
+        "zh": "绝对风险与相对风险：“50%”是谁的 50%？",
+        "en": "Absolute and relative risk: a percentage of what?"
+      },
+      "slides": "24-27",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "因果概括只说 X 提高了 Y 的概率，没说提高了多少（p.24）。风险数字（**risk figures**）说的才是“多少”。风险（**risk**）在这里＝某个结果发生的概率，也就是 p.24 说的绝对风险（**absolute risk**）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.24）",
+            "en": "Course wording (p.24)"
+          },
+          "items": [
+            {
+              "zh": "因果概括不说 X 把 Y 的概率提高了多少，风险数字才说。",
+              "en": "A causal generalization doesn't say by how much X raises the probability of Y. Risk figures do."
+            },
+            {
+              "zh": "绝对风险：某个结果发生的概率，比如一户人家今年被入室盗窃的机会是百分之二（100 户里 2 户）。",
+              "en": "Absolute Risk: The probability that an outcome will happen, such as a 2 in 100 chance that a home is broken into this year."
+            },
+            {
+              "zh": "相对风险：一个绝对风险与另一个绝对风险的比值，常常写成百分比变化。",
+              "en": "Relative Risk: The ratio of one absolute risk to another, often reported as a percentage change."
+            },
+            {
+              "zh": "相对风险是绝对风险的百分比增减。",
+              "en": "A relative risk is a percentage increase/decrease of an absolute risk."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：比值（**ratio**）＝一个数除以另一个数。绝对风险回答“发生的机会有多大”；相对风险（**relative risk**）回答“比原来变了百分之几”。同一个变化，用相对风险说，常常听起来大得多。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "p.25 的表 Row",
+            "数字 Number",
+            "怎么来的 How we get it"
+          ],
+          "rows": [
+            [
+              "Break-ins per 100 homes per year, without cameras",
+              "2",
+              "广告题设：没装摄像头的 100 户，每年 2 户被盗"
+            ],
+            [
+              "Break-ins per 100 homes per year, with cameras",
+              "1",
+              "“减少 50%”：2 的 50% 是 1，2 − 1 = 1"
+            ],
+            [
+              "Relative reduction",
+              "50%",
+              "(2 − 1) ÷ 2 = 50%"
+            ],
+            [
+              "Absolute reduction",
+              "1%",
+              "2% − 1% = 1%（100 户里少 1 户）"
+            ],
+            [
+              "Homes that need cameras to prevent one break-in a year",
+              "100",
+              "每 100 户每年少 1 起，所以要 100 户都装，一年才少 1 起"
+            ]
+          ],
+          "caption": {
+            "zh": "A Percentage of What?（p.25）：广告说家用摄像头能让入室盗窃的风险降低 50%。The ad gives only the one that sounds larger：广告只给听起来更大的那个数。",
+            "en": "A percentage of what? (p.25)"
+          }
+        },
+        {
+          "type": "formula",
+          "expr": "relative risk = new risk ÷ old risk\npercentage change = (new risk − old risk) ÷ old risk\nabsolute change = new risk − old risk\nhomes needed to prevent one break-in = 1 ÷ (old risk − new risk)",
+          "zh": "这是本站从 p.25 的数字整理出的算法，课件没写成公式。摄像头例子：1 ÷ 2 = 0.5，也就是“降低 50%”；(1 − 2) ÷ 2 = −50%；1 − 2 = −1（每 100 户少 1 起，即 1%）；1 ÷ (2/100 − 1/100) = 1 ÷ 0.01 = 100（100 户都装，一年才少 1 起）。求职题（p.27）：100 份里 4 份，提高 50% 就是 4 × 1.5 = 6 份，多出 6 − 4 = 2 份。"
+        },
+        {
+          "type": "text",
+          "zh": "p.26 用 Hill 的数据说明“哪个数字回答哪个问题”：英国医生每年死于肺癌的比率，按每天吸烟的支数分组，单位是每 1,000 人。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Cigarettes per day（每天吸烟支数）",
+            "0",
+            "1–14",
+            "15–24",
+            "25+"
+          ],
+          "rows": [
+            [
+              "Death rate（死亡率，每 1,000 人）",
+              "0.07",
+              "0.57",
+              "1.39",
+              "2.27"
+            ],
+            [
+              "Ratio to non-smokers（与不吸烟者之比）",
+              "—",
+              "8",
+              "20",
+              "32"
+            ],
+            [
+              "Extra deaths per 1,000（每 1,000 人多死几人）",
+              "—",
+              "0.50",
+              "1.32",
+              "2.20"
+            ]
+          ],
+          "caption": {
+            "zh": "Which Number Answers Which Question（p.26）。比值＝死亡率 ÷ 0.07（取整）；多出的死亡＝死亡率 − 0.07。",
+            "en": "Hill's annual lung cancer death rates among British doctors, per 1,000 (p.26)."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.26）",
+            "en": "Course wording (p.26)"
+          },
+          "items": [
+            {
+              "zh": "问“吸烟多造成了多少死亡？”，用差值。",
+              "en": "\"How many extra deaths does smoking cause?\" Use the differences."
+            },
+            {
+              "zh": "问“吸烟会导致肺癌吗？”，用比值。Hill 说比值在这里“信息量大得多”：三十倍的差别很难用别的方式解释。",
+              "en": "\"Does smoking cause lung cancer?\" Use the ratios. Hill calls them \"far more informative\" here: A thirtyfold difference is very hard to explain any other way."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "自己把 p.26 的数算一遍",
+            "en": "Recompute p.26"
+          },
+          "steps": [
+            {
+              "zh": "比值（相对）：0.57 ÷ 0.07 ≈ 8.1 → 8；1.39 ÷ 0.07 ≈ 19.9 → 20；2.27 ÷ 0.07 ≈ 32.4 → 32。",
+              "en": "Ratios: 0.57 ÷ 0.07 ≈ 8; 1.39 ÷ 0.07 ≈ 20; 2.27 ÷ 0.07 ≈ 32."
+            },
+            {
+              "zh": "差值（绝对）：0.57 − 0.07 = 0.50；1.39 − 0.07 = 1.32；2.27 − 0.07 = 2.20。",
+              "en": "Differences: 0.50, 1.32 and 2.20 extra deaths per 1,000."
+            },
+            {
+              "zh": "问“多造成多少死亡”→ 用差值：每天吸 25 支以上的人，每 1,000 人每年多死 2.20 人。",
+              "en": "Extra deaths: 2.20 more per 1,000 a year among those who smoke 25 or more a day."
+            },
+            {
+              "zh": "问“是不是因果”→ 用比值：32 倍（约三十倍）这么大的差别，混杂因素很难解释掉（Hill 的 Strength）。",
+              "en": "Causation: a ratio of 32 (about thirtyfold) is very hard to explain any other way."
+            }
+          ],
+          "answer": {
+            "zh": "差值（绝对）回答“多了多少”；比值（相对）回答“是不是因果”：倍数越大，混杂因素越难解释（Hill 的 Strength）。",
+            "en": "Differences answer 'how many extra'; ratios answer 'is it causal'."
+          }
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "课堂题（p.27）：一个求职网站说，它的高级会员能让你拿到面试的机会提高 50%。假设不用会员时，100 份申请里有 4 份能拿到面试。用了会员，100 份申请里会多出几份拿到面试？",
+            "en": "A job-search site says that its premium plan raises your chance of getting an interview by 50 per cent. Suppose that 4 in 100 applications lead to an interview without the plan. Out of 100 applications, how many more would lead to an interview with the plan?"
+          },
+          "options": [
+            {
+              "zh": "2",
+              "en": "2"
+            },
+            {
+              "zh": "4",
+              "en": "4"
+            },
+            {
+              "zh": "6",
+              "en": "6"
+            },
+            {
+              "zh": "50",
+              "en": "50"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A（2）。“提高 50%”是相对变化：在原来的 4 上加 4 的 50%。4 × 50% = 2，用会员时是 4 + 2 = 6 份，所以多出 2 份。B（4）是原来的数，或者误以为翻了一倍（翻倍才是提高 100%）。C（6）是用会员后的总数，题目问的是“多出几份”。D（50）把相对的 50% 当成了“100 份里多 50 份”，这正是 p.25 说的广告效果：只给听起来大的数。绝对增加只有 2 个百分点。",
+            "en": "A: 50% of 4 is 2, so 4 in 100 becomes 6 in 100, which is 2 more. B is the starting figure; C is the new total, not the increase; D reads the relative 50% as an absolute increase."
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "zh": "广告说家用摄像头能把入室盗窃的风险降低 50%。解释绝对风险和相对风险的区别，并说明广告的数字为什么会误导人。",
+            "en": "An ad says that home cameras cut your risk of a break-in by 50 per cent. Explain the difference between absolute and relative risk, and why the ad's figure can mislead."
+          },
+          "answer": {
+            "zh": "得分点：① 两个定义，用 p.24 的原话；② 用 p.25 的数字算：2 → 1，相对减少 50%，绝对减少 1%，100 户装摄像头一年才少 1 起；③ 点明：广告只给听起来更大的相对数字（p.25）；④ 加分：看到百分比变化，先问“原来的绝对风险是多少”（A percentage of what?）。",
+            "en": "Absolute risk is the probability that an outcome will happen, such as a 2 in 100 chance that a home is broken into this year. Relative risk is the ratio of one absolute risk to another, often reported as a percentage change. If 2 in 100 homes without cameras are broken into each year, a 50 per cent cut lowers this to 1 in 100. The relative reduction is 50%, but the absolute reduction is only 1% (one home in 100), so 100 homes need cameras to prevent one break-in a year. The ad gives only the figure that sounds larger."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "看到“降低／提高 X%”，先问：是谁的 X%？原来的绝对风险是多少（p.25 的标题 A Percentage of What?）。"
+            },
+            {
+              "zh": "“提高 50%”不是“加 50 个百分点”（p.27 的 D），也不是“翻倍”（翻倍是提高 100%）。"
+            },
+            {
+              "zh": "问“多造成多少”用差值（绝对），问“是不是因果”用比值（相对）（p.26）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10-incidence-detection-margin-of-error",
+      "title": {
+        "zh": "发病与检出；误差范围",
+        "en": "Incidence and detection; the margin of error"
+      },
+      "slides": "28-30",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "发病（**incidence**）＝实际有多少人得了这种病；检出（**detection**）＝有多少人被诊断出来。两者不一样：筛查（**screening**，给还没有症状的人做检查）可以让检出变多，而实际发病并没有变多（p.28）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.28）",
+            "en": "Course wording (p.28)"
+          },
+          "items": [
+            {
+              "zh": "小心区分发病（实际有多少人得病）和检出（有多少人被诊断出来）。",
+              "en": "Beware of the difference between incidence (how many people actually have a disease) and detection (how many are diagnosed)."
+            },
+            {
+              "zh": "筛查可以提高检出，而不提高发病。",
+              "en": "Screening can raise detection without raising incidence."
+            },
+            {
+              "zh": "要看行为有没有变化，而不只是态度有没有变化。",
+              "en": "Look for behavioural changes, not mere attitude changes."
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "韩国的甲状腺癌（p.28）",
+            "en": "Thyroid cancer in South Korea (p.28)"
+          },
+          "steps": [
+            {
+              "zh": "超声筛查甲状腺癌普及以后，诊断数上升了大约十五倍（rose about fifteenfold）。"
+            },
+            {
+              "zh": "可是甲状腺癌的死亡数没有变（Deaths from thyroid cancer didn't change）。"
+            },
+            {
+              "zh": "原因：筛查找到的是一些永远不会造成伤害的小肿瘤（small tumours that would never have caused harm）。"
+            },
+            {
+              "zh": "所以“诊断多了约十五倍”不说明有害的癌症真的多了十五倍：变多的是检出，不是发病。"
+            }
+          ],
+          "answer": {
+            "zh": "看到“某病病例暴增”，先问：是更多人得病，还是查得更多、诊断得更多？像这里一样，找一个更接近真实伤害的数字（死亡数）来对照。",
+            "en": "When reported cases jump, ask whether incidence or only detection has risen."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "“Look for behavioural changes, not mere attitude changes”这句课件没有展开。本站的理解：一个数字变了，要问它量的是人们实际做了什么（行为），还是只是人们怎么说、怎么想（态度）。比如反霸凌宣传之后，说“霸凌不对”的学生多了（态度变了），不等于霸凌真的少了（行为变了）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.29）",
+            "en": "Course wording (p.29)"
+          },
+          "items": [
+            {
+              "zh": "误差范围：一个误差范围为 n 个百分点的民调，预测真实百分比的误差在 n 个百分点以内，这个预测有 95% 的概率是对的。",
+              "en": "Margin of Error: A poll with a margin of error of n points predicts the actual percentage to within n points, with a 95 per cent probability of being right."
+            },
+            {
+              "zh": "“在误差范围之内”不等于“打平”。民调的最佳估计仍然可能显示一方领先。",
+              "en": "\"Within the margin of error\" doesn't mean \"tied.\" The poll's best estimate could still show a lead."
+            },
+            {
+              "zh": "它只涵盖抽样误差，完全不管问题的措辞、拒绝回答的人，或者样本不具代表性（第 5 讲）。",
+              "en": "It covers sampling error only. It says nothing about question wording, people who refuse to answer, or an unrepresentative sample (Lecture 5)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开讲：民调（**poll**）＝问一部分人（样本 **sample**），用来估计全体（总体 **population**）的看法。百分点（**points**）＝两个百分比之间的差，比如 47% 和 44% 差 3 个百分点。抽样误差（**sampling error**）＝只问了一部分人、没问所有人而产生的误差。第 5 讲 p.34：有代表性的样本（**representative sample**）＝和总体在相关方面相似的样本。"
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "课堂题（p.30）：一项对 1,000 名 Mississauga 居民的民调（误差范围 3 个百分点）发现：47% 支持增加自行车道的方案，44% 反对。一位电台主持人说，居民意见各占一半。最好的回应是哪个？",
+            "en": "A poll of 1,000 Mississauga residents, with a margin of error of 3 points, finds that 47 per cent support a plan to add bike lanes and 44 per cent oppose it. A radio host says that residents are evenly split. Which is the best reply?"
+          },
+          "options": [
+            {
+              "zh": "你说得对：差距在误差范围之内",
+              "en": "You're right: The gap is within the margin of error"
+            },
+            {
+              "zh": "方案领先，所以大多数居民支持它",
+              "en": "The plan is ahead, so most residents support it"
+            },
+            {
+              "zh": "1,000 人的民调没法告诉我们 70 万居民怎么想",
+              "en": "A poll of 1,000 can't tell us what 700,000 residents think"
+            },
+            {
+              "zh": "方案很可能有更多人支持，但还没有定论",
+              "en": "The plan probably has more support, but it isn't settled"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。最佳估计是 47 比 44，方案领先 3 个百分点；但每个数字都可能有 ±3 的误差（支持 44%–50%，反对 41%–47%），两个范围重叠，所以领先不确定。“很可能领先、但没有定论”正是 p.29 的意思：在误差范围之内不等于打平，最佳估计仍显示领先。A（within the margin of error）正是 p.29 警告的错误。B（most residents support it）错两处：47% 不到一半，算不上“大多数”；也忽略了误差范围。C（can't tell us what 700,000 residents think）错：误差范围的意思就是这个样本能把真实百分比估计到 ±3 以内（95% 的概率）；只要样本有代表性，样本比总体小不是问题。",
+            "en": "D: the best estimate shows a 3-point lead, but the ranges overlap, so the lead is probable, not settled. A is the error p.29 warns against; B calls 47% 'most' and ignores the margin; C ignores what a margin of error means."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "发病和检出别混：诊断变多不等于病变多（p.28）。"
+            },
+            {
+              "zh": "“在误差范围之内”不等于“打平”（p.29、p.31）：最佳估计领先，就是“很可能领先，但不确定”。",
+              "en": "\"Within the margin of error\" doesn't mean \"tied.\""
+            },
+            {
+              "zh": "误差范围只管抽样误差，不管问法、拒答和样本不具代表性（p.29）。误差范围小，不代表民调没有偏差。"
+            },
+            {
+              "zh": "误差范围有 95% 的把握，不是 100%（p.29 的定义）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11-summary-part-c",
+      "title": {
+        "zh": "总结与长答题演练",
+        "en": "Summary and a Part C practice"
+      },
+      "slides": "31-32",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话：总结（p.31）",
+            "en": "Course wording: Summary (p.31)"
+          },
+          "items": [
+            {
+              "zh": "要论证某个原因，就列出可能的原因，再说明其中一个更可能。",
+              "en": "To argue for a cause, list the possible causes and show that one's more likely."
+            },
+            {
+              "zh": "X 导致 Y 的意思是 X 提高了 Y 的概率。",
+              "en": "X causes Y means that X raises the probability of Y."
+            },
+            {
+              "zh": "相关可能来自 X 导致 Y、Y 导致 X、混杂因素或巧合（虚假相关）。所以相关不蕴涵因果。",
+              "en": "A correlation can come from X causing Y, Y causing X, a confounder, or coincidence (spurious correlation). So correlation doesn't entail causation."
+            },
+            {
+              "zh": "显著性检验处理巧合。",
+              "en": "Significance tests address chance."
+            },
+            {
+              "zh": "Hill 的标准处理反向因果和混杂因素。",
+              "en": "Hill's criteria address reverse causation and confounders."
+            },
+            {
+              "zh": "随机对照试验处理没想到的混杂因素。",
+              "en": "RCTs address unthought of confounders."
+            },
+            {
+              "zh": "小心相对风险和绝对风险的区别。",
+              "en": "Beware of relative risk vs absolute risk."
+            },
+            {
+              "zh": "“在误差范围之内”不等于“打平”。",
+              "en": "\"Within the margin of error\" doesn't mean \"tied.\""
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "warn",
+          "zh": "p.31 第三条的括号要小心：(spurious correlation) 紧跟在 coincidence 后面，像是只指巧合；但 p.12 的定义是 A correlation that arises by coincidence or a common cause...，混杂因素造成的相关也算虚假相关。写定义按 p.12（见 s05）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "对手解释 Rival explanation",
+            "p.11 的例子 Example",
+            "用什么排除 What addresses it"
+          ],
+          "rows": [
+            [
+              "Y causes X（反向因果 reverse causation）",
+              "Anxious teens spend more time online.",
+              "Hill's criteria（p.31）；最直接的是 Temporality：原因要在结果之前"
+            ],
+            [
+              "Z causes both（混杂因素 confounder）",
+              "Loneliness could lead to both.",
+              "Hill's criteria（p.31）；把想到的混杂因素对齐（p.14 的 C）；RCTs 连没想到的也排除（p.31）"
+            ],
+            [
+              "Coincidence（巧合 chance）",
+              "Compare enough pairs, and some will correlate by chance.",
+              "Significance tests（p.31）"
+            ]
+          ],
+          "caption": {
+            "zh": "要论证 X 导致 Y，三种对手解释都要排除（p.11）。“Temporality 最直接”和“对齐混杂因素”是本站补的说明。",
+            "en": "Which tool addresses which rival explanation (p.11, 31)."
+          }
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "title": {
+            "zh": "长答题（Part C）：结论是“X 导致 Y”时怎么做",
+            "en": "Part C: when the conclusion is 'X causes Y'"
+          },
+          "items": [
+            {
+              "zh": "重构（**reconstruct**）：按标准形式（**standard form**）一行一个前提写 P1)、P2)……，最后一个前提下面画一条横线（--------），再写 C)。"
+            },
+            {
+              "zh": "原文排除了一些原因（像电池、Leila）：套 p.5 的因果论证模式，把列举可能原因的 P2 补出来，标 Implicit:。"
+            },
+            {
+              "zh": "原文只拿一个相关就下因果结论（像社交媒体）：补连接前提（**connecting premise**），按第 6 讲写成覆盖概括 P2) Implicit: Whenever X and Y are correlated, X causes Y.（第 9 讲 p.20：这正是 Mistaking correlation for cause 背后的假的一般前提。）"
+            },
+            {
+              "zh": "评价（**evaluate**）：先看逻辑（有效吗？有力度吗？），再看前提（真吗？有证据吗？）：反向因果、混杂因素、巧合排除了吗？数字是相对的还是绝对的？最后下结论（可靠还是不可靠），并说出还缺什么证据。"
+            }
+          ]
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "zh": "把下面这段话重构成标准形式（补出隐含前提），然后评价它：“每天用社交媒体超过三小时的青少年，报告焦虑的可能性是其他青少年的两倍。所以社交媒体正在让青少年焦虑。”（p.10）",
+            "en": "Reconstruct the following argument in standard form, adding any implicit premises, and then evaluate it: \"Teens who use social media over three hours a day are twice as likely to report anxiety as other teens. So social media is making teens anxious.\" (p.10)"
+          },
+          "answer": {
+            "zh": "得分点（本站的评分思路，不是官方标准）：① 标准形式：P1 写原文的相关；P2 写隐含的连接前提（**connecting premise**），按第 6 讲用覆盖概括写成 Whenever X and Y are correlated, X causes Y，并标 Implicit:；横线下写 C。② 逻辑：不补 P2 时就是“相关所以因果”，既不有效也没有力度（p.10）；补上 P2 后有效。③ 前提：P1 是报道的数字，可以先接受；P2 是假的，因为相关还可能来自 Y 导致 X、混杂因素或巧合（p.11），反例是冰淇淋和溺水（p.13）；再结合原文说出三种：焦虑的青少年上网更多、孤独导致两者、不知道调查了多少人。④ 结论：有效但不可靠（valid but unsound），犯了第 9 讲 p.20 的 **Mistaking correlation for cause**；把 P2 改弱成“通常”也没用，因为这个模式连力度都没有（p.10）；不可靠的论证对结论什么也没说明（第 6 讲 p.33），社交媒体仍可能让人焦虑。⑤ 加分：说出要什么证据才能排除另外三种：时间顺序（先用社交媒体、后焦虑）、对齐孤独后差距仍在、随机对照试验。⑥ 这里有取舍（judgement call），两种重构都说得通：也可以按 p.5 的模式更宽容地重构（P2 Implicit：相关来自四种可能之一；P3 Implicit：另外三种都不成立），这样也有效，但 P3 在原文里毫无支持，结论同样立不住。第 6 讲 p.14 提醒 Don't invent a better premise for the arguer，所以上面用连接前提的写法更稳。",
+            "en": "P1) Teens who use social media over three hours a day are twice as likely to report anxiety as other teens.\nP2) Implicit: Whenever X and Y are correlated, X causes Y.\n--------\nC) Social media is making teens anxious.\nP1 reports a correlation between heavy social media use (X) and anxiety (Y), and we can accept it as reported. Without P2, the argument has the pattern 'X is correlated with Y, so X causes Y', which is neither valid nor forceful. P2 is the covering generalization the arguer assumes, and with it the argument is valid. But P2 is false: a correlation can come from X causing Y, Y causing X, a confounder, or coincidence. For example, ice cream and drownings are correlated because both are more common in summer. Here, anxious teens may spend more time online (Y causes X), loneliness could lead to both (a confounder), and we aren't told how many teens were studied (coincidence). So the argument is valid but unsound: it mistakes correlation for cause. A weaker premise, such as 'Usually, when X and Y are correlated, X causes Y', doesn't help, because the pattern isn't even forceful. An unsound argument tells us nothing about its conclusion, so social media may still make teens anxious. To show that it does, we would need to rule out the other three possibilities: for example, show that the heavy use comes before the anxiety, show that the gap holds when loneliness is matched, or run a randomized controlled trial."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "相关 vs 因果：相关是比例的比较，因果是提高概率；因果蕴涵相关，相关不蕴涵因果（p.10、p.7、p.11）。"
+            },
+            {
+              "zh": "虚假相关 vs 反向因果：虚假相关的 X、Y 之间没有直接因果（巧合或共同原因，p.12）；反向因果是 Y 真的导致 X。"
+            },
+            {
+              "zh": "p 值 vs 零假设为真的概率：p 值是“假定零假设为真时，看到这么极端的证据的概率”（p.16–17）。"
+            },
+            {
+              "zh": "相对 vs 绝对：2 → 1 是相对减少 50%、绝对减少 1%（p.25）。发病 vs 检出（p.28）；误差范围之内 vs 打平（p.29）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "zh": "本站练习：下面哪句话和第 8 讲 p.31 的总结一致？",
+            "en": "Which statement matches the summary of Lecture 8 (p.31)?"
+          },
+          "options": [
+            {
+              "zh": "显著性检验处理混杂因素",
+              "en": "Significance tests address confounders"
+            },
+            {
+              "zh": "Hill 的标准处理反向因果和混杂因素",
+              "en": "Hill's criteria address reverse causation and confounders"
+            },
+            {
+              "zh": "随机对照试验只处理巧合",
+              "en": "RCTs address only chance"
+            },
+            {
+              "zh": "“在误差范围之内”就是“打平”",
+              "en": "\"Within the margin of error\" means \"tied\""
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选 B，这是 p.31 原话。A 错：显著性检验处理的是巧合（chance）。C 错：随机对照试验处理的是没想到的混杂因素。D 正好说反：p.31 说 within the margin of error 不等于 tied。",
+            "en": "B is p.31's wording. Significance tests address chance, RCTs address unthought of confounders, and within the margin of error doesn't mean tied."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "p.32：下一讲（11 月 17 日）是伪推理（**Pseudo-Reasoning**），对应本站“期末复习 9”。第 9 讲 p.20 的因果谬误（如 **Mistaking correlation for cause**）就是本讲内容的“谬误版”，可以接着复习。"
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "zh": "要论证一个原因，就列出可能的原因，说明其中一个更可能：事实是 A、B 或 C 造成的；不是 B，也不是 C；所以是 A。",
+      "en": "To argue for a cause, list the possible causes and show that one's more likely: the agreed fact was caused by A, B, or C; B and C aren't the case; so it was caused by A."
+    },
+    {
+      "zh": "X 导致 Y 的意思是 X 提高 Y 的概率，不是“X 的人很可能 Y”。",
+      "en": "X causes Y means that X raises the probability of Y, not that X will probably lead to Y."
+    },
+    {
+      "zh": "X 和 Y 相关，是指 X 的东西里 Y 的比例比非 X 里高；因果蕴涵相关，相关不蕴涵因果。",
+      "en": "X and Y are correlated when the proportion of things that are Y is higher among things that are X than among things that aren't X; causation entails correlation, but correlation doesn't entail causation."
+    },
+    {
+      "zh": "相关可能来自 X 导致 Y、Y 导致 X、混杂因素或巧合，所以论证 X 导致 Y 必须排除另外三种。",
+      "en": "A correlation can come from X causing Y, Y causing X, a confounder, or coincidence, so an argument that X causes Y has to rule out the other three possibilities."
+    },
+    {
+      "zh": "p 值是假定零假设为真时，看到至少这么极端的证据的条件概率；它不告诉你零假设有多大可能为真，而且显著性检验只处理巧合。",
+      "en": "A p value is the conditional probability of evidence at least this extreme, given the null hypothesis; it doesn't tell you how probable the null hypothesis is, and significance tests address only chance."
+    },
+    {
+      "zh": "Hill 的九个观点处理反向因果和混杂因素，但会出错；随机对照试验处理没想到的混杂因素。",
+      "en": "Hill's nine viewpoints address reverse causation and confounders but are fallible; RCTs address unthought of confounders."
+    },
+    {
+      "zh": "相对风险是绝对风险的百分比变化：从 100 分之 2 降到 100 分之 1，是相对减少 50%、绝对减少 1%。",
+      "en": "A relative risk is a percentage change of an absolute risk: cutting a 2 in 100 risk to 1 in 100 is a 50% relative reduction but a 1% absolute reduction."
+    },
+    {
+      "zh": "筛查能提高检出而不提高发病；“在误差范围之内”不等于“打平”。",
+      "en": "Screening can raise detection without raising incidence, and \"within the margin of error\" doesn't mean \"tied.\""
+    }
+  ],
+  "examFocus": [
+    {
+      "en": "Reconstruct an argument for a cause with the causal argument pattern and criticize it by naming a cause that P2 leaves out (the Leila question).",
+      "zh": "选择题和长答题都会用：补出隐含的 P2，攻击它漏掉的原因；别只说“不能确定”。",
+      "sectionId": "s02-causal-argument-pattern"
+    },
+    {
+      "en": "Say what follows validly from 'X causes Y' (the Ana question).",
+      "zh": "只有“X 提高 Y 的概率”能有效推出；“很可能”“一定”“大多数”都推不出。",
+      "sectionId": "s03-causal-generalizations"
+    },
+    {
+      "en": "Explain why correlation doesn't entail causation, with the four things a correlation can mean.",
+      "zh": "简答题高频：写两个定义 + 三种对手解释 + 课件的社交媒体例子。",
+      "sectionId": "s04-correlation-four-meanings"
+    },
+    {
+      "en": "Identify a confounder and the finding that rules it out (the family dinner question).",
+      "zh": "对齐可能的混杂因素后差距仍在，才支持因果；样本大只排除巧合。",
+      "sectionId": "s05-spurious-correlations-confounders"
+    },
+    {
+      "en": "Define a p value and give the problems with significance tests.",
+      "zh": "p 值的定义要背原话；三个问题：不是零假设的概率、门槛随意、p-hacking；只处理巧合。",
+      "sectionId": "s06-significance-tests"
+    },
+    {
+      "en": "Use Hill's viewpoints, especially strength, to say why a weak association may not be causal (the night-shift question).",
+      "zh": "1.4 倍的小差别容易被混杂因素解释；20 万人、p < 0.001 说明不太像巧合，问题不在巧合。",
+      "sectionId": "s07-hills-viewpoints"
+    },
+    {
+      "en": "Compute absolute and relative changes from a risk figure (the camera ad and the job-search question).",
+      "zh": "计算题：4 的 50% 是 2；相对 50% 可能只是绝对 1%。",
+      "sectionId": "s09-absolute-relative-risk"
+    },
+    {
+      "en": "Read a poll with a margin of error, and tell incidence from detection.",
+      "zh": "在误差范围之内不等于打平；诊断变多不等于病变多。",
+      "sectionId": "s10-incidence-detection-margin-of-error"
+    },
+    {
+      "en": "Part C: reconstruct and evaluate an argument from a correlation to a cause.",
+      "zh": "长答题模板：标准形式（P1、P2、横线、C）+ Implicit 连接前提 + 逻辑 + 前提真假（漏掉的对手解释）+ 结论和还缺的证据。",
+      "sectionId": "s11-summary-part-c"
+    }
+  ]
+}

@@ -79,6 +79,8 @@ test('lecture and module cards share the main-unit style; labs keep theirs', () 
   assert.equal(unitCardVariant('lecture'), 'lecture');
   assert.equal(unitCardVariant('module'), 'lecture');
   assert.equal(unitCardVariant('lab'), 'lab');
+  assert.equal(unitCardVariant('final'), 'final');
+  assert.equal(unitCardVariant('guest'), 'lecture');
   assert.equal(unitCardVariant('reading'), 'lecture');
   assert.equal(unitCardVariant(undefined), 'lecture');
 });

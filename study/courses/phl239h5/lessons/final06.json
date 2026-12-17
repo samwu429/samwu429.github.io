@@ -1,0 +1,2137 @@
+{
+  "id": "final06",
+  "kind": "final",
+  "number": 6,
+  "title": {
+    "en": "Lecture 6: Argument Reconstruction",
+    "zh": "第 6 讲 论证重构"
+  },
+  "sources": [
+    {
+      "file": "2026C_PHL239_6_Reconstruction.pdf",
+      "pages": 39
+    }
+  ],
+  "estimatedMinutes": 45,
+  "oneLiner": {
+    "zh": "第 6 讲是重构（把一段话整理成标准形式）的收尾课，讲八个技巧：删掉无关的话、把独立的理由当成分开的论证、理顺逻辑、拆掉修辞、去掉模糊词并把歧义词的每个意思各重构一遍、把隐含前提写出来、连接前提用覆盖概括、概括假了就缩小范围；然后讲实践推理（成本和效率前提）和期望值，最后用 Pascal 的赌注练一遍“重构 + 评价”。",
+    "en": "Lecture 6 gives the final reconstruction techniques (leave out irrelevant sentences, treat independent reasons as separate arguments, streamline the logic, defuse the rhetoric, drop vague words and reconstruct each meaning of an ambiguous one, make implicit premises explicit, use the covering generalization for a connecting premise, and narrow a false generalization's scope), then practical reasoning, expected value and Pascal's Wager."
+  },
+  "outcomes": [
+    {
+      "en": "Apply the final reconstruction techniques to a passage: leave out irrelevant sentences, treat independent reasons as separate arguments, streamline the logic, defuse the rhetoric, and drop vague words and reconstruct each meaning of an ambiguous one.",
+      "zh": "能对一段话用上第 6 讲的重构技巧：删掉无关的话、把独立的理由当成分开的论证、理顺逻辑、拆掉修辞、去掉模糊词并把歧义词的每个意思各重构一遍。"
+    },
+    {
+      "en": "Make implicit premises explicit and supply the best connecting premise: the covering generalization, using what the arguer stated, with its scope narrowed when it is false.",
+      "zh": "能把隐含前提写出来，并补出最好的连接前提：用上说话人说过的东西的覆盖概括；它是假的时，会缩小范围。"
+    },
+    {
+      "en": "Tell necessary from sufficient practical arguments, add cost and efficiency premises, and compare actions by expected value.",
+      "zh": "能分清必要型和充分型的实践论证，补上成本和效率前提，并用期望值比较不同行动。"
+    },
+    {
+      "en": "Reconstruct and evaluate Pascal's Wager the way Part C asks: standard form first, then logic and truth.",
+      "zh": "能像 C 部分那样重构并评价 Pascal 的赌注：先写标准形式，再评逻辑和真假。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01-relevance-and-independent-reasons",
+      "title": {
+        "zh": "相关性：无关的话删掉，独立的理由当成分开的论证",
+        "en": "Relevance: leave out irrelevant sentences, treat independent reasons as separate arguments"
+      },
+      "slides": "3-4",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "第 6 讲是重构（**reconstruction**）的最后一课。重构 = 把别人的一段话整理成标准形式（**standard form**）：上面一条条写前提（**premise**，给出的理由），最后写结论（**conclusion**，想让你接受的观点）。这一讲讲收尾技巧，先讲最简单的两条：无关的话删掉，独立的理由分开。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "这份课件的 RAT（课前小测）只有一张标题页，没有题目，所以本单元没有 RAT 题。每节末尾的选择题大多是课件里的 Question（共 9 道），另有 2 道本站自编题，会注明。本单元的页码（包括每节标注的课件页码）一律用课件右下角印的页码。没印页码的页（Question 页和少数几页）取前后两页之间的那个号，比如 p.3 和 p.5 之间的 Question 就是 p.4；分节标题页不编号，要引用就用它后面的第一张内容页。所以从 p.3 起，PDF 阅读器里的页码比这里多 2–4。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.3 的表，各栏连成句子）",
+            "en": "Course wording (p.3 table, cells joined)"
+          },
+          "items": [
+            {
+              "en": "Irrelevant: gives the conclusion no support. In the reconstruction: Leave the sentence out.",
+              "zh": "无关的话：对结论没有任何支持。重构时：把这句删掉。"
+            },
+            {
+              "en": "Independent: supports the conclusion by itself. In the reconstruction: Treat the two reasons as two arguments and assess each separately.",
+              "zh": "独立的理由：自己一个就能支持结论。重构时：把两个理由当成两个论证，分别评价。"
+            },
+            {
+              "en": "A false sentence doesn't always make the argument unsound.",
+              "zh": "一句假话不一定让论证变得不可靠。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "irrelevant",
+              "zh": "无关的",
+              "hint": "对结论没有任何支持的话，比如顺口提一句“我开 Tesla”。"
+            },
+            {
+              "en": "independent reason",
+              "zh": "独立的理由",
+              "hint": "不靠别的理由，自己一个就能支持结论。"
+            },
+            {
+              "en": "sound / unsound",
+              "zh": "可靠 / 不可靠",
+              "hint": "可靠 = 逻辑过关（有效或有归纳力度）而且前提全真；缺一样就不可靠（p.33）。"
+            },
+            {
+              "en": "assess",
+              "zh": "评价",
+              "hint": "判断论证好不好：逻辑行不行、前提真不真。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.3 的两个例子怎么重构",
+            "en": "Reconstructing the two examples on p.3"
+          },
+          "steps": [
+            {
+              "zh": "例 1 原话：“The 401 is usually jammed by four on a Friday. (I drive a Tesla, by the way.) So it'll be jammed this Friday at four.”（jammed = 堵车。）",
+              "en": "\"The 401 is usually jammed by four on a Friday. (I drive a Tesla, by the way.) So it'll be jammed this Friday at four.\""
+            },
+            {
+              "zh": "“我开 Tesla”对“这周五四点会堵车”没有任何支持，删掉。剩下的论证写成标准形式（见下面的英文）。P1 说的是 usually（通常），只能让结论很可能成立，所以 C 前写 Probably（第 5 讲 p.40）。",
+              "en": "P1) The 401 is usually jammed by four on a Friday.\n--------\nC) Probably, the 401 will be jammed this Friday at four."
+            },
+            {
+              "zh": "例 2 原话：“Don't order from that site. Shipping takes a month. Besides, it doesn't accept returns.” 送货要一个月、不能退货，每一条自己就能支持“别在那儿买”。",
+              "en": "\"Don't order from that site. Shipping takes a month. Besides, it doesn't accept returns.\""
+            },
+            {
+              "zh": "所以写成两个论证，分别评价（命令句改写成 should 句，和 p.19 实践推理的结论写法一样）。",
+              "en": "Argument 1:\nP1) Shipping from that site takes a month.\n--------\nC) You shouldn't order from that site.\nArgument 2:\nP1) That site doesn't accept returns.\n--------\nC) You shouldn't order from that site."
+            },
+            {
+              "zh": "假如其实三天就到货，论证一有假前提，不可靠；论证二照样可能可靠。这就是“一句假话不一定让论证不可靠”。（每个论证还要补一条连接前提，见第 5 节。）",
+              "en": "If shipping really takes three days, argument 1 is unsound, but argument 2 can still be sound."
+            }
+          ],
+          "answer": {
+            "zh": "无关的话删掉；独立的理由拆成几个论证，分别评价。",
+            "en": "Leave out what gives no support; split independent reasons into separate arguments and assess each."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "像外卖 App 的差评：“这家店送餐要一个小时，而且不给退款。”两条理由各自都能让你别点这家；就算“一个小时”是夸张，“不给退款”照样成立。评论里要是还写“顺便说一下，我住 5 楼”，这句跟店好不好无关，直接忽略。",
+          "limit": "生活里我们常把理由混在一起掂量；重构时要把独立的理由写成分开的论证，一个一个评。"
+        },
+        {
+          "type": "text",
+          "zh": "怎么判断两个理由是独立的，还是要配合起来用？问自己：只留下其中一条，它还支持结论吗？还支持，就是独立的；不支持了，两条就要一起用，写进同一个论证。p.4 的 Question 考的就是这个。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "以为一句假话就让整段话全部作废：如果它只是独立理由之一，只有它那个论证不可靠，另一个论证还可能可靠。"
+            },
+            {
+              "zh": "把要配合起来用的理由当成独立的：“四楼、没电梯”加“你拄拐到六月”，单拿“拄拐”推不出“别租”，两条要写在同一个论证里。"
+            },
+            {
+              "zh": "删的是“对结论没有支持”的话，不是你不同意的话。你不同意的前提要留着，评价时再说它是假的。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "(1) \"Don't rent that apartment. **It has bedbugs.** And it's an hour from campus.\"\n(2) \"Don't rent that apartment. **It's a fourth-floor walk-up.** And you'll be on crutches until June.\"\nSuppose that both underlined claims (shown here in bold) are false.\nWhich passage could still contain a sound argument?",
+            "zh": "（课件 p.4 的 Question）(1)“别租那间公寓。**它有臭虫。**而且它离学校一小时。”(2)“别租那间公寓。**它在四楼，没有电梯。**而且你要拄拐到六月。”假设两段里画线的话（这里用粗体）都是假的。哪一段仍然可能包含一个可靠的论证？"
+          },
+          "options": [
+            {
+              "en": "(1) only",
+              "zh": "只有 (1)"
+            },
+            {
+              "en": "(2) only",
+              "zh": "只有 (2)"
+            },
+            {
+              "en": "Both",
+              "zh": "两段都可能"
+            },
+            {
+              "en": "Neither",
+              "zh": "两段都不可能"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选“(1) only”。(1) 里“有臭虫”和“离学校一小时”是两个独立的理由（p.3），要拆成两个论证分开评：“有臭虫”是假的，只让第一个论证不可靠；“离学校一小时，所以别租”仍然可能可靠。(2) 里两句要配合起来用：拄拐之所以是别租的理由，是因为要爬四层楼梯。“没有电梯”是假的，这个唯一的论证就有假前提，而单靠“拄拐到六月”推不出“别租”。所以“(2) only”和“Both”错；“Neither”忽略了 (1) 里剩下的那个独立论证。",
+            "en": "In (1) the reasons are independent, so the 'hour from campus' argument can still be sound; in (2) the reasons only work together, so the false claim leaves no sound argument."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s02-logical-streamlining",
+      "title": {
+        "zh": "理顺逻辑：一句 since 说了三件事",
+        "en": "Streamlining the logic: what 'since' asserts"
+      },
+      "slides": "5-6",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "理顺逻辑（**streamline the logic**）= 把句子改写成最简单的逻辑形式，比如 if A then B（如果 A，那么 B）和 A or B（A 或者 B），让论证的骨架一眼看清。先认三个词：条件句（**conditional**）= “如果……那么……”这样的一句话；前件（**antecedent**）= 说是能保证另一部分为真的那部分，在 if A then B 里是 A；后件（**consequent**）= 被保证为真的那部分，也就是 B（第 4 讲 p.18）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.5）",
+            "en": "Course wording (p.5)"
+          },
+          "items": [
+            {
+              "en": "Streamline the logic: Use plain forms such as if A then B and A or B.",
+              "zh": "理顺逻辑：用简单的形式，比如“如果 A 那么 B”和“A 或 B”。"
+            },
+            {
+              "en": "A conditional asserts neither of its parts. \"Since\" asserts all three: The conditional, its antecedent, and its consequent.",
+              "zh": "条件句对它的两个部分都不做断言。since（既然）三样都断言：条件句本身、它的前件、它的后件。"
+            },
+            {
+              "en": "Treat \"because\" the same way when it gives a reason and not a cause.",
+              "zh": "because 给的是理由、不是原因时，也照这样处理。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.5）：标准形式",
+            "en": "Course wording (p.5): standard form"
+          },
+          "items": [
+            {
+              "en": "Since the Argos won the East final, they'll play in the Grey Cup.",
+              "zh": "原话：既然 Argos 赢了东区决赛，他们就会去打 Grey Cup。"
+            },
+            {
+              "en": "P1) If the Argos won the East final, they'll play in the Grey Cup.\nP2) The Argos won the East final.\n--------\nC) The Argos will play in the Grey Cup.",
+              "zh": "P1) 如果 Argos 赢了东区决赛，他们就会去打 Grey Cup。\nP2) Argos 赢了东区决赛。\n--------\nC) Argos 会去打 Grey Cup。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开看：单说“If the Argos won the East final, they'll play in the Grey Cup”，既没说他们赢了，也没说他们会去打，只说了两者的关系。一说“Since the Argos won...”，就同时断言了三件事：这个条件关系（P1）、前件“他们赢了”（P2）、后件“他们会去打”（C）。所以一句 since 句就是一个完整的论证。"
+        },
+        {
+          "type": "text",
+          "zh": "它的形式是“If P then Q；P；所以 Q”，叫肯定前件式（**modus ponens**），是有效的（第 4 讲 p.34）。有效（**valid**）= 前提不可能全真而结论假。"
+        },
+        {
+          "type": "analogy",
+          "zh": "朋友在微信上说“如果下雨，我就不去了”：他没说今天下雨，也没说他不去。要是他说“既然下雨了，我就不去了”，就等于说了三件事：下雨就不去（规则）、现在下雨（前件）、他不去（后件）。英文的 since 就像这里的“既然”。",
+          "limit": "中文的“因为”和英文的 because 一样有两种用法：给理由，或者给原因。下一段讲怎么区分。"
+        },
+        {
+          "type": "text",
+          "zh": "because 有两种用法（第 2 讲 p.12）。给理由（**reason**）：“The tap is leaking because there's a sound of dripping water”，滴水声是你相信“水龙头在漏”的证据，这是论证，照 since 拆。给原因（**cause**）：“The tap is leaking because it needs a new washer”，这是在解释（**explanation**）为什么漏，不是论证，不要这样拆。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "以为条件句断言了它的前件或后件：“If the Argos won the East final, they'll play in the Grey Cup”没说他们赢了，也没说他们会去打。"
+            },
+            {
+              "zh": "because 给的是原因（解释）时，还照 since 拆成“条件句 + 前件，所以后件”。原因不是理由，解释不是论证，这时不要拆。"
+            },
+            {
+              "zh": "把 since、because、so 这些指示词（**indicator words**）写进标准形式：第 2 讲 p.23 说指示词是多余的材料，不该出现在重构里。表示推断的 must 也去掉：p.6 的选项 A 写的是 \"the track ahead is blocked\"，不是 \"must be blocked\"。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Because the streetcar isn't moving, the track ahead must be blocked.\"\nSuppose that it's stopped at a red light and the track ahead is clear.\nWhich premise of the reconstruction is false?",
+            "zh": "（课件 p.6 的 Question）“因为电车不动了，前面的轨道一定是堵住了。”假设电车其实是在等红灯，前面的轨道是通的。重构出来的哪条前提是假的？"
+          },
+          "options": [
+            {
+              "en": "If the streetcar isn't moving, the track ahead is blocked",
+              "zh": "如果电车不动，前面的轨道就是堵住的"
+            },
+            {
+              "en": "The streetcar isn't moving",
+              "zh": "电车不动"
+            },
+            {
+              "en": "Both",
+              "zh": "两条都是假的"
+            },
+            {
+              "en": "Neither—the argument is invalid",
+              "zh": "都不假——这个论证无效"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "这里的 because 给的是理由（电车不动是你判断“轨道堵了”的证据），不是原因，所以照 since 拆（p.5）：\nP1) If the streetcar isn't moving, the track ahead is blocked.\nP2) The streetcar isn't moving.\n--------\nC) The track ahead is blocked.\n这是肯定前件式，有效。按题设，电车确实停着，P2 为真；轨道是通的，结论为假。有效的论证结论为假，前提里至少有一条是假的，那只能是 P1：前件真、后件假的条件句是假的。所以选 A。“The streetcar isn't moving”是真的（它在等红灯），B 和 C 错；论证形式有效，D 错。",
+            "en": "P2 is true (the streetcar is stopped) and the conclusion is false; since the form is valid, the conditional P1 must be false."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s03-defusing-the-rhetoric",
+      "title": {
+        "zh": "拆掉修辞：换成字面、中性的说法",
+        "en": "Defusing the rhetoric"
+      },
+      "slides": "7-8",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "修辞（**rhetoric**）让话听起来更有劲，但不增加任何理由。重构时要把它拆掉（**defuse**）：比喻（**metaphor**）、俚语（**slang**）和表达性称呼（**expressive epithet**）都换成字面、中性的说法（**literal, neutral wording**）。第 3 讲 p.6 说过：比喻按第一层意思（primary connotation，字面意思）通常是假的，说话人要传达的是它的第二层意思（secondary connotation）。重构时就把这第二层意思直接说出来。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.7）",
+            "en": "Course wording (p.7)"
+          },
+          "items": [
+            {
+              "en": "To defuse a passage, replace its metaphors (\"axed\"), slang (\"toast\"), and expressive epithets (\"the suits\") with literal, neutral wording.",
+              "zh": "拆掉一段话的修辞：把其中的比喻（axed，砍掉）、俚语（toast，完蛋了）和表达性称呼（the suits，穿西装的那帮人）换成字面、中性的说法。"
+            },
+            {
+              "en": "An expressive epithet refers to a person or group, as a name does, and characterizes them for effect: \"Sleepy Joe,\" \"Big Pharma.\"",
+              "zh": "表达性称呼像名字一样指一个人或一群人，同时为了效果给他们贴上评价，比如 Sleepy Joe、Big Pharma。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.7）：标准形式",
+            "en": "Course wording (p.7): standard form"
+          },
+          "items": [
+            {
+              "en": "The suits at Netflix just axed another fan favourite. That platform is toast.",
+              "zh": "原话：Netflix 那帮穿西装的又砍掉了一部粉丝最爱的剧。这平台要完蛋了。"
+            },
+            {
+              "en": "P1) Netflix's executives have cancelled another popular show.\nP2) If they have cancelled another popular show, Netflix will lose subscribers.\n--------\nC) Netflix will lose subscribers.",
+              "zh": "P1) Netflix 的高管又取消了一部受欢迎的剧。\nP2) 如果他们又取消了一部受欢迎的剧，Netflix 就会流失订阅用户。\n--------\nC) Netflix 会流失订阅用户。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "原话 Original",
+            "类型 Kind",
+            "重构里写成 Rewrite (p.7)"
+          ],
+          "rows": [
+            [
+              "the suits (at Netflix)",
+              "表达性称呼 expressive epithet",
+              "Netflix's executives"
+            ],
+            [
+              "axed",
+              "比喻 metaphor",
+              "cancelled"
+            ],
+            [
+              "fan favourite",
+              "口语说法（课件没有归类）",
+              "popular show"
+            ],
+            [
+              "That platform is toast.",
+              "俚语 slang",
+              "Netflix will lose subscribers."
+            ]
+          ],
+          "caption": {
+            "zh": "右栏的改写都来自 p.7 的标准形式。",
+            "en": "The rewrites come from the standard form on p.7."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "注意两点。① P2 原话里没有，是说话人默认的连接前提（第 5 节讲），课件这一页没给它标 Implicit。② 俚语“toast”被改成“Netflix will lose subscribers”：说出它最说得通的意思，不多也不少（第 3 讲 p.22：Determine the most plausible reading, then rewrite the sentence so it says only that）。"
+        },
+        {
+          "type": "analogy",
+          "zh": "网上吐槽：“资本家又砍了一部神剧，这平台要凉。”拆掉修辞就是：“公司高管又取消了一部受欢迎的剧，这个平台会流失用户。”“资本家”是带评价的称呼，“砍”是比喻，“凉”是俚语。",
+          "limit": "改写只去掉情绪，不能顺手加上原话没说的指控（比如“高管很贪婪”），也不能删掉原话的内容。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "只改了一半：“pushed a bill through”“closed-door talks”仍然是比喻性的说法。"
+            },
+            {
+              "zh": "改得太弱：“The legislature passed a bill”虽然中性，但丢掉了是谁做的、多快、私下谈成这些原话的内容。"
+            },
+            {
+              "zh": "改得太强：把原话只是暗示的东西写成明确的指控（“acted corruptly”）。那是你加的，不是原话的字面意思。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"The premier's cronies have rammed a backroom deal through the legislature.\"\nWhich rewrite belongs in a reconstruction?",
+            "zh": "（课件 p.8 的 Question）“省长的亲信们把一桩幕后交易硬塞过了议会。”哪种改写应该放进重构？"
+          },
+          "options": [
+            {
+              "en": "The premier's allies pushed a bill through after closed-door talks",
+              "zh": "省长的盟友在闭门谈判后把一项法案推了过去"
+            },
+            {
+              "en": "The premier's allies quickly passed a bill negotiated in private",
+              "zh": "省长的盟友很快通过了一项私下谈成的法案"
+            },
+            {
+              "en": "The legislature passed a bill",
+              "zh": "议会通过了一项法案"
+            },
+            {
+              "en": "The premier's allies acted corruptly in passing a bill",
+              "zh": "省长的盟友在通过法案时有腐败行为"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "原话有三处修辞：cronies（亲信）是带贬义的表达性称呼，rammed ... through（硬塞过去）和 backroom deal（幕后交易）是比喻。“quickly passed a bill negotiated in private”把三处都换成了字面、中性的说法，内容一样不少，所以选 B。A 还留着比喻（pushed through、closed-door）。C 中性但太弱，丢掉了是谁做的、很快、私下谈成这些内容。D 把原话的暗示写成了“腐败”的明确指控，不中性，也超出了字面意思。",
+            "en": "B replaces the epithet and the metaphors with literal, neutral wording and keeps the content; A keeps metaphors, C drops content, D adds a charge."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s04-ambiguous-and-vague-words",
+      "title": {
+        "zh": "歧义词和模糊词：各用什么办法处理",
+        "en": "Ambiguous and vague words in a reconstruction"
+      },
+      "slides": "9-10",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "歧义（**ambiguity**）= 一句话在语境里有不止一种说得通的意思，不知道说的是哪一个。模糊（**vagueness**）= 一个词的边界不清楚，没有一条清楚的线分开“算”和“不算”。一个词也可以两样都占，比如 cold（第 3 讲 p.10）。两种问题的处理办法不一样，p.9 的表各给了一个例子。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（第 3 讲 p.7、p.10）",
+            "en": "Course wording (Lecture 3, p.7, 10)"
+          },
+          "items": [
+            {
+              "en": "A sentence is ambiguous in a given context iff there's more than one proposition it could plausibly be taken to express in that context.",
+              "zh": "一句话在某个语境里有歧义，当且仅当（iff）它在这个语境里可以被合理地理解为表达了不止一个命题（proposition）。（第 3 讲 p.7）"
+            },
+            {
+              "en": "A word is vague when the extension of a word is indeterminate—there's no sharp edge between what counts and what doesn't.",
+              "zh": "一个词是模糊的：它所指的范围（extension）不确定，“算”和“不算”之间没有清楚的边界。（第 3 讲 p.10）"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.9 的表，右栏）",
+            "en": "Course wording (p.9 table, right column)"
+          },
+          "items": [
+            {
+              "en": "Ambiguous: Use the meaning that the arguer intended. If that's unclear, reconstruct the argument for each meaning and assess each.",
+              "zh": "有歧义：用说话人想表达的那个意思。如果看不出来，就按每个意思各重构一个论证，分别评价。"
+            },
+            {
+              "en": "Vague: Drop the word and state the evidence.",
+              "zh": "模糊：把这个词去掉，直接写出证据。"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "歧义：这瓶番茄酱是 Canadian（p.9）",
+            "en": "Ambiguous: 'This ketchup is Canadian' (p.9)"
+          },
+          "steps": [
+            {
+              "zh": "原话：“This ketchup is Canadian. So buying it supports Canadian farmers.”（这瓶番茄酱是加拿大的，所以买它就是支持加拿大农民。）",
+              "en": "\"This ketchup is Canadian. So buying it supports Canadian farmers.\""
+            },
+            {
+              "zh": "Canadian 有两个意思：在加拿大种的（grown in Canada），还是在加拿大装瓶的（bottled in Canada）？说话人想的是哪个，看不出来。",
+              "en": "\"Canadian\": Grown in Canada, or bottled in Canada?"
+            },
+            {
+              "zh": "意思一（grown in Canada，番茄是加拿大种的）：番茄是加拿大农民种的，前提和结论连得上，支持比较强。",
+              "en": "Meaning 1:\nP1) This ketchup is made from tomatoes grown in Canada.\n--------\nC) Buying it supports Canadian farmers."
+            },
+            {
+              "zh": "意思二（bottled in Canada，在加拿大装瓶）：在哪里装瓶，说明不了番茄从哪里来，支持很弱。",
+              "en": "Meaning 2:\nP1) This ketchup is bottled in Canada.\n--------\nC) Buying it supports Canadian farmers."
+            },
+            {
+              "zh": "两个论证都写出来、分别评价。课件只给了方法；上面两句评价是本站的分析。",
+              "en": "Reconstruct and assess both; the two assessments are ours."
+            }
+          ],
+          "answer": {
+            "zh": "看不出说话人想的是哪个意思：每个意思一个论证，分别评价。",
+            "en": "If the intended meaning is unclear, reconstruct and assess the argument for each meaning."
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "模糊：Councillor Shah 是 progressive（p.9）",
+            "en": "Vague: 'Councillor Shah is a progressive' (p.9)"
+          },
+          "steps": [
+            {
+              "zh": "原话：“Councillor Shah is a progressive: She wants a vacant-home tax. So she'll vote to cut the police budget.”（Shah 议员是进步派：她想征空置房屋税，所以她会投票削减警察预算。）",
+              "en": "\"Councillor Shah is a progressive: She wants a vacant-home tax. So she'll vote to cut the police budget.\""
+            },
+            {
+              "zh": "progressive（进步派）是模糊词：多“进步”才算进步派，没有清楚的线。在这个标签上争论没有用。",
+              "en": "\"Progressive\" has no sharp edge."
+            },
+            {
+              "zh": "课件的办法：去掉这个词，直接写出证据：“Most people who want a vacant-home tax would cut the police budget.”（大多数想征空置房屋税的人会削减警察预算。）",
+              "en": "Drop the word and state the evidence: Most people who want a vacant-home tax would cut the police budget."
+            },
+            {
+              "zh": "本站把它整理成标准形式（见下面的英文）：补上的概括是连接前提，标 Implicit:；它说的是 Most，所以结论前写 Probably。",
+              "en": "P1) Councillor Shah wants a vacant-home tax.\nP2) Implicit: Most people who want a vacant-home tax would cut the police budget.\n--------\nC) Probably, Councillor Shah will vote to cut the police budget."
+            },
+            {
+              "zh": "这样评价时只要问一个能查证的问题：P2 是真的吗？",
+              "en": "Now the evaluation asks one question that can be checked: is P2 true?"
+            }
+          ],
+          "answer": {
+            "zh": "模糊词：去掉，写出证据和它背后的概括。",
+            "en": "Drop the vague word; state the evidence and the generalization behind it."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "歧义像“我想买苹果”：水果还是手机？两个意思都很清楚，只是不知道是哪一个。模糊像“他是高个子”：一米八算不算？一米七五呢？没有一条清楚的线。前一种要问清是哪个意思（或者两个都做），后一种别争标签，直接说身高。",
+          "limit": "生活里可以追问说话人；考试里没法追问，所以按课件的办法：歧义每个意思都重构，模糊词换成证据。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "把歧义当成模糊：doctor 有两个清楚的意思（医生 / 有博士学位的人），不是“边界不清”。"
+            },
+            {
+              "zh": "意思不清楚时，只挑一个对自己有利的意思去批评。要每个意思都重构、都评价。"
+            },
+            {
+              "zh": "在模糊词上较劲（“她到底算不算进步派”）。课件的办法是直接去掉这个词，写出证据。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"Professor Lee is a doctor. So she can tell you whether that mole is serious.\"\nSuppose that Lee's only doctorate is a PhD in history.\nWhy isn't the argument sound?",
+            "zh": "（课件 p.10 的 Question）“Lee 教授是 doctor，所以她能告诉你那颗痣严不严重。”假设 Lee 唯一的博士学位是历史学 PhD。为什么这个论证不可靠？"
+          },
+          "options": [
+            {
+              "en": "\"Lee is a doctor\" is false",
+              "zh": "“Lee is a doctor”是假的"
+            },
+            {
+              "en": "\"Lee is a doctor\" is true but doesn't support the conclusion",
+              "zh": "“Lee is a doctor”是真的，但不支持结论"
+            },
+            {
+              "en": "\"Lee is a doctor\" is too vague to be true or false",
+              "zh": "“Lee is a doctor”太模糊，谈不上真假"
+            },
+            {
+              "en": "A on one meaning of \"doctor,\" and B on the other",
+              "zh": "按 doctor 的一个意思是 A，按另一个意思是 B"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "选 D。doctor 有歧义：① 医生；② 有博士学位的人。p.9 的办法：先用说话人想表达的意思；看不出来，就每个意思各重构一个论证、分别评价。这里看不出来：叫她 Professor 像是指博士学位，让她看痣又像是指医生。意思①：Lee 不是医生，前提是假的（A 的情况）。意思②：Lee 有历史学博士学位，前提是真的，但这支持不了“她能看痣”（B 的情况）。两种读法都不可靠，原因不同，D 把两种都说全了；只选 A 或只选 B，各漏了一种读法。判断题提醒：如果你认定说话人指的就是“医生”，答案会是 A；但这道题考的正是 p.9 的“每个意思都重构”，D 最好。C 错：doctor 是有歧义，不是模糊，每个意思下这句话都有明确的真假。",
+            "en": "'Doctor' is ambiguous: as 'medical doctor' the premise is false; as 'has a doctorate' it is true but gives no support. D covers both readings."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s05-implicit-and-connecting-premises",
+      "title": {
+        "zh": "隐含前提、连接前提和覆盖概括",
+        "en": "Implicit premises, connecting premises and covering generalizations"
+      },
+      "slides": "11-13",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "很多论证“缺一块”：说话人心里默认了一条前提，但没说出来。重构时要把它写出来（**make implicit premises explicit**）。缺的那一块，通常就是把已说的前提和结论连起来的那一条。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.11）",
+            "en": "Course wording (p.11)"
+          },
+          "items": [
+            {
+              "en": "Implicit Premise: A premise that the arguer assumed but didn't state.",
+              "zh": "隐含前提：说话人默认了、但没有说出来的前提。"
+            },
+            {
+              "en": "Connecting Premise: A conditional or generalization, usually implicit, that links the stated premises to the conclusion.",
+              "zh": "连接前提：把已说出的前提和结论连起来的一个条件句或概括，通常是隐含的。"
+            },
+            {
+              "en": "P1) Maya has had fifty hours of practice.\nP2) Implicit: If Maya has had fifty hours of practice, she'll pass her road test.\n--------\nC) Maya will pass her road test.",
+              "zh": "P1) Maya 已经练了五十个小时。\nP2) 隐含：如果 Maya 练了五十个小时，她就能通过路考。\n--------\nC) Maya 会通过路考。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "generalization",
+              "zh": "概括",
+              "hint": "关于一整类东西的说法，比如“大多数练满五十小时的人能通过路考”。"
+            },
+            {
+              "en": "instance",
+              "zh": "实例",
+              "hint": "概括里的一个具体例子：把“这类人”换成 Maya 一个人。"
+            },
+            {
+              "en": "hard generalization",
+              "zh": "硬概括",
+              "hint": "说的是没有例外：all、every、no、always、never（第 3 讲 p.19）。"
+            },
+            {
+              "en": "soft generalization",
+              "zh": "软概括",
+              "hint": "说的是大多数或通常：most、almost all、usually、typically、generally（第 3 讲 p.19）。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.12）",
+            "en": "Course wording (p.12)"
+          },
+          "items": [
+            {
+              "en": "Covering Generalization: A generalization of which a given conditional is an instance.",
+              "zh": "覆盖概括：一条概括，给定的条件句是它的一个实例。"
+            },
+            {
+              "en": "Use the generalization: It's what the arguer is assuming. It can be hard or soft.",
+              "zh": "用概括：它才是说话人在假设的东西。它可以是硬的，也可以是软的。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "类型 Kind",
+            "连接前提 Connecting premise",
+            "能不能查证？ Can it be checked?"
+          ],
+          "rows": [
+            [
+              "条件句 Conditional",
+              "If Maya has had fifty hours of practice, she'll pass her road test.",
+              "Not until Maya takes her test（要等她考完才知道）"
+            ],
+            [
+              "覆盖概括 Covering generalization",
+              "Most people with fifty hours of practice pass their road test.",
+              "Yes, against past road tests（可以拿以往的路考来查）"
+            ]
+          ],
+          "caption": {
+            "zh": "p.12 的表，英文是课件原文。",
+            "en": "The table on p.12."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "硬还是软？一个反例就能驳倒硬概括，但驳不倒软概括（第 3 讲 p.19）。补概括时按宽容原则（**charity**）：选说话人可能想表达的最好的那个版本（第 4 讲 p.6）。明知有例外，就补软的。第 5 讲 p.41（Prefer Soundness to Validity）说：重构出来有效但不可靠时，先试一条更弱的前提；它的 Taylor Swift 例子就把假的“everyone”换成“almost everyone”（第 5 讲 p.5–6）。"
+        },
+        {
+          "type": "analogy",
+          "zh": "朋友说：“这家店评分 4.9，肯定好吃。”他心里的连接前提是“评分 4.9 左右的店大多好吃”。这条能拿你以前吃过的高分店来核对；而“如果这家店评分 4.9，它就好吃”只有吃过才知道。",
+          "limit": "生活里不必把这条说出来；考试的重构题里，缺的这条一定要写出来，而且最好写成概括。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "只把条件句当连接前提。条件句也连得上，但课件要的是覆盖概括：它才是说话人真正在假设的东西，也能拿以往的情况查证。"
+            },
+            {
+              "zh": "概括的方向写反。要从“被录取”推到“90 分以上”，概括就得说“被录取的人几乎都在 90 分以上”，而不是“90 分以上的人几乎都被录取”。"
+            },
+            {
+              "zh": "明知有例外，还写 Everyone、All：一个反例就让这条前提变成假的。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "A friend says: \"Jordan got into Waterloo's engineering program. So Jordan's average must have been over 90.\" You know that a few students get in with averages in the high 80s.\nWhich premise is the best one to supply?",
+            "zh": "（课件 p.13 的 Question）朋友说：“Jordan 进了 Waterloo 的工程专业，所以 Jordan 的平均分一定在 90 以上。”你知道有少数学生平均分在 80 多分的高段也被录取了。补哪条前提最好？"
+          },
+          "options": [
+            {
+              "en": "If Jordan got into the program, Jordan's average was over 90",
+              "zh": "如果 Jordan 被这个专业录取，Jordan 的平均分就在 90 以上"
+            },
+            {
+              "en": "Everyone admitted to the program has an average over 90",
+              "zh": "被这个专业录取的每个人平均分都在 90 以上"
+            },
+            {
+              "en": "Almost everyone admitted to the program has an average over 90",
+              "zh": "被这个专业录取的人几乎都在 90 分以上"
+            },
+            {
+              "en": "Almost everyone with an average over 90 gets into the program",
+              "zh": "平均分 90 以上的人几乎都能进这个专业"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "选 C。三步排除：① 要用覆盖概括，不用条件句（p.12）：A 只是条件句，没法拿以往的录取情况查证。② 方向要对，从“被录取”推到“90 分以上”：D 方向反了，说的是 90 分以上的人会被录取，推不出 Jordan 的平均分。③ 硬还是软：你知道少数 80 多分的人也被录取了，所以 B（Everyone）是假的，补上它只得到一个有效但不可靠的论证；C（Almost everyone）驳不倒，补上它论证有归纳力度，前提也真。第 5 讲 p.41 正是这样要求的：有效但不可靠时，先试一条更弱的前提（同第 5 讲 p.5–6 的 Taylor Swift 例子）；宽容原则（第 4 讲 p.6）也要你选说话人可能想表达的最好的版本。原话的 must 只是推断的口气，不写进前提。判断题提醒：有人会按 p.14 的“Add it even if it's false”选 B。但 p.14 那里找不到一条真的版本；这里有一条真的、说话人很可能就是这么想的软概括，所以选 C。",
+            "en": "C is a covering generalization, runs in the right direction and is soft, so the known exceptions don't refute it (Lecture 5, p.41: prefer soundness to validity); B is refuted by them, A is only the conditional, and D runs the wrong way."
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Define a connecting premise and a covering generalization. Using the argument 'Maya has had fifty hours of practice, so she'll pass her road test,' explain why a reconstruction should use the covering generalization rather than the conditional.",
+            "zh": "给连接前提和覆盖概括下定义。用“Maya 练了五十小时，所以她会通过路考”这个论证，说明为什么重构时应该用覆盖概括，而不是条件句。（B 部分风格，本站自拟题）"
+          },
+          "answer": {
+            "en": "A connecting premise is a conditional or generalization, usually implicit, that links the stated premises to the conclusion. A covering generalization is a generalization of which a given conditional is an instance. In the Maya argument, the conditional is 'If Maya has had fifty hours of practice, she'll pass her road test,' and its covering generalization is 'Most people with fifty hours of practice pass their road test.' A reconstruction should use the generalization, because it is what the arguer is assuming, and it can be checked against past road tests, while the conditional can't be checked until Maya takes her test. So the reconstruction is:\nP1) Maya has had fifty hours of practice.\nP2) Implicit: Most people with fifty hours of practice pass their road test.\n--------\nC) Probably, Maya will pass her road test.",
+            "zh": "得分点：① 连接前提的定义（条件句或概括，通常隐含，把已说的前提和结论连起来）；② 覆盖概括的定义（给定的条件句是它的一个实例）；③ 写出 Maya 例子里的条件句和对应的概括；④ 两个理由：说话人真正假设的是概括；概括能拿以往的路考查证，条件句要等 Maya 考完才知道；⑤ 用概括写出标准形式：P2 标 Implicit:，它是软概括（Most），所以结论前写 Probably（第 5 讲 p.6）。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s06-choosing-a-connecting-premise",
+      "title": {
+        "zh": "选连接前提：用上说过的每一句，假的也照写",
+        "en": "Choosing a connecting premise"
+      },
+      "slides": "14-15",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "补连接前提有两条规则（p.14）。左栏：用上说话人说过的东西（**Use what the arguer stated**），补出来的概括要让每一条已说的前提都起作用。右栏：就算它是假的也要补（**Add it even if it's false**），不要替说话人发明一条更好的前提。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.14）：左栏",
+            "en": "Course wording (p.14), left column"
+          },
+          "items": [
+            {
+              "en": "P1) My sister says that the new taco place is great.\nP2) My sister is a chef.\nP3) [Most chefs are right about restaurants.]\n--------\nC) Probably, the new taco place is great.",
+              "zh": "P1) 我姐姐说新开的塔可店很棒。\nP2) 我姐姐是厨师。\nP3) [大多数厨师对餐馆的判断是对的。]\n--------\nC) 新开的塔可店多半很棒。"
+            },
+            {
+              "en": "Everything my sister says is true would leave P2 with no role.",
+              "zh": "如果补“我姐姐说的都是真的”，P2（她是厨师）就没有任何作用了。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "方括号 [ ] 标出的是补上去的前提，作用和 p.11 的 Implicit: 一样。P3 用上了“厨师”这个身份：正因为她是厨师，她对餐馆的话才可信。C 前面的 Probably 不是结论的一部分，只表示重构的人判断这个论证有归纳力度（第 5 讲 p.6）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.14）：右栏",
+            "en": "Course wording (p.14), right column"
+          },
+          "items": [
+            {
+              "en": "P1) That call cost our team the game.\nP2) [Every call that costs our team a game is wrong.]\n--------\nC) That call was wrong.",
+              "zh": "P1) 那个判罚让我们队输掉了比赛。\nP2) [凡是让我们队输球的判罚都是错的。]\n--------\nC) 那个判罚是错的。"
+            },
+            {
+              "en": "P2 is false. The argument is valid and unsound. Don't invent a better premise for the arguer.",
+              "zh": "P2 是假的。这个论证有效但不可靠。不要替说话人发明一条更好的前提。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "为什么假的也照写？我们要还原的是“他的”论证，不是写我们自己的。宽容原则有界限：不要超出你能合理认为说话人想到的东西，否则就是在写你自己的论证（第 4 讲 p.7）。说话人只是从“让我们输了”推到“判错了”，能把两者连起来的只有这条假概括；换成“那个判罚违反了规则”，就是另一个论证了。照写下来，评价时再指出：有效，但 P2 假，所以不可靠。"
+        },
+        {
+          "type": "text",
+          "zh": "这和 p.13 选软概括不矛盾。p.13 有一条真的、说话人很可能就是这么想的版本（“几乎所有被录取的人……”），按宽容原则就选它；这里任何能把“让我们输了”连到“判错了”的概括都是假的，只能照写，再判它为假。"
+        },
+        {
+          "type": "analogy",
+          "zh": "朋友说：“我姐是厨师，她说这家店好吃，那肯定好吃。”关键是“厨师”这个身份。你要是替他补“我姐说的话都对”，那“她是厨师”这句就白说了。",
+          "limit": "生活里没人这样较真；但考试里，你补的前提让某句已说的话“白说了”，就说明补错了。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "补一条让某个已说前提失去作用的概括，比如“Everything my sister says is true”。"
+            },
+            {
+              "zh": "替说话人把论证“修好”（invent a better premise）。补的是他假设的东西，假的也照写，评价时再说它是假的。"
+            },
+            {
+              "zh": "补的不是连接前提，而是一条新事实，比如“My mechanic has looked at my brakes”：它既不是条件句也不是概括，没有把已说的前提和结论连起来。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "\"My mechanic says that my brakes need replacing. She has nothing to gain by saying so: I've told her that I'll get the work done elsewhere. So my brakes need replacing.\"\nWhich connecting premise should the reconstruction add?",
+            "zh": "（课件 p.15 的 Question）“我的修车师傅说我的刹车需要换。她这么说得不到任何好处：我已经告诉她我会去别处修。所以我的刹车需要换。”重构时应该补哪条连接前提？"
+          },
+          "options": [
+            {
+              "en": "Mechanics with nothing to gain are usually right about repairs",
+              "zh": "说这话得不到好处的修车师傅，对维修的判断通常是对的"
+            },
+            {
+              "en": "Mechanics are usually right about repairs",
+              "zh": "修车师傅对维修的判断通常是对的"
+            },
+            {
+              "en": "My mechanic has looked at my brakes",
+              "zh": "我的修车师傅检查过我的刹车"
+            },
+            {
+              "en": "People with nothing to gain by what they say are usually right",
+              "zh": "说话对自己没好处的人通常是对的"
+            }
+          ],
+          "answer": 0,
+          "explain": {
+            "zh": "选 A。说话人给了两条前提：她是修车师傅（懂行），她说这话得不到好处（没有私心）。A 两条都用上了，是覆盖概括，而且是软概括（usually）。B 让“她得不到好处”这条前提完全没有作用，就像 p.14 的“Everything my sister says is true”。D 反过来让“她是修车师傅”没有作用，而且“说话对自己没好处的人通常是对的”这么宽的概括很可能是假的。C 既不是条件句也不是概括，只是一条说话人没说过的新事实，连不起前提和结论。",
+            "en": "A uses both stated premises (a mechanic, nothing to gain); B leaves 'nothing to gain' with no role, D leaves 'mechanic' with no role, and C is a new fact, not a connecting premise."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s07-narrowing-the-scope",
+      "title": {
+        "zh": "概括的范围：概括是假的，就缩小范围",
+        "en": "The scope of a generalization: narrowing it"
+      },
+      "slides": "16-18",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "范围（**scope**）= 一条概括说的是多大的一类东西。“All Airbnb listings”说的是所有 Airbnb 房源，范围很大。范围越大，越容易碰到反例，概括就成了假的。p.29 的规则：概括是假的，就缩小它的范围（如果能缩的话）。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.16）",
+            "en": "Course wording (p.16)"
+          },
+          "items": [
+            {
+              "en": "Scope: The size of the class that a generalization is about.",
+              "zh": "范围：一条概括所谈论的那一类东西有多大。"
+            },
+            {
+              "en": "P1) The city should ban every listing that takes a home off the rental market.\nP2) All Airbnb listings take a home off the rental market.\n--------\nC) The city should ban all Airbnb listings.",
+              "zh": "P1) 市政府应该禁止每一个让一套住房退出租房市场的房源。\nP2) 所有 Airbnb 房源都让一套住房退出了租房市场。\n--------\nC) 市政府应该禁止所有 Airbnb 房源。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "p.16 的图把“All Airbnb listings”分成两块：房东自己家里的空房间（Spare rooms in the host's home）没有让住房退出租房市场；房东自己不住的整套房子（Whole homes the host doesn't live in）才让一套住房退出租房市场。所以 P2 是假的，空房间就是反例。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "修法 Repair",
+            "P2 改成 P2 becomes",
+            "结果 Result"
+          ],
+          "rows": [
+            [
+              "Weaken the quantifier 削弱量词",
+              "Most Airbnb listings take a home off the rental market.",
+              "Perhaps true. The argument is no longer valid.（也许是真的，但论证不再有效。）"
+            ],
+            [
+              "Narrow the scope 缩小范围",
+              "All Airbnb listings for whole homes that the host doesn't live in take a home off the rental market.",
+              "True. The argument is valid once the conclusion is narrowed to match.（是真的；结论也缩到一样的范围后，论证有效。）"
+            ],
+            [
+              "Narrow it too far 缩得太窄",
+              "All such listings on Queen Street take a home off the rental market.",
+              "No likelier to be true. The conclusion now covers only one street.（并没有更可能为真；结论只剩一条街。）"
+            ]
+          ],
+          "caption": {
+            "zh": "p.17 的表，英文是课件原文。",
+            "en": "The table on p.17."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.17）",
+            "en": "Course wording (p.17)"
+          },
+          "items": [
+            {
+              "en": "The narrower generalization claims less and is likelier to be true.",
+              "zh": "范围更窄的概括说得更少，也更可能为真。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "为什么这里削弱量词不好，而第 5 节的 Jordan 题却选了软概括？Jordan 题的结论只谈一个人：“几乎所有被录取的人都在 90 分以上”能让“Jordan 多半在 90 分以上”有归纳力度。这里的结论谈的是所有 Airbnb 房源：“大多数房源让住房退出市场”加上 P1，最多推出“应该禁止这大多数房源”，撑不起“全部禁止”。（这是本站的分析，课件只写了“不再有效”。）"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "缩小范围以后的完整论证（按 p.17 整理）",
+            "en": "The repaired argument (from p.17)"
+          },
+          "steps": [
+            {
+              "zh": "P1 不变：The city should ban every listing that takes a home off the rental market.",
+              "en": "P1) The city should ban every listing that takes a home off the rental market."
+            },
+            {
+              "zh": "P2 缩小范围（现在是真的）：All Airbnb listings for whole homes that the host doesn't live in take a home off the rental market.",
+              "en": "P2) All Airbnb listings for whole homes that the host doesn't live in take a home off the rental market."
+            },
+            {
+              "zh": "C 也缩到一样的范围：The city should ban all Airbnb listings for whole homes that the host doesn't live in.",
+              "en": "--------\nC) The city should ban all Airbnb listings for whole homes that the host doesn't live in."
+            },
+            {
+              "zh": "检查：P1、P2 都真的话，C 不可能假，所以有效。如果只缩 P2、不缩 C，结论还说“所有房源”，论证就无效了。",
+              "en": "Valid, and P2 is now true. Narrowing P2 without narrowing C would leave the argument invalid."
+            }
+          ],
+          "answer": {
+            "zh": "前提和结论一起缩。",
+            "en": "Narrow the premise and the conclusion together."
+          }
+        },
+        {
+          "type": "analogy",
+          "zh": "室友说：“所有外卖都不健康，所以应该全部戒掉。”轻食沙拉外卖就是反例。改成“大多数外卖不健康”，也许是真的，但推不出“全部戒掉”；改成“所有油炸外卖都不健康，所以戒掉油炸外卖”，范围刚好、论证有效；改成“楼下那家的油炸外卖都不健康”，并没有更可能为真，结论却只剩一家店。",
+          "limit": "“健康”本身很模糊；这个类比只帮你记住三种修法各自的结果。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "只缩小前提、忘了缩小结论：前提只谈一小类，结论还谈全部，论证就无效了。"
+            },
+            {
+              "zh": "削弱量词（All 改成 Most）：前提也许变真了，但论证不再有效。"
+            },
+            {
+              "zh": "缩得太窄：只要缩到刚好排除反例就够；再往下缩，概括并不会更可能为真，结论却越来越小。"
+            },
+            {
+              "zh": "p.29 说的是“if possible”：不是每一条假概括都能靠缩小范围修好。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "P1) Ontario should ban every nicotine product that is marketed to teenagers.\nP2) All vapes are marketed to teenagers.\n--------\nC) Ontario should ban all vapes.\nSuppose that unflavoured vapes are marketed only to adults who smoke.\nWhich repair is best?",
+            "zh": "（课件 p.18 的 Question）\nP1) 安大略应该禁止所有面向青少年推销的尼古丁产品。\nP2) 所有电子烟都面向青少年推销。\n--------\nC) 安大略应该禁止所有电子烟。\n假设不加味的电子烟只向吸烟的成年人推销。哪种修法最好？"
+          },
+          "options": [
+            {
+              "en": "\"Most vapes are…\" So ban all vapes",
+              "zh": "“大多数电子烟都……”所以禁止所有电子烟"
+            },
+            {
+              "en": "\"All flavoured vapes are…\" So ban all vapes",
+              "zh": "“所有加味电子烟都……”所以禁止所有电子烟"
+            },
+            {
+              "en": "\"All mango-flavoured vapes are…\" So ban mango-flavoured vapes",
+              "zh": "“所有芒果味电子烟都……”所以禁止芒果味电子烟"
+            },
+            {
+              "en": "\"All flavoured vapes are…\" So ban flavoured vapes",
+              "zh": "“所有加味电子烟都……”所以禁止加味电子烟"
+            }
+          ],
+          "answer": 3,
+          "explain": {
+            "zh": "题设给了 P2 一个反例：不加味的电子烟不面向青少年。D 把 P2 缩到刚好排除这个反例（只谈加味电子烟），结论也缩到一样的范围，论证有效，P2 也更可能为真，正是 p.17 的 Narrow the scope。A 是削弱量词：前提也许真了，但推不出“禁止所有电子烟”，论证不再有效。B 只缩了前提、没缩结论，同样无效。C 缩得太窄：芒果味的概括并不比加味的更可能为真，结论却只剩一种口味。",
+            "en": "D narrows the scope just enough and narrows the conclusion to match; A and B are invalid, and C narrows too far."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s08-practical-reasoning",
+      "title": {
+        "zh": "实践推理：必要还是充分？再加成本和效率",
+        "en": "Practical reasoning: necessary or sufficient, cost and efficiency"
+      },
+      "slides": "19-22",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "实践推理（**practical reasoning**）= 结论建议做（或不做）某件事的推理，也叫手段–目的推理（**means–end reasoning**）：为了一个目的，选一个手段。它有固定的三个部分，看下面课件原话里的例子。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.19）",
+            "en": "Course wording (p.19)"
+          },
+          "items": [
+            {
+              "en": "Practical Reasoning: Reasoning whose conclusion recommends an action. Also called means–end reasoning.",
+              "zh": "实践推理：结论建议一个行动的推理，也叫手段–目的推理。"
+            },
+            {
+              "en": "One premise gives an outcome that should (or shouldn't) come about: I should be on time for my 9 a.m. exam.",
+              "zh": "一条前提给出一个应该（或不应该）出现的结果：我应该准时参加早上 9 点的考试。"
+            },
+            {
+              "en": "Another premise links an action to that outcome: If I don't leave by 8, I won't be on time.",
+              "zh": "另一条前提把一个行动和这个结果连起来：如果我 8 点前不出门，就赶不上。"
+            },
+            {
+              "en": "The conclusion says to do (or not do) the action: I should leave by 8.",
+              "zh": "结论说要做（或不做）这个行动：我应该 8 点前出门。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "necessary",
+              "zh": "必要的",
+              "hint": "不做就得不到这个结果。常见说法：only if、unless。"
+            },
+            {
+              "en": "sufficient",
+              "zh": "充分的",
+              "hint": "做了就能得到这个结果，但别的办法也许也行。常见说法：if。"
+            },
+            {
+              "en": "as it stands",
+              "zh": "照原样",
+              "hint": "不补任何前提，就按现在写的样子。"
+            },
+            {
+              "en": "cost / efficiency",
+              "zh": "成本 / 效率",
+              "hint": "成本 = 代价，不一定是钱；效率 = 没有别的行动能用更低的代价得到同样的结果。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "关键看 P2 怎样把行动和结果连起来：说的是必要条件（**necessary condition**），还是充分条件（**sufficient condition**）。第 4 讲 p.19 的两条规则这里正好用上：“P only if Q”= “If P then Q”；“unless”= “if not”。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.20）",
+            "en": "Course wording (p.20)"
+          },
+          "items": [
+            {
+              "en": "Necessary: Types 2, 4, 5, and 7\nP1) I should be on time for my 9 a.m. exam.\nP2) If I don't leave by 8, I won't be on time.\n--------\nC) I should leave by 8.\nP2 says that you won't get the result that's wanted unless you do what C says. Valid as it stands.",
+              "zh": "必要型（Types 2、4、5、7）：\nP1) 我应该准时参加 9 点的考试。\nP2) 如果我 8 点前不出门，就赶不上。\n--------\nC) 我应该 8 点前出门。\nP2 说：不做 C 说的事，就得不到想要的结果。照原样就有效。"
+            },
+            {
+              "en": "Sufficient: Types 1, 3, 6, and 8\nP1) I should be on time for my 9 a.m. exam.\nP2) If I sleep in the exam room, I'll be on time.\n--------\nC) I should sleep in the exam room.\nP2 says only that you'll get the result that's wanted if you do what C says. Invalid as it stands.",
+              "zh": "充分型（Types 1、3、6、8）：\nP1) 我应该准时参加 9 点的考试。\nP2) 如果我睡在考场里，就能准时。\n--------\nC) 我应该睡在考场里。\nP2 只说：做了 C 说的事，就能得到想要的结果。照原样无效。"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "p.20 写着 Necessary: Types 2, 4, 5, and 7 和 Sufficient: Types 1, 3, 6, and 8，但这份课件没有解释这些 Type 各指什么，本站不猜。你的笔记或教材里如果有这张分类，可以对照。做题时只要先问：P2 说的行动是必要的，还是只是充分的？"
+        },
+        {
+          "type": "text",
+          "zh": "为什么充分型照原样无效？用 p.33 的办法：描述一个前提都真、结论却假的情况。假设 8 点出门同样能准时，而且代价小得多：这时两条前提照样都真，可“我应该睡在考场里”是假的。所以要补两条前提，看 p.21。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.21）",
+            "en": "Course wording (p.21)"
+          },
+          "items": [
+            {
+              "en": "P1) NHL games should have more goals.\nP2) If the nets were bigger, games would have more goals.\nP3) The benefit of more goals outweighs the cost of bigger nets.\nP4) Bigger nets are the most efficient way to get more goals.\n--------\nC) The NHL should make its nets bigger.",
+              "zh": "P1) NHL 比赛应该有更多进球。\nP2) 如果球门更大，比赛就会有更多进球。\nP3) 更多进球的好处大于球门变大的代价。\nP4) 把球门变大是增加进球最有效率的办法。\n--------\nC) NHL 应该把球门变大。"
+            },
+            {
+              "en": "P1 and P2 alone don't give a valid argument: Removing the goalies would also produce more goals.",
+              "zh": "只有 P1 和 P2 构不成有效论证：拿掉守门员也会有更多进球。"
+            },
+            {
+              "en": "P3 is about cost, which needn't be money.",
+              "zh": "P3 讲成本，成本不一定是钱。"
+            },
+            {
+              "en": "P4 is about efficiency: No other action gets the outcome at a lower cost.",
+              "zh": "P4 讲效率：没有别的行动能以更低的代价得到这个结果。"
+            }
+          ]
+        },
+        {
+          "type": "analogy",
+          "zh": "目标：期末拿 A。“不复习就拿不到 A”：复习是必要的，所以“我应该复习”照原样有效。“请家教每天辅导 10 小时就能拿 A”：家教只是充分的，推不出“我应该请”。它太贵、太花时间（成本不只是钱），而且有代价更低的办法（自己按计划复习），这就是成本和效率两个问题。",
+          "limit": "现实里很多行动既不必要也不充分，只是让结果更可能发生；课件这里只讲必要和充分两种。"
+        },
+        {
+          "type": "widget",
+          "name": "concept-sorter",
+          "config": {
+            "title": {
+              "zh": "分一分：P2 里的行动是必要的还是充分的？",
+              "en": "Sort it: is the action in P2 necessary or sufficient?"
+            },
+            "prompt": {
+              "zh": "读每一条 P2，判断行动对结果是必要的（不做就得不到），还是只是充分的（做了就能得到）。",
+              "en": "Read each P2 and decide whether the action is necessary or only sufficient for the outcome."
+            },
+            "categories": [
+              {
+                "id": "necessary",
+                "label": {
+                  "zh": "必要型：照原样有效",
+                  "en": "Necessary: valid as it stands"
+                }
+              },
+              {
+                "id": "sufficient",
+                "label": {
+                  "zh": "充分型：照原样无效",
+                  "en": "Sufficient: invalid as it stands"
+                }
+              }
+            ],
+            "items": [
+              {
+                "text": {
+                  "en": "If I don't leave by 8, I won't be on time.",
+                  "zh": "如果我 8 点前不出门，就赶不上。"
+                },
+                "answer": "necessary",
+                "why": {
+                  "zh": "不出门就得不到结果：必要型（p.20 左栏）。",
+                  "en": "Without the action, no outcome (p.20)."
+                }
+              },
+              {
+                "text": {
+                  "en": "If I sleep in the exam room, I'll be on time.",
+                  "zh": "如果我睡在考场里，就能准时。"
+                },
+                "answer": "sufficient",
+                "why": {
+                  "zh": "做了能得到，但 8 点出门也行：充分型（p.20 右栏）。",
+                  "en": "Enough for the outcome, but not the only way (p.20)."
+                }
+              },
+              {
+                "text": {
+                  "en": "If I sell my car, I'll have $2,000 by April.",
+                  "zh": "如果我卖掉车，4 月前就会有 $2,000。"
+                },
+                "answer": "sufficient",
+                "why": {
+                  "zh": "卖车只是凑到钱的一个办法（p.22 的 (1)）。",
+                  "en": "One way to get the money (p.22)."
+                }
+              },
+              {
+                "text": {
+                  "en": "I'll have $2,000 by April only if I stop eating out.",
+                  "zh": "只有不再出去吃饭，我 4 月前才会有 $2,000。"
+                },
+                "answer": "necessary",
+                "why": {
+                  "zh": "“P only if Q”= “If P then Q”：等于说不停止出去吃饭就没有这笔钱，必要型（p.22 的 (2)）。",
+                  "en": "'P only if Q' means 'if P then Q' (p.22)."
+                }
+              },
+              {
+                "text": {
+                  "en": "If the nets were bigger, games would have more goals.",
+                  "zh": "如果球门更大，比赛就会有更多进球。"
+                },
+                "answer": "sufficient",
+                "why": {
+                  "zh": "拿掉守门员也会有更多进球，所以只是充分的（p.21）。",
+                  "en": "Removing the goalies would also work (p.21)."
+                }
+              },
+              {
+                "text": {
+                  "en": "You'll be late unless you run.",
+                  "zh": "除非你跑，否则你会迟到。"
+                },
+                "answer": "necessary",
+                "why": {
+                  "zh": "unless = if not：如果你不跑，你就会迟到。跑是不迟到的必要条件；它没说跑了就一定赶得上（第 4 讲 p.19 的例子）。",
+                  "en": "'Unless' means 'if not' (Lecture 4, p.19)."
+                }
+              },
+              {
+                "text": {
+                  "en": "If I take a taxi, I'll get to the airport in time.",
+                  "zh": "如果我打车，就能按时到机场。"
+                },
+                "answer": "sufficient",
+                "why": {
+                  "zh": "打车能做到，但坐地铁也许也行：只是充分的（本站自编）。",
+                  "en": "Other ways may work too (our example)."
+                }
+              },
+              {
+                "text": {
+                  "en": "I'll get my driver's licence only if I pass the road test.",
+                  "zh": "只有通过路考，我才能拿到驾照。"
+                },
+                "answer": "necessary",
+                "why": {
+                  "zh": "only if 后面是必要条件：不过路考就拿不到驾照（本站自编）。",
+                  "en": "What follows 'only if' is necessary (our example)."
+                }
+              }
+            ]
+          },
+          "caption": {
+            "zh": "前 6 条来自课件（第 6 讲 p.20–22、第 4 讲 p.19），后 2 条是本站自编。",
+            "en": "Six items from the slides, two of our own."
+          }
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "把 only if 读反：“I'll have it only if I stop eating out”说的是“不停止出去吃饭就没有这笔钱”，停止出去吃饭是必要的。"
+            },
+            {
+              "zh": "以为充分型论证没救了：它只是照原样（as it stands）无效，补上成本前提和效率前提就有效（p.21、p.29）。"
+            },
+            {
+              "zh": "以为成本只是钱：课件说成本不一定是钱（needn't be money），时间、风险、对别人的影响都算。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "(1) \"I should have $2,000 by April. If I sell my car, I'll have it. So I should sell my car.\"\n(2) \"I should have $2,000 by April. I'll have it only if I stop eating out. So I should stop eating out.\"\nWhich argument is valid as it stands?",
+            "zh": "（课件 p.22 的 Question）(1)“我应该在 4 月前有 $2,000。如果卖掉车，我就会有。所以我应该卖车。”(2)“我应该在 4 月前有 $2,000。只有不再出去吃饭，我才会有。所以我应该不再出去吃饭。”哪个论证照原样就有效？"
+          },
+          "options": [
+            {
+              "en": "(1) only",
+              "zh": "只有 (1)"
+            },
+            {
+              "en": "(2) only",
+              "zh": "只有 (2)"
+            },
+            {
+              "en": "Both",
+              "zh": "两个都有效"
+            },
+            {
+              "en": "Neither",
+              "zh": "两个都无效"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "选“(2) only”。(1) 的 P2“If I sell my car, I'll have it”只说卖车是充分的：也许多打几份工也能凑到钱，卖车的代价也可能太大，所以照原样无效，要补成本和效率前提（p.20 右栏、p.21）。(2) 的 P2“I'll have it only if I stop eating out”按“P only if Q = If P then Q”（第 4 讲 p.19）就是“如果我会有这笔钱，那我就停止了出去吃饭”，也就是不停止就没有钱：停止出去吃饭是必要的，和 p.20 左栏同一型，照原样有效。“(1) only”把两个弄反了；“Both”没看出 (1) 只是充分的；“Neither”没看出 (2) 的 only if 给的是必要条件。",
+            "en": "(1) gives a merely sufficient action, so it is invalid as it stands; (2) gives a necessary one ('only if'), so it is valid as it stands."
+          }
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "\"I should be on time for my 9 a.m. exam. If I sleep in the exam room, I'll be on time. So I should sleep in the exam room.\" Is this argument valid as it stands? Explain, and say which premises it would need.",
+            "zh": "这个论证照原样有效吗？说明理由，并说出它还需要哪些前提。（B 部分风格，本站自拟题；论证来自 p.20）"
+          },
+          "answer": {
+            "en": "It is invalid as it stands. P2 says only that you'll get the result that's wanted if you do what C says: sleeping in the exam room is sufficient for being on time, but not necessary. So the premises could be true while the conclusion is false. Suppose that leaving home by 8 would also get me there on time, at a much lower cost. Then both premises are true, but it is false that I should sleep in the exam room. A practical argument for an action that's only sufficient for the outcome needs premises about cost and efficiency:\nP1) I should be on time for my 9 a.m. exam.\nP2) If I sleep in the exam room, I'll be on time.\nP3) The benefit of being on time outweighs the cost of sleeping in the exam room.\nP4) Sleeping in the exam room is the most efficient way to be on time.\n--------\nC) I should sleep in the exam room.\nWith P3 and P4 the argument is valid, but P4 is probably false: leaving by 8 gets the same outcome at a lower cost.",
+            "zh": "得分点：① 结论：照原样无效（invalid as it stands）；② 原因：P2 只说了充分（if），没说必要；③ 用一个“前提都真、结论却假”的情况说明（8 点出门也能准时，代价更低），这是 p.33 说明无效的办法；④ 要补的两条：成本前提（好处大于代价）和效率前提（没有代价更低的行动），照 p.21 的样子写成 P3、P4，画推理线，再写 C；⑤ 加分：补齐以后有效，但 P4 很可能是假的。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09-expected-value",
+      "title": {
+        "zh": "期望值：结果不确定时，怎样比较两个行动",
+        "en": "Expected value: comparing actions when outcomes are uncertain"
+      },
+      "slides": "23-25",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "很多时候不知道结果会怎样，只知道每种结果有多大可能。概率（**probability**）= 一件事发生的可能性，在 0 到 1 之间：1-in-4（四分之一）= 0.25，“一定会发生”= 1。价值（**value**）= 这个结果对你值多少：好处记正数，损失记负数（罚款 $60 记成 −60）。期望值（**expected value**）把这两样合起来。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.23）",
+            "en": "Course wording (p.23)"
+          },
+          "items": [
+            {
+              "en": "Expected Value: The sum, over an action's possible outcomes, of each outcome's probability times its value: [P(o₁) × V(o₁)] + … + [P(oₙ) × V(oₙ)].",
+              "zh": "期望值：对一个行动所有可能的结果，把每个结果的概率乘以它的价值，再全部加起来。"
+            },
+            {
+              "en": "Choose the action with the highest expected value. Here, pay for the lot.",
+              "zh": "选期望值最高的行动。这里应该付钱停停车场。"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "expr": "Expected value = [P(o₁) × V(o₁)] + … + [P(oₙ) × V(oₙ)]",
+          "zh": "一个行动有 n 种可能的结果：每种结果算“概率 × 价值”，再把所有乘积加起来。",
+          "where": [
+            {
+              "symbol": "o₁ … oₙ",
+              "zh": "这个行动的各种可能结果（outcome）"
+            },
+            {
+              "symbol": "P(o)",
+              "zh": "结果 o 发生的概率（probability）；同一个行动的各结果概率加起来等于 1"
+            },
+            {
+              "symbol": "V(o)",
+              "zh": "结果 o 的价值（value）：好处为正，损失为负"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.23：停在街边，还是付钱停停车场？",
+            "en": "p.23: park on the street or pay for the lot?"
+          },
+          "steps": [
+            {
+              "zh": "停在街边（Park on the street）：有 1-in-4 的机会被罚 $60。1-in-4 = 0.25，罚单的价值记 −60。",
+              "en": "Street: a 1-in-4 chance (0.25) of a $60 ticket (value −60)."
+            },
+            {
+              "zh": "没被罚的概率 = 1 − 0.25 = 0.75，价值是 0。",
+              "en": "No ticket: probability 0.75, value 0."
+            },
+            {
+              "zh": "街边的期望值 = (0.25 × −60) + (0.75 × 0) = −15 + 0 = −15。",
+              "en": "(0.25 × −60) + (0.75 × 0) = −15"
+            },
+            {
+              "zh": "停车场（Pay for the lot）：一定（概率 1）要付 $10，价值 −10。期望值 = 1 × −10 = −10。",
+              "en": "Lot: 1 × −10 = −10"
+            },
+            {
+              "zh": "比较：−10 比 −15 高（损失更小），所以选停车场。",
+              "en": "−10 is higher than −15, so pay for the lot."
+            }
+          ],
+          "answer": {
+            "zh": "停车场的期望值是 −10，高于街边的 −15：付钱停停车场。",
+            "en": "Pay for the lot: −10 is higher than −15."
+          }
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：期望值不是这一次一定会发生的结果。停在街边，这一次要么被罚 $60，要么一分不罚，不会正好损失 $15；可以把 −15 理解成同样的选择做很多次以后，平均每次的结果。"
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.24）",
+            "en": "Course wording (p.24)"
+          },
+          "items": [
+            {
+              "en": "No one can guarantee that a self-driving car will never kill a pedestrian. So self-driving cars should be banned.",
+              "zh": "（被批评的论证）没人能保证自动驾驶汽车永远不会撞死行人。所以应该禁止自动驾驶汽车。"
+            },
+            {
+              "en": "No one disputes that such a death is possible, or that it would be terrible. That doesn't show that the cars should be banned.",
+              "zh": "没人否认这种死亡可能发生，也没人否认它很可怕。但这说明不了应该禁止这种车。"
+            },
+            {
+              "en": "The argument needs the probability of the bad outcome, its cost, the benefits of the cars, and the same figures for human drivers.",
+              "zh": "这个论证需要：坏结果的概率、它的代价、这种车的好处，以及人类司机的同样这些数字。"
+            },
+            {
+              "en": "A limit: A surgeon could save five patients with the organs of one healthy visitor. The expected value is positive. It would still be wrong, because rights and moral rules can override the calculation.",
+              "zh": "一个限度：外科医生可以用一个健康来访者的器官救活五个病人。期望值是正的，但这样做仍然是错的，因为权利和道德规则可以压过这个计算。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "p.24 的标题就是要点：只有一个可能的坏结果是不够的（**A Possible Bad Outcome Isn't Enough**）。“可能出事”只说明概率大于 0，没说多大、代价多少，也没和另一个选项（人类司机）比。要比较期望值，两边的概率和价值都要有。但期望值也不是一切：权利和道德规则可以压过计算。"
+        },
+        {
+          "type": "analogy",
+          "zh": "“坐飞机可能出事，所以永远别坐飞机”：只盯着一个可能的坏结果，没算它的概率，也没和开车、坐火车的风险比。反过来，“等打折可能省 $50”也一样：只看一个可能的好结果也不够。",
+          "limit": "生活里的概率常常只能估计；考试题会把概率和价值都给你。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "正负号：损失记负数，选期望值“最高”的（−10 高于 −15）。如果都写成“期望成本”（正数），就选“最低”的。两种写法结论一样。"
+            },
+            {
+              "zh": "只看一个可能的结果（could save $50、could rise to $220）：每个结果都要乘上它的概率再相加。"
+            },
+            {
+              "zh": "概率没加满：同一个行动的各结果概率加起来要等于 1（0.25 + 0.75；0.6 + 0.4）。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "A concert ticket costs $120 today. If you wait until the day of the show, there's a 60% chance that it will cost $70 and a 40% chance that it will cost $220.\nWhich reasoning is correct?",
+            "zh": "（课件 p.25 的 Question）一张演唱会门票今天卖 $120。如果等到演出当天再买，有 60% 的机会是 $70，40% 的机会是 $220。哪种推理是对的？"
+          },
+          "options": [
+            {
+              "en": "Wait: Buying has an expected cost of $70",
+              "zh": "等：买票的期望成本是 $70"
+            },
+            {
+              "en": "Wait: You could save $50",
+              "zh": "等：你可能省下 $50"
+            },
+            {
+              "en": "Buy now: Waiting has an expected cost of $130",
+              "zh": "现在买：等待的期望成本是 $130"
+            },
+            {
+              "en": "Buy now: The price could rise to $220",
+              "zh": "现在买：价格可能涨到 $220"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "算期望成本：现在买 = 1 × 120 = $120。等到当天 = 0.6 × 70 + 0.4 × 220 = 42 + 88 = $130。写成期望值就是 −120 对 −130，现在买更高，所以现在买，理由正是“等待的期望成本是 $130”，选 C。A 错：$70 只是等待时 60% 那种情况的价格，不是期望成本，结论也反了。B 错：120 − 70 = 50 只看了好的那种结果，漏了 40% 要多花 $100 的情况。D 结论对、理由错：这正是 p.24 说的“一个可能的坏结果不够”，必须把概率算进去；假如涨到 $220 的机会只有 1%，等待的期望成本只有 $71.50，“可能涨到 $220”就不是现在买的理由。",
+            "en": "Waiting: 0.6 × 70 + 0.4 × 220 = 42 + 88 = $130 expected, more than $120 now. B and D look at one possible outcome only; A misreads $70."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10-pascals-wager",
+      "title": {
+        "zh": "Pascal 的赌注：重构 + 评价（C 部分练习）",
+        "en": "Pascal's Wager: reconstruct and evaluate (Part C practice)"
+      },
+      "slides": "26-28",
+      "level": "exam",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "Blaise Pascal（1623–1662）认为：理性没法确定神是否存在，可我们还是得选择信或不信。他比较了两种选择的结果，算出期望值（p.26）。这一节正好练 C 部分：先重构（p.27 的 Activity），再评价（p.28 的 Activity）。"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "行动 Action",
+            "God exists (probability p)",
+            "God doesn't exist (probability 1 − p)",
+            "Expected value"
+          ],
+          "rows": [
+            [
+              "Believe 信",
+              "Infinite gain: ∞",
+              "Finite cost: −c",
+              "(p × ∞) + ((1 − p) × −c) = ∞"
+            ],
+            [
+              "Don't believe 不信",
+              "No gain: 0",
+              "No cost: 0",
+              "(p × 0) + ((1 − p) × 0) = 0"
+            ]
+          ],
+          "caption": {
+            "zh": "p.26 的表，英文是课件原文。p 是神存在的概率；c 是一个有限的数，表示信神的有限代价。",
+            "en": "The table on p.26."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.26）",
+            "en": "Course wording (p.26)"
+          },
+          "items": [
+            {
+              "en": "Pascal's conclusion: You should believe, even if p is very small.",
+              "zh": "Pascal 的结论：就算 p 很小，你也应该信。"
+            },
+            {
+              "en": "The puzzle: Because God can provide infinite utility, any probability above zero recommends wagering for God, even if the probability is very small.",
+              "zh": "难题：因为神能提供无限的效用（utility），只要概率大于零，不管多小，计算都会建议你押神存在。"
+            }
+          ]
+        },
+        {
+          "type": "terms",
+          "items": [
+            {
+              "en": "wager",
+              "zh": "赌注、下注",
+              "hint": "在结果不确定时押一边。"
+            },
+            {
+              "en": "utility",
+              "zh": "效用",
+              "hint": "结果对你的价值，就是期望值公式里的 V。"
+            },
+            {
+              "en": "infinite (∞) / finite",
+              "zh": "无穷大 / 有限的",
+              "hint": "∞ 比任何数都大；有限的数是一个确定大小的普通数。"
+            },
+            {
+              "en": "intermediate conclusion",
+              "zh": "中间结论",
+              "hint": "先被推出来、再当前提用的结论，比如下面的 C1。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "拆开算：只要 p 大于 0，p × ∞ 还是 ∞；再加上一个有限的 (1 − p) × −c，结果仍是 ∞。不信的期望值是 0。∞ 比任何有限的数都大，所以按“选期望值最高的”，就该信。p 再小（比如百万分之一），结果也不变，这就是课件说的难题（**puzzle**）。"
+        },
+        {
+          "type": "example",
+          "title": {
+            "zh": "p.27 的 Activity：从表格一步步写出标准形式",
+            "en": "Activity, p.27: from the table to standard form"
+          },
+          "steps": [
+            {
+              "zh": "先找结论：Pascal 要你接受“你应该相信神存在”。这是主结论，写在最后。",
+              "en": "Main conclusion: You should believe that God exists."
+            },
+            {
+              "zh": "表里 God exists 的概率是 p；Pascal 要的只是 p 大于 0（有一定可能）。写成 P1。",
+              "en": "P1) There's some chance that God exists."
+            },
+            {
+              "zh": "Believe 那一行：神存在就有无限的收获，不存在只付有限的代价。写成 P2。",
+              "en": "P2) Believing in God brings a potentially infinite gain at a finite cost."
+            },
+            {
+              "zh": "Don't believe 那一行的期望值是 0，是有限的；推广到其他所有行动，写成 P3。",
+              "en": "P3) Every other action brings about finite expected value."
+            },
+            {
+              "zh": "P1–P3 先推出一个中间结论 C1。它前面画一条推理线。",
+              "en": "--------\nC1) Believing has the higher expected value."
+            },
+            {
+              "zh": "从 C1 到主结论，还需要 p.23 的决策规则。表里没写，要补上，写成 P4。",
+              "en": "P4) You should choose the action with the highest expected value."
+            },
+            {
+              "zh": "C1 加 P4 推出主结论 C2，前面再画一条推理线。和 p.28 课件给出的重构一样。",
+              "en": "--------\nC2) You should believe that God exists."
+            }
+          ],
+          "answer": {
+            "zh": "两步推理：P1–P3 推出 C1；C1 和 P4 推出 C2。",
+            "en": "Two inferences: P1-P3 give C1; C1 and P4 give C2."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.28；课件 P2 多打了一个 a，P3 把 brings 打成了 bings，这里已改正）",
+            "en": "Course wording (p.28, two typos corrected)"
+          },
+          "items": [
+            {
+              "en": "P1) There's some chance that God exists.\nP2) Believing in God brings a potentially infinite gain at a finite cost.\nP3) Every other action brings about finite expected value.\n--------\nC1) Believing has the higher expected value.\nP4) You should choose the action with the highest expected value.\n--------\nC2) You should believe that God exists.",
+              "zh": "P1) 神存在有一定的可能。\nP2) 信神会带来可能无限的收获，而代价是有限的。\nP3) 其他所有行动的期望值都是有限的。\n--------\nC1) 信神的期望值更高。\nP4) 你应该选择期望值最高的行动。\n--------\nC2) 你应该相信神存在。"
+            },
+            {
+              "en": "Evaluate the argument. 1. Logic: Is each of the two inferences valid? 2. Truth: Which premise would you reject, if any, and why?",
+              "zh": "评价这个论证。1. 逻辑：两步推理各自有效吗？2. 真假：你会否定哪条前提（如果有的话），为什么？"
+            }
+          ]
+        },
+        {
+          "type": "tree",
+          "root": {
+            "label": "C2) You should believe that God exists",
+            "shape": "node",
+            "children": [
+              {
+                "label": "C1) Believing has the higher expected value",
+                "shape": "node",
+                "children": [
+                  {
+                    "label": "P1) Some chance that God exists",
+                    "shape": "leaf"
+                  },
+                  {
+                    "label": "P2) Potentially infinite gain at a finite cost",
+                    "shape": "leaf"
+                  },
+                  {
+                    "label": "P3) Every other action: finite expected value",
+                    "shape": "leaf"
+                  }
+                ]
+              },
+              {
+                "label": "P4) Choose the action with the highest expected value",
+                "shape": "leaf"
+              }
+            ]
+          },
+          "caption": {
+            "zh": "论证的结构（本站按 p.28 画的）：最上面是主结论 C2，下面连着支持它的 C1 和 P4；C1 又由 P1–P3 支持。C1 既是结论又是前提，所以一共有两步推理。",
+            "en": "Structure of the argument on p.28 (our diagram): C1 is both a conclusion and a premise, so there are two inferences."
+          }
+        },
+        {
+          "type": "text",
+          "zh": "评价第 1 问（逻辑）：两步都有效。第一步：P1 说 p 大于 0，P2 说收获无限、代价有限，按期望值的算法，信的期望值是 ∞；P3 说其他行动的期望值都有限。所以前提都真时，C1 不可能假。第二步：信的期望值最高（C1），又应该选期望值最高的行动（P4），前提都真时，C2 也不可能假。"
+        },
+        {
+          "type": "text",
+          "zh": "评价第 2 问（真假）：判断题，要写明否定哪一条（编号）、为什么。课件里能用的材料：① p.24 外科医生：P4 有例外；② p.26 的难题：碰到无限的效用，再小的概率也会“赢”，所以把 P4 缩小到“不涉及权利时”（p.17 的修法）也救不了它；③ 第 11 讲 p.13：They're involuntary: You can't choose to believe something，而这个论证把“相信”当成能选的行动。"
+        },
+        {
+          "type": "discuss",
+          "prompt": {
+            "en": "Reconstruct Pascal's argument that you should believe that God exists (p.27). Then evaluate it: 1. Logic: Is each of the two inferences valid? 2. Truth: Which premise would you reject, if any, and why? (p.28)",
+            "zh": "重构 Pascal 的论证：你应该相信神存在（p.27）。然后评价它：1. 逻辑：两步推理各自有效吗？2. 真假：你会否定哪条前提（如果有的话），为什么？（p.28；C 部分风格）"
+          },
+          "answer": {
+            "en": "P1) There's some chance that God exists.\nP2) Believing in God brings a potentially infinite gain at a finite cost.\nP3) Every other action brings about finite expected value.\n--------\nC1) Believing has the higher expected value.\nP4) You should choose the action with the highest expected value.\n--------\nC2) You should believe that God exists.\nLogic: Both inferences are valid. If P1 and P2 are true, the expected value of believing is (p × ∞) + ((1 − p) × −c) = ∞, and by P3 every other action has a finite expected value, so C1 can't be false. And if believing has the highest expected value (C1) and you should choose the action with the highest expected value (P4), C2 can't be false.\nTruth: I would reject P4. Stated without exceptions, it is false: a surgeon could save five patients with the organs of one healthy visitor; the expected value is positive, but it would still be wrong, because rights and moral rules can override the calculation. Narrowing P4 to cases where no rights are at stake would not save the argument, because the deeper problem here is the infinite value: with it, any probability above zero, however small, recommends wagering for God, so the rule would let a one-in-a-billion chance settle the question, and it would do the same for any action that someone promises an infinite reward for. P4 also fits belief badly: beliefs are involuntary, since you can't choose to believe something, yet the argument treats believing as an action you can choose. So the argument is valid but, in my view, unsound. This does not show that God doesn't exist: an unsound argument tells you nothing about its conclusion.",
+            "zh": "得分点：① 标准形式完整：P1–P3、推理线、中间结论 C1、P4、推理线、主结论 C2，编号和顺序同 p.28（p.28 没给 P4 标 Implicit；如果考题原文没说出这条决策规则，按 p.11 写成 P4) Implicit: … 也对）；② 逻辑：两步都判为有效，各给一句理由（第一步靠期望值的计算，第二步是把规则套到信神上）；③ 真假：写明否定哪一条（编号）和理由。否定 P4 最稳：先用外科医生例子（p.24）说明它作为没有例外的规则是假的；再预先回应“把 P4 缩小到不涉及权利的情况”（p.17 的修法）：缩小以后它在这里还是靠不住，因为一碰到无限的效用，任何大于零的概率都会“赢”（p.26 的难题）。“任何许诺无限奖励的行动都会被推荐”是本站补的一句；第 11 讲 p.13（You can't choose to believe something）是课件里的第三份材料，用来说明论证把“相信”错当成能选的行动；④ 收尾：有效但（在你看来）不可靠；不可靠的论证对结论什么也没说明（p.33），不要写“所以神不存在”。第 2 问是判断题：否定 P3（“很多神”，课件外）也可以，只要理由站得住（见下面的补充）。"
+          }
+        },
+        {
+          "type": "note",
+          "tone": "info",
+          "zh": "补充（课件外）：另一种常见的批评是“很多神”：别的宗教的神也可能许诺无限的收获，那“信别的神”的期望值也是无限的，P3 就不成立。这类批评质疑的是前提的真假，不影响“两步都有效”。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "把逻辑和真假混在一起：两步推理都有效，不等于论证可靠；可靠还要前提全真。"
+            },
+            {
+              "zh": "评价完写“所以神不存在”：不可靠的论证对它的结论什么也没告诉你（p.33）。"
+            },
+            {
+              "zh": "漏掉中间结论：C1 既是 P1–P3 的结论，又是推出 C2 的前提，标准形式里要写出来。"
+            },
+            {
+              "zh": "第 2 问只说“我不同意”：要写出否定的是哪一条（写编号）、为什么。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "In the reconstruction of Pascal's Wager on p.28, which statement is correct?",
+            "zh": "关于 p.28 对 Pascal 赌注的重构，哪句话是对的？（本站自编题）"
+          },
+          "options": [
+            {
+              "en": "P4 is the main conclusion.",
+              "zh": "P4 是主结论。"
+            },
+            {
+              "en": "C1 is both a conclusion and a premise.",
+              "zh": "C1 既是结论，又是前提。"
+            },
+            {
+              "en": "The first inference is invalid, because p might be very small.",
+              "zh": "第一步推理无效，因为 p 可能很小。"
+            },
+            {
+              "en": "If P4 is false, God doesn't exist.",
+              "zh": "如果 P4 是假的，神就不存在。"
+            }
+          ],
+          "answer": 1,
+          "explain": {
+            "zh": "C1 是由 P1–P3 推出的中间结论，又和 P4 一起推出 C2，所以 B 对。主结论是 C2，不是 P4，A 错。p 再小，只要大于 0，信的期望值仍是 ∞，这正是 p.26 的难题，第一步照样有效，C 错。P4 假只说明这个论证不可靠，对“神是否存在”什么也没说明，D 错。",
+            "en": "C1 is an intermediate conclusion: it follows from P1-P3 and is a premise for C2."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11-method-review",
+      "title": {
+        "zh": "方法总复习：识别 → 重构 → 评价",
+        "en": "Method review: recognize, reconstruct, evaluate"
+      },
+      "slides": "29-35",
+      "level": "core",
+      "blocks": [
+        {
+          "type": "text",
+          "zh": "p.29 是第 6 讲的总结（Summary），p.30–35 是期中复习。期中已经考完，但 p.30–33 把课程前半段的方法串成了三步，C 部分的长答题就按这三步做。期末的题型、分值和时间见期末复习 1。"
+        },
+        {
+          "type": "list",
+          "style": "number",
+          "title": {
+            "zh": "p.29 Summary：Final reconstruction techniques（八个重构技巧）",
+            "en": "Final reconstruction techniques (p.29)"
+          },
+          "items": [
+            {
+              "en": "Leave out irrelevant sentences.",
+              "zh": "删掉无关的话（p.3，第 1 节）。"
+            },
+            {
+              "en": "Treat independent reasons as separate arguments.",
+              "zh": "把独立的理由当成分开的论证（p.3–4，第 1 节）。"
+            },
+            {
+              "en": "Streamline the logic.",
+              "zh": "理顺逻辑（p.5–6，第 2 节）。"
+            },
+            {
+              "en": "Defuse the rhetoric.",
+              "zh": "拆掉修辞（p.7–8，第 3 节）。"
+            },
+            {
+              "en": "Drop vague words and reconstruct each meaning of an ambiguous one.",
+              "zh": "去掉模糊词；歧义词（看不出说话人想的是哪个意思时）每个意思各重构一遍（p.9–10，第 4 节）。"
+            },
+            {
+              "en": "Make implicit premises explicit.",
+              "zh": "把隐含前提写出来（p.11，第 5 节）。"
+            },
+            {
+              "en": "For a connecting premise, use the covering generalization.",
+              "zh": "连接前提用覆盖概括（p.11–15，第 5–6 节）。"
+            },
+            {
+              "en": "If a generalization is false, narrow its scope (if possible).",
+              "zh": "概括是假的，就缩小范围（如果能缩的话）（p.16–18，第 7 节）。"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.29）：Summary 的另外两条",
+            "en": "Course wording (p.29): the rest of the summary"
+          },
+          "items": [
+            {
+              "en": "A practical argument for an action that's only sufficient for the outcome needs premises about cost and efficiency.",
+              "zh": "行动对结果只是充分的实践论证，需要关于成本和效率的前提（第 8 节）。"
+            },
+            {
+              "en": "When outcomes are uncertain, compare expected values.",
+              "zh": "结果不确定时，比较期望值（第 9–10 节）。"
+            }
+          ]
+        },
+        {
+          "type": "flow",
+          "title": {
+            "zh": "p.30：分析说服的三步",
+            "en": "Three Steps in Analyzing Persuasion (p.30)"
+          },
+          "items": [
+            {
+              "en": "1. Recognize: Is this an argument? Arguments, assertions, explanations, and rhetorical ploys (Lectures 2–3)",
+              "zh": "识别：这是论证吗？分清论证、断言、解释和修辞手法（第 2–3 讲）"
+            },
+            {
+              "en": "2. Reconstruct: What is the argument? Standard form, clear wording, implicit premises, and charity (Lectures 2–4 and 6)",
+              "zh": "重构：论证是什么？标准形式、清楚的措辞、隐含前提、宽容原则（第 2–4 讲和第 6 讲）"
+            },
+            {
+              "en": "3. Evaluate: Is it a good argument? Validity, inductive force, and soundness (Lectures 4–5)",
+              "zh": "评价：是好论证吗？有效性、归纳力度、可靠性（第 4–5 讲）"
+            }
+          ]
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.30）",
+            "en": "Course wording (p.30)"
+          },
+          "items": [
+            {
+              "en": "Each step depends on the one before it.",
+              "zh": "每一步都依赖前一步。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Kind of passage",
+            "What it is",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Argument 论证",
+              "Premises given as reasons for a conclusion",
+              "The café will run out of bagels by ten. There's a conference in the building."
+            ],
+            [
+              "Assertion 断言",
+              "A claim with no support",
+              "The café will run out of bagels by ten."
+            ],
+            [
+              "Explanation 解释",
+              "The cause of a fact that's taken for granted",
+              "The café ran out of bagels because there was a conference in the building."
+            ],
+            [
+              "Rhetorical ploy 修辞手法",
+              "Persuasion by rhetorical force, with no reason given",
+              "Everyone knows that the café runs out of bagels by ten."
+            ]
+          ],
+          "caption": {
+            "zh": "p.31 的表（英文是课件原文）：第一步“识别”要分清的四种话。",
+            "en": "Recognizing arguments (p.31)."
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step 步骤",
+            "What to do (p.32)",
+            "中文"
+          ],
+          "rows": [
+            [
+              "Find 找",
+              "The conclusion and its premises, with any intermediate conclusions",
+              "找出结论和前提，包括中间结论"
+            ],
+            [
+              "Cut 删",
+              "Stage-setting, rhetorical ploys, and irrelevant sentences",
+              "删掉铺垫的话、修辞手法和无关的话"
+            ],
+            [
+              "Rewrite 改写",
+              "Remove ambiguity, vagueness, and rhetoric. Supply quantifiers. Put conditionals in if… then form.",
+              "去掉歧义、模糊和修辞；补上量词；条件句写成 if… then 的形式"
+            ],
+            [
+              "Add 补",
+              "Implicit premises. Each inference needs a connecting premise, preferably a covering generalization.",
+              "补上隐含前提；每一步推理都需要一条连接前提，最好是覆盖概括"
+            ],
+            [
+              "Set out 写出",
+              "Standard form, with an argument map if it helps",
+              "写成标准形式，有帮助的话再画论证图"
+            ]
+          ],
+          "caption": {
+            "zh": "p.32：第二步“重构”的五个动作。",
+            "en": "Reconstructing arguments (p.32)."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.32）",
+            "en": "Course wording (p.32)"
+          },
+          "items": [
+            {
+              "en": "At every step, be charitable: Aim for the best argument that the arguer could plausibly have intended.",
+              "zh": "每一步都要宽容：力求得到说话人可能想表达的最好的论证。"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "两问 Two questions",
+            "Deductive validity 演绎有效性",
+            "Inductive force 归纳力度"
+          ],
+          "rows": [
+            [
+              "1. Logic: If the premises were true, would they support the conclusion?",
+              "Valid: The premises can't all be true with the conclusion false.",
+              "Forceful: The premises make the conclusion more likely than not, without guaranteeing it."
+            ],
+            [
+              "2. Truth: Are the premises actually true?",
+              "Deductively sound: Valid with true premises. The conclusion must be true.",
+              "Inductively sound: Forceful with true premises. The conclusion may be false."
+            ]
+          ],
+          "caption": {
+            "zh": "p.33 的表（英文是课件原文）：第三步“评价”先问逻辑，再问真假。",
+            "en": "Evaluating arguments (p.33)."
+          }
+        },
+        {
+          "type": "exam",
+          "label": {
+            "zh": "课件原话（p.33）",
+            "en": "Course wording (p.33)"
+          },
+          "items": [
+            {
+              "en": "To show that an argument is invalid, describe a situation in which its premises are true and its conclusion is false.",
+              "zh": "要说明一个论证无效，就描述一个前提都真、结论却假的情况。"
+            },
+            {
+              "en": "An unsound argument tells you nothing about its conclusion.",
+              "zh": "一个不可靠的论证，对它的结论什么也没告诉你。"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "zh": "p.34 对期中三部分的描述：A 部分选择题 One best answer each（每题一个最佳答案）；B 部分简答 A few lines each（每题几行）；C 部分长答 A passage to reconstruct and evaluate（重构并评价一段文字）。练法：简答像每份练习课作业（worksheet）的 A、B 部分，长答像每份作业的最后一部分。p.35 的辅助纸（aid sheet）规定是期中的；期末能不能带、怎么带，课件没有写，以 Quercus 为准。"
+        },
+        {
+          "type": "note",
+          "tone": "tip",
+          "zh": "考场上写标准形式：每条前提一行，编号 P1)、P2)……；中间结论写 C1)，主结论写在最后（C) 或 C2)）；隐含前提标 Implicit:（或像 p.14 那样加方括号）；在最后一条前提和结论之间画一条横线（推理线 **inference bar**，第 2 讲 p.21），本站用一行 -------- 代表它；有中间结论时，C1 和 C2 前面各画一条（p.28）。论证有归纳力度时，结论前写 Probably（第 5 讲 p.40）。"
+        },
+        {
+          "type": "pitfall",
+          "items": [
+            {
+              "zh": "跳步：还没认清是不是论证就开始重构，还没重构好就开始评价。课件说每一步都依赖前一步。"
+            },
+            {
+              "zh": "评价只答一半：只说“前提是假的”，没说逻辑（有效、有归纳力度）。逻辑和真假两问都要答。"
+            },
+            {
+              "zh": "把“无效”和“前提假”混为一谈：无效是逻辑问题（前提都真时结论仍可能假），前提假是真假问题。"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "question": {
+            "en": "According to p.33, how do you show that an argument is invalid?",
+            "zh": "按 p.33，怎样说明一个论证无效？（本站自编题）"
+          },
+          "options": [
+            {
+              "en": "Show that one of its premises is false.",
+              "zh": "说明它有一条前提是假的。"
+            },
+            {
+              "en": "Show that its conclusion is false.",
+              "zh": "说明它的结论是假的。"
+            },
+            {
+              "en": "Describe a situation in which its premises are true and its conclusion is false.",
+              "zh": "描述一个前提都真、结论却假的情况。"
+            },
+            {
+              "en": "Show that the arguer used a rhetorical ploy.",
+              "zh": "说明说话人用了修辞手法。"
+            }
+          ],
+          "answer": 2,
+          "explain": {
+            "zh": "有效 = 前提不可能都真而结论假（p.33）。所以要说明无效，就描述一个前提都真、结论却假的情况，选 C。A 是真假问题：前提假会让论证不可靠，但有效的论证也可以有假前提。B 也说明不了：有效的论证也可能结论假（只要有一条前提是假的）。D 和有效性无关，修辞在重构时就该拆掉。",
+            "en": "Invalidity is shown by a situation with true premises and a false conclusion; a false premise or a false conclusion alone doesn't show it."
+          }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "en": "Leave out irrelevant sentences, and treat independent reasons as separate arguments: a false sentence doesn't always make the argument unsound.",
+      "zh": "无关的话删掉；独立的理由写成分开的论证。一句假话不一定让论证不可靠。"
+    },
+    {
+      "en": "A conditional asserts neither of its parts; 'since' asserts all three: the conditional, its antecedent and its consequent. Treat 'because' the same way when it gives a reason, not a cause.",
+      "zh": "条件句不断言它的任何一部分；since 句三样都断言：条件句、前件、后件。because 给理由（不是原因）时同样处理。"
+    },
+    {
+      "en": "Defuse the rhetoric: replace metaphors, slang and expressive epithets with literal, neutral wording, without adding or dropping content.",
+      "zh": "拆掉修辞：比喻、俚语、表达性称呼换成字面、中性的说法，内容不加也不减。"
+    },
+    {
+      "en": "For an ambiguous word, use the meaning the arguer intended; if that's unclear, reconstruct and assess each meaning. For a vague word, drop it and state the evidence.",
+      "zh": "歧义词：用说话人想表达的意思，看不出来就每个意思各重构、各评价。模糊词：去掉，写出证据。"
+    },
+    {
+      "en": "Make implicit premises explicit. For a connecting premise, use the covering generalization: it uses everything the arguer stated, and it is added even if it's false.",
+      "zh": "把隐含前提写出来。连接前提用覆盖概括：用上说话人说过的每一句，就算是假的也照写。"
+    },
+    {
+      "en": "If a generalization is false, narrow its scope (if possible) and narrow the conclusion to match; the narrower generalization claims less and is likelier to be true.",
+      "zh": "概括是假的就缩小范围（如果能缩），结论也缩到一样的范围；范围更窄的概括说得更少、更可能为真。"
+    },
+    {
+      "en": "A practical argument whose action is necessary for the outcome is valid as it stands; one whose action is only sufficient needs premises about cost and efficiency.",
+      "zh": "行动对结果是必要的实践论证，照原样有效；行动只是充分的，需要补成本和效率前提。"
+    },
+    {
+      "en": "When outcomes are uncertain, compare expected values and choose the highest; a possible bad outcome isn't enough, and rights and moral rules can override the calculation.",
+      "zh": "结果不确定时比较期望值，选最高的；只有一个可能的坏结果不够；权利和道德规则可以压过计算。"
+    }
+  ],
+  "examFocus": [
+    {
+      "en": "Independent vs joined reasons: which passage can still contain a sound argument when one claim is false.",
+      "zh": "独立的理由 vs 要配合的理由：一句话为假以后，哪段话还可能有可靠的论证（p.4 题型）。",
+      "sectionId": "s01-relevance-and-independent-reasons"
+    },
+    {
+      "en": "Reconstruct a 'since' or 'because' sentence and say which premise is false.",
+      "zh": "把 since、because 句重构成论证，判断哪条前提是假的（p.6 题型）。",
+      "sectionId": "s02-logical-streamlining"
+    },
+    {
+      "en": "An ambiguous word such as 'doctor': reconstruct and assess each meaning.",
+      "zh": "歧义词（如 doctor）：每个意思各重构、各评价（p.10 题型）。",
+      "sectionId": "s04-ambiguous-and-vague-words"
+    },
+    {
+      "en": "Choose the best connecting premise: a covering generalization in the right direction, hard or soft as the facts allow.",
+      "zh": "选最好的连接前提：覆盖概括、方向对、硬或软看事实（p.13 题型）。",
+      "sectionId": "s05-implicit-and-connecting-premises"
+    },
+    {
+      "en": "The connecting premise must use every stated premise, and it is added even if it's false.",
+      "zh": "连接前提要用上每一条已说的前提，假的也照写（p.14–15）。",
+      "sectionId": "s06-choosing-a-connecting-premise"
+    },
+    {
+      "en": "Repair a false generalization by narrowing its scope and the conclusion together.",
+      "zh": "缩小范围修补假概括，结论一起缩（p.17–18 题型）。",
+      "sectionId": "s07-narrowing-the-scope"
+    },
+    {
+      "en": "Necessary vs sufficient practical arguments ('only if', 'unless'), and the cost and efficiency premises.",
+      "zh": "必要型 vs 充分型实践论证（only if、unless），以及成本和效率前提（p.20–22）。",
+      "sectionId": "s08-practical-reasoning"
+    },
+    {
+      "en": "Compute expected values and choose the action with the highest one.",
+      "zh": "算期望值，选最高的（p.23、p.25 题型）。",
+      "sectionId": "s09-expected-value"
+    },
+    {
+      "en": "Part C practice: reconstruct Pascal's Wager, then evaluate its two inferences and its premises.",
+      "zh": "C 部分练习：重构 Pascal 的赌注，再评价两步推理和各条前提（p.26–28）。",
+      "sectionId": "s10-pascals-wager"
+    }
+  ]
+}

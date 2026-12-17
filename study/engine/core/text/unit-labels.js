@@ -1,10 +1,12 @@
 /**
  * The one place that names course units and their kinds: "第 3 讲 / Lecture 3 / Lec 3",
  * "模块 2 / Module 2 / Mod 2", "第 4 章 / Chapter 4 / Ch 4", "第 7 周 / Week 7 / Wk 7", "实验 2 / Lab 2 / Lab 2",
+ * "期末复习 1 / Final review 1 / Final 1", "客座讲座 1 / Guest lecture 1 / Guest 1",
  * plus the group title of each kind and the order in which groups are shown. Views format these parts for their
  * own needs. DOM-free.
  * 课程单元及其类型命名的唯一来源：“第 3 讲 / Lecture 3 / Lec 3”“模块 2 / Module 2 / Mod 2”“第 4 章 / Chapter 4 / Ch 4”
- * “第 7 周 / Week 7 / Wk 7”“实验 2 / Lab 2 / Lab 2”，以及每类单元的分组标题和分组的显示顺序。各视图按需组合这些部分。
+ * “第 7 周 / Week 7 / Wk 7”“实验 2 / Lab 2 / Lab 2”“期末复习 1 / Final review 1 / Final 1”
+ * “客座讲座 1 / Guest lecture 1 / Guest 1”，以及每类单元的分组标题和分组的显示顺序。各视图按需组合这些部分。
  * 不依赖 DOM。
  */
 
@@ -12,6 +14,13 @@
 // asks which units of the kind, as in 真实测验考哪几讲.
 // zh、zhBare、en、short 用于称呼单个单元；group 是这类单元成组时的标题；zhWhich 用于询问是哪几个这类单元，如“真实测验考哪几讲”。
 const KINDS = Object.freeze({
+  // A unit written for the final exam that pulls the whole course together (the instructor's review lecture,
+  // practice sessions, cross-lecture summaries). Its group is shown first, because it is where to start before the final.
+  // 为期末考试编写、把整门课串起来的单元（老师的复习课、练习课、跨讲总结）。它的分组排在最前面，因为考前应从这里开始。
+  final: Object.freeze({
+    zh: (number) => `期末复习 ${number}`, zhBare: '期末复习', en: 'Final review', short: 'Final',
+    group: Object.freeze({ zh: '期末复习', en: 'Final review' }), zhWhich: '哪几个期末复习单元',
+  }),
   lecture: Object.freeze({
     zh: (number) => `第 ${number} 讲`, zhBare: '讲课', en: 'Lecture', short: 'Lec',
     group: Object.freeze({ zh: '讲课', en: 'Lectures' }), zhWhich: '哪几讲',
@@ -30,6 +39,12 @@ const KINDS = Object.freeze({
     zh: (number) => `第 ${number} 周`, zhBare: '每周主题', en: 'Week', short: 'Wk',
     group: Object.freeze({ zh: '每周主题', en: 'Weeks' }), zhWhich: '哪几周',
   }),
+  // A talk given by a guest speaker in a lecture slot; it is not one of the numbered course lectures.
+  // 客座嘉宾在讲课时间做的讲座；它不属于课程编号的讲课。
+  guest: Object.freeze({
+    zh: (number) => `客座讲座 ${number}`, zhBare: '客座讲座', en: 'Guest lecture', short: 'Guest',
+    group: Object.freeze({ zh: '客座讲座', en: 'Guest lectures' }), zhWhich: '哪几次客座讲座',
+  }),
   lab: Object.freeze({
     zh: (number) => `实验 ${number}`, zhBare: '实验', en: 'Lab', short: 'Lab',
     group: Object.freeze({ zh: '实验', en: 'Labs' }), zhWhich: '哪几个实验',
@@ -44,17 +59,21 @@ const KINDS = Object.freeze({
   }),
 });
 
-/** Known unit kinds in the order their groups are shown; any other kind comes after them. 已知单元类型的分组显示顺序；其他类型排在它们之后。 */
-export const KIND_ORDER = Object.freeze(['lecture', 'module', 'chapter', 'week', 'lab', 'tutorial', 'workshop']);
+/**
+ * Known unit kinds in the order their groups are shown; any other kind comes after them. Final review comes
+ * first, since a course only has it near the final exam, when it is the place to start.
+ * 已知单元类型的分组显示顺序；其他类型排在它们之后。期末复习排在最前面：课程只有在期末临近时才有它，那时应从它开始。
+ */
+export const KIND_ORDER = Object.freeze(['final', 'lecture', 'module', 'chapter', 'week', 'guest', 'lab', 'tutorial', 'workshop']);
 
 /** Group kind of every unit whose kind is unknown or missing. 类型未知或缺失的单元所在分组的类型名。 */
 export const OTHER_KIND = 'other';
 
 const OTHER_TITLE = Object.freeze({ zh: '其他', en: 'Other' });
 
-// Lectures, modules, textbook chapters and syllabus weeks carry the teaching of a course; labs, tutorials
-// and workshops accompany them.
-// 讲课、模块、教材章节与每周读物承载课程的主要教学；实验、辅导与工作坊是配套单元。
+// Lectures, modules, textbook chapters and syllabus weeks carry the teaching of a course; final review units,
+// guest lectures, labs, tutorials and workshops accompany them.
+// 讲课、模块、教材章节与每周读物承载课程的主要教学；期末复习、客座讲座、实验、辅导与工作坊是配套单元。
 const MAIN_KINDS = Object.freeze(['lecture', 'module', 'chapter', 'week']);
 
 /** The unit number as a positive integer (numeric strings allowed), otherwise null. 单元编号（正整数，允许数字字符串），否则为 null。 */
@@ -65,7 +84,10 @@ export function unitNumber(unit) {
   return Number.isInteger(number) && number > 0 ? number : null;
 }
 
-/** True for the kinds named here: lecture, module, chapter, week, lab, tutorial and workshop. 是否为这里能命名的已知类型（讲课、模块、章节、周、实验、辅导、工作坊）。 */
+/**
+ * True for the kinds named here: final review, lecture, module, chapter, week, guest lecture, lab, tutorial and workshop.
+ * 是否为这里能命名的已知类型（期末复习、讲课、模块、章节、周、客座讲座、实验、辅导、工作坊）。
+ */
 export function isKnownKind(kind) {
   return Object.hasOwn(KINDS, kind);
 }
@@ -132,7 +154,8 @@ function joinWords(words, separator, lastSeparator) {
  *   zh, en   - "第 3 讲" / "Lecture 3"; a known kind without a number gives "讲课" / "Lecture";
  *              anything else gives the unit id (or `fallbackId`)
  *   short    - "Lec 3"; without a known kind and number, the upper-cased id
- *   known    - true when the kind is a lecture, module, chapter, week, lab, tutorial or workshop
+ *   known    - true when the kind is one of KIND_ORDER (final review, lecture, module, chapter, week,
+ *              guest lecture, lab, tutorial or workshop)
  *   numbered - true when the kind is known and the unit has a number
  * 单元的名称：zh、en 为“第 3 讲”/“Lecture 3”，已知类型但没有编号时为“讲课”/“Lecture”，其他情况为单元 id（或 fallbackId）；
  * short 为“Lec 3”，没有已知类型与编号时为大写的 id；known 表示类型已知；numbered 表示类型已知且有编号。

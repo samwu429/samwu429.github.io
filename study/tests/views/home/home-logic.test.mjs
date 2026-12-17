@@ -4,6 +4,7 @@ import {
   buildBranchMap,
   countdown,
   datedAssessments,
+  defaultGuide,
   monthDay,
   overallProgress,
   parseIsoDate,
@@ -197,4 +198,23 @@ test('buildBranchMap collects units of unknown branches and falls back to overvi
 
   const empty = buildBranchMap();
   assert.deepEqual(empty, { branches: [], threads: [], others: [] });
+});
+
+test('the default guide only points to tools the course pack has', () => {
+  const full = { practice: true, glossary: true, cheatsheet: true, toolkit: true };
+  assert.deepEqual(defaultGuide(full).map((tip) => tip.en), [
+    'Read the lessons in order: Chinese explains, English terms come along.',
+    'Practise after each lesson; wrong answers go to the mistake book.',
+    'Use flashcards and the glossary, because the tests are in English.',
+    'Before a test: cheat sheet, exam toolkit, then a mock exam.',
+  ]);
+  const finalOnly = { practice: false, glossary: true, cheatsheet: true, toolkit: false };
+  assert.deepEqual(defaultGuide(finalOnly).map((tip) => tip.en), [
+    'Read the lessons in order: Chinese explains, English terms come along.',
+    'Use flashcards and the glossary, because the tests are in English.',
+    'Before the test, go through the cheat sheet from top to bottom.',
+  ]);
+  assert.ok(defaultGuide(finalOnly).every((tip) => !/刷题|错题本|工具箱|模拟考/.test(tip.zh)));
+  assert.deepEqual(defaultGuide({}).map((tip) => tip.en), ['Read the lessons in order: Chinese explains, English terms come along.']);
+  assert.equal(defaultGuide(undefined).length, 1);
 });

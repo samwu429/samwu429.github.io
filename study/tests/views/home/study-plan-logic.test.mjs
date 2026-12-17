@@ -136,6 +136,30 @@ test('detectTaskLinks avoids false ranges and unknown units', () => {
   assert.deepEqual(hrefs(detectTaskLinks({ en: 'Review Lectures 1-7' }, UNITS)), ['#/learn']);
 });
 
+const FINAL_UNITS = [
+  ...UNITS,
+  { id: 'final01', kind: 'final', number: 1 },
+  { id: 'final02', kind: 'final', number: 2 },
+  { id: 'final03', kind: 'final', number: 3 },
+  { id: 'guest01', kind: 'guest', number: 1 },
+  { id: 'guest02', kind: 'guest', number: 2 },
+];
+
+test('detectTaskLinks finds final review units and guest lectures in English and Chinese', () => {
+  assert.deepEqual(hrefs(detectTaskLinks({ en: 'Start with Final review 1' }, FINAL_UNITS)), ['#/learn/final01']);
+  assert.deepEqual(hrefs(detectTaskLinks({ en: 'Final reviews 1-3' }, FINAL_UNITS)), ['#/learn/final01', '#/learn/final02', '#/learn/final03']);
+  assert.deepEqual(hrefs(detectTaskLinks({ en: 'Redo final02, then Lecture 5' }, FINAL_UNITS)), ['#/learn/final02', '#/learn/lec05']);
+  assert.deepEqual(hrefs(detectTaskLinks({ zh: '先做期末复习 2 和期末复习 3' }, FINAL_UNITS)), ['#/learn/final02', '#/learn/final03']);
+  assert.deepEqual(detectTaskLinks({ en: 'Final review 3' }, FINAL_UNITS)[0].label, { zh: '期末复习 3', en: 'Final review 3' });
+  // "Guest lecture 1" names the guest lecture, not Lecture 1. “Guest lecture 1”指客座讲座，不是第 1 讲。
+  assert.deepEqual(hrefs(detectTaskLinks({ en: 'Skim Guest lecture 1' }, FINAL_UNITS)), ['#/learn/guest01']);
+  assert.deepEqual(hrefs(detectTaskLinks({ en: 'Guest lectures 1 and 2' }, FINAL_UNITS)), ['#/learn/guest01', '#/learn/guest02']);
+  assert.deepEqual(hrefs(detectTaskLinks({ zh: '浏览客座讲座 2' }, FINAL_UNITS)), ['#/learn/guest02']);
+  assert.deepEqual(hrefs(detectTaskLinks({ en: 'Lecture 2 and guest02' }, FINAL_UNITS)), ['#/learn/lec02', '#/learn/guest02']);
+  // "final" alone is an ordinary word: "the final 2 hours" links nothing. 单独的 final 是普通单词，不生成链接。
+  assert.deepEqual(hrefs(detectTaskLinks({ en: 'The final is 2 hours and worth 40%' }, FINAL_UNITS)), []);
+});
+
 test('detectTaskLinks links station pages and caps the number of links', () => {
   assert.deepEqual(hrefs(detectTaskLinks({ en: 'Do 20 flashcards, then a mock exam', zh: '再看错题本' }, UNITS)), ['#/flashcards', '#/mock', '#/mistakes']);
   assert.deepEqual(hrefs(detectTaskLinks({ zh: '用答题工具箱写一段长答题，再看考前速记' }, UNITS)), ['#/cheatsheet', '#/toolkit']);
