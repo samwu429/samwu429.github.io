@@ -19,6 +19,7 @@ import { createLessonToc, stylesheet as tocStylesheet } from './toc/lesson-toc.j
 import { observeSections } from './section-spy.js';
 import {
   displayTitle,
+  hasPractice,
   isPlainClick,
   lessonHref,
   lessonKindLabel,
@@ -231,14 +232,16 @@ function renderEnd({ lesson, unit, units, sections, onGo }) {
           index === undefined ? null : sectionLink({ unitId: unit.id, section: sections[index], index, onGo }));
       }))) : null,
     h('nav', { class: 'lesson-view__next', 'aria-label': '下一步 Next steps' },
-      linkButton({
+      // Only a unit with a question bank gets a practice button (see hasPractice).
+      // 只有带题库的单元才显示练习按钮（见 hasPractice）。
+      hasPractice(unit) ? linkButton({
         label: '练习这一课 Practice this lesson',
         href: practiceHref(unit.id),
         iconName: 'pencil',
         variant: 'primary',
         size: 'lg',
         className: 'lesson-view__practice',
-      }),
+      }) : null,
       previous || next ? h('div', { class: 'lesson-view__pager' },
         previous ? pagerLink(previous, 'previous') : null,
         next ? pagerLink(next, 'next') : null) : null));

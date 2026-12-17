@@ -16,6 +16,15 @@ export function practiceHref(unitId) {
 }
 
 /**
+ * True when the unit lists a question bank in course.json. A unit without one has nothing to
+ * practise, so neither the unit list nor the lesson page shows a practice button for it.
+ * 单元在 course.json 中列出了题库时返回 true。没有题库的单元没有可练的题，单元列表和课程页都不显示它的练习按钮。
+ */
+export function hasPractice(unit) {
+  return typeof unit?.practice === 'string' && unit.practice.length > 0;
+}
+
+/**
  * "Lecture 3" / "Module 3" / "Lab 2" label of a unit or lesson, as a bilingual value (see
  * core/text/unit-labels.js); a unit of an unknown kind is called "单元 n" / "Unit n" on lesson pages.
  * 单元或讲义的类别标签（如“第 3 讲 Lecture 3”“模块 3 Module 3”“实验 2 Lab 2”，见 core/text/unit-labels.js），

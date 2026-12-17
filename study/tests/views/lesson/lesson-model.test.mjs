@@ -4,6 +4,7 @@ import {
   chooseActiveSection,
   displayTitle,
   groupUnits,
+  hasPractice,
   isPlainClick,
   lessonHref,
   lessonKindLabel,
@@ -33,6 +34,14 @@ test('lesson and practice links fall back safely on odd ids', () => {
   assert.equal(lessonHref('../x'), '#/learn');
   assert.equal(practiceHref('lab02'), '#/practice/run?units=lab02');
   assert.equal(practiceHref('x?y'), '#/practice');
+});
+
+test('only a unit that lists a question bank offers practice', () => {
+  assert.equal(hasPractice({ id: 'lec03', practice: 'practice/lec03.json' }), true);
+  assert.equal(hasPractice({ id: 'final02', lesson: 'lessons/final02.json', glossary: 'glossary/final02.json' }), false);
+  assert.equal(hasPractice({ id: 'final01', practice: '' }), false);
+  assert.equal(hasPractice(null), false);
+  assert.equal(hasPractice(undefined), false);
 });
 
 test('kind labels name lectures, modules and labs in both languages', () => {

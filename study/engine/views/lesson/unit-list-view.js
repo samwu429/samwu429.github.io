@@ -15,7 +15,7 @@ import { linkButton } from '../../components/controls/button.js';
 import { progressBar } from '../../components/feedback/progress-bar.js';
 import { emptyState } from '../../components/feedback/states.js';
 import { pageHeader } from '../../components/layout/page-header.js';
-import { groupUnits, lessonHref, minutesLabel, practiceHref, unitCardVariant, unitKindLabel } from './lesson-model.js';
+import { groupUnits, hasPractice, lessonHref, minutesLabel, practiceHref, unitCardVariant, unitKindLabel } from './lesson-model.js';
 
 // A unit without a usable title shows its id, which is not Chinese, so it goes in the English slot.
 // 没有可用标题的单元显示其 id；id 不是中文，因此放在英文位置。
@@ -70,7 +70,7 @@ function unitCard(unit, { progress, branches }) {
       }),
       // A unit without a question bank (no "practice" file in course.json) has nothing to practise.
       // 没有题库的单元（course.json 中没有 "practice" 文件）没有可练的题，不显示练习按钮。
-      unit.practice ? linkButton({
+      hasPractice(unit) ? linkButton({
         label: '练习 Practice',
         href: practiceHref(unit.id),
         iconName: 'pencil',
