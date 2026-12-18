@@ -7,7 +7,7 @@
     <link rel="mask-icon" href="favicon.svg?v=2" color="#000000">
     <meta name="theme-color" content="#047857">
     <title>Admin · Yihang Wu</title>
-    <link rel="preconnect" href="https://sam-api-backend.onrender.com" crossorigin>
+    <link rel="preconnect" href="https://api.topphi.com">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
     <style>
         :root {
@@ -549,9 +549,9 @@
         </div>
     </div>
 
-    <script src="api-config.js"></script>
+    <script src="api-config.js?v=2"></script>
     <script>
-        const API_BASE = (window.SAM_API_CONFIG && window.SAM_API_CONFIG.apiBase) || 'https://sam-api-backend.onrender.com/api';
+        const API_BASE = (window.SAM_API_CONFIG && window.SAM_API_CONFIG.apiBase) || 'https://api.topphi.com/api';
 
         // Persisted admin session token. Stored in localStorage so the dashboard
         // survives reloads without re-entering the password; the server-side
@@ -751,24 +751,143 @@
             return '';
         }
 
-        async function uploadStashMediaToServer(file) {
-            const fd = new FormData();
-            fd.append('file', file, file.name || 'upload');
-            const res = await fetch(`${API_BASE}/admin/stash/media`, {
-                method: 'POST',
-                credentials: 'include',
-                headers: authHeaders(),
-                body: fd
-            });
+        // Read an upload response: a 401 ends the session; any other non-2xx
+        // becomes an Error carrying the server's message and the HTTP status.
+        // 读取上传响应：401 结束会话；其他非 2xx 状态转换为带有服务器错误信息
+        // 和 HTTP 状态码的 Error。
+        async function readUploadResponse(res, what) {
             if (res.status === 401) handleSessionExpired();
             let json = {};
             try {
                 json = await res.json();
             } catch (_) {}
             if (!res.ok) {
-                throw new Error(json.error || `Upload failed (${res.status})`);
+                const err = new Error(json.error || `${what} failed (${res.status})`);
+                err.status = res.status;
+                throw err;
             }
             return json;
+        }
+
+        // Turn a data: URL back into a Blob so it can be uploaded as a file.
+        // 把 data: URL 还原为 Blob，以便作为文件上传。
+        function dataUrlToBlob(dataUrl) {
+            const s = String(dataUrl || '');
+            const comma = s.indexOf(',');
+            if (!s.startsWith('data:') || comma < 0) throw new Error('Invalid file data');
+            const meta = s.slice(5, comma);
+            const mime = meta.split(';')[0] || 'application/octet-stream';
+            const payload = s.slice(comma + 1);
+            if (!/;base64$/i.test(meta)) return new Blob([decodeURIComponent(payload)], { type: mime });
+            const bin = atob(payload);
+            const bytes = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            return new Blob([bytes], { type: mime });
+        }
+
+        // Upload one Blob as the raw request body (images and small files).
+        // scope 'private' stores a private-gallery photo instead of public media.
+        // Returns {gridId, name, mime, url} ({id, name, mime, url} when private).
+        // 以原始请求体上传一个 Blob（图片和小文件）。scope 为 'private' 时存为私密
+        // 相册照片而非公开媒体。返回 {gridId, name, mime, url}（私密时为 {id, ...}）。
+        async function uploadBlobToServer(blob, opts = {}) {
+            const params = new URLSearchParams({ name: opts.name || 'upload', mime: opts.mime || blob.type || '' });
+            if (opts.scope) params.set('scope', opts.scope);
+            const res = await fetch(`${API_BASE}/admin/stash/media/blob?${params.toString()}`, {
+                method: 'PUT',
+                credentials: 'include',
+                headers: authHeaders({ 'Content-Type': 'application/octet-stream' }),
+                body: blob
+            });
+            return readUploadResponse(res, 'Upload');
+        }
+
+        // Upload every new (data:) image in the list and replace it in place with
+        // its stored URL, so the save request carries only short links and a retry
+        // after a failed save does not upload the same image again.
+        // 上传列表中每张新的（data:）图片，并原地替换为其存储 URL；这样保存请求只
+        // 携带短链接，保存失败后重试也不会重复上传同一张图片。
+        async function uploadPendingImages(list, label) {
+            for (let i = 0; i < list.length; i++) {
+                const src = list[i];
+                if (typeof src !== 'string' || !/^data:image\//i.test(src)) continue;
+                const blob = dataUrlToBlob(src);
+                const ext = (blob.type.split('/')[1] || '').replace('jpeg', 'jpg').replace(/[^a-z0-9]/gi, '') || 'jpg';
+                const up = await uploadBlobToServer(blob, { name: `${label}-${Date.now()}-${i + 1}.${ext}`, mime: blob.type });
+                if (!up.url) throw new Error('Image upload failed');
+                list[i] = up.url;
+            }
+            return list;
+        }
+
+        // Files up to this size go up in one request; bigger ones in parts.
+        // 不超过此大小的文件一次请求上传；更大的文件分片上传。
+        const STASH_SINGLE_UPLOAD_MAX = 10 * 1024 * 1024;
+
+        // Upload a stash video/audio/PDF. Big files are sent in 10 MB parts (R2
+        // multipart upload), so no request comes near Cloudflare's 100 MB request
+        // limit; each part is retried up to 3 times. Returns {gridId, name, mime}
+        // like the old single-request upload.
+        // 上传零碎架的视频/音频/PDF。大文件按 10 MB 分片（R2 分片上传）发送，单个
+        // 请求远低于 Cloudflare 100 MB 的上限；每个分片最多重试 3 次。返回值与旧的
+        // 单请求上传相同：{gridId, name, mime}。
+        async function uploadStashMediaToServer(file, opts = {}) {
+            const name = opts.name || file.name || 'upload';
+            const mime = opts.mime || file.type || '';
+            const onProgress = typeof opts.onProgress === 'function' ? opts.onProgress : () => {};
+            if (file.size <= STASH_SINGLE_UPLOAD_MAX) {
+                const up = await uploadBlobToServer(file, { name, mime });
+                onProgress(file.size, file.size);
+                return { gridId: up.gridId, name: up.name || name, mime: up.mime || mime };
+            }
+            const start = await readUploadResponse(await fetch(`${API_BASE}/admin/stash/media/uploads`, {
+                method: 'POST',
+                credentials: 'include',
+                headers: authHeaders({ 'Content-Type': 'application/json' }),
+                body: JSON.stringify({ name, mime, size: file.size })
+            }), 'Upload');
+            const partSize = Number(start.partSize) || 10 * 1024 * 1024;
+            const total = Math.ceil(file.size / partSize);
+            const base = `${API_BASE}/admin/stash/media/uploads/${encodeURIComponent(start.id)}`;
+            const query = `uploadId=${encodeURIComponent(start.uploadId)}`;
+            const parts = [];
+            try {
+                for (let n = 1; n <= total; n++) {
+                    const chunk = file.slice((n - 1) * partSize, Math.min(file.size, n * partSize));
+                    for (let attempt = 1; ; attempt++) {
+                        try {
+                            const res = await fetch(`${base}/parts/${n}?${query}`, {
+                                method: 'PUT',
+                                credentials: 'include',
+                                headers: authHeaders({ 'Content-Type': 'application/octet-stream' }),
+                                body: chunk
+                            });
+                            const part = await readUploadResponse(res, `Upload of part ${n}/${total}`);
+                            parts.push({ partNumber: n, etag: part.etag });
+                            break;
+                        } catch (e) {
+                            // Retry only network errors, rate limits and server errors.
+                            // 只重试网络错误、限流和服务器错误。
+                            const retryable = !e.status || e.status === 429 || e.status >= 500;
+                            if (!retryable || attempt >= 3 || !adminToken) throw e;
+                            await new Promise((resolve) => setTimeout(resolve, 1500 * attempt));
+                        }
+                    }
+                    onProgress(Math.min(file.size, n * partSize), file.size);
+                }
+                const done = await readUploadResponse(await fetch(`${base}/complete`, {
+                    method: 'POST',
+                    credentials: 'include',
+                    headers: authHeaders({ 'Content-Type': 'application/json' }),
+                    body: JSON.stringify({ uploadId: start.uploadId, parts })
+                }), 'Upload');
+                return { gridId: done.gridId, name: done.name || name, mime: done.mime || mime };
+            } catch (e) {
+                // Best effort: free the unfinished upload on the server.
+                // 尽力而为：释放服务器上未完成的上传。
+                fetch(`${base}?${query}`, { method: 'DELETE', credentials: 'include', headers: authHeaders() }).catch(() => {});
+                throw e;
+            }
         }
 
         function canvasCompressDataUrl(img, maxW, maxH, quality) {
@@ -1011,7 +1130,7 @@
             const photos = await requestJson('/hidden/photos');
             document.getElementById('admin-photos').innerHTML = (photos || []).map(p => `
                 <div class="adm-list-row sm:row">
-                    <span class="text-sm font-mono text-slate-800 break-all">${escapeHTML(p.category)} · <span class="text-slate-500">${escapeHTML((p.url || '').substring(0, 36))}…</span></span>
+                    <span class="flex items-center gap-3 text-sm font-mono text-slate-800 break-all">${/^(https?:\/\/|data:image\/)/i.test(p.url || '') ? `<img src="${escapeHTML(p.url)}" alt="" loading="lazy" class="h-12 w-12 object-cover rounded border border-slate-300 flex-shrink-0">` : ''}<span>${escapeHTML(p.category)}</span></span>
                     <button type="button" class="adm-btn adm-btn--danger text-sm py-2 px-4 flex-shrink-0 js-delete-photo-btn" data-photo-id="${escapeHTML(String(p.id || ''))}">Remove</button>
                 </div>
             `).join('') || '<p class="text-slate-500 text-sm py-6 text-center border border-dashed border-slate-300 rounded-md">No photos yet.</p>';
@@ -1391,8 +1510,16 @@
             if (!displayYear || !displayMonth || !displayDay) return alert('Please set year, month, and day.');
             if (!id && !blogImagesBase64.length) return alert('Add at least one image for a new moment.');
             const btn = document.getElementById('blog-save-btn');
+            const btnLabel = btn.textContent;
             btn.disabled = true;
             try {
+                if (blogImagesBase64.length) {
+                    // Upload new photos as files first; the post only stores their links.
+                    // 先把新照片作为文件上传；动态本身只保存它们的链接。
+                    btn.textContent = 'Uploading photos…';
+                    await uploadPendingImages(blogImagesBase64, 'moment');
+                    btn.textContent = btnLabel;
+                }
                 const payload = { text, displayYear, displayMonth, displayDay };
                 if (blogImagesBase64.length) payload.images = blogImagesBase64;
                 if (id) {
@@ -1411,9 +1538,10 @@
                 clearBlogForm();
                 await loadAdminData();
             } catch (e) {
-                alert('Save failed (payload may be too large — try fewer photos).');
+                alert(`Save failed${e && e.message ? ` (${e.message})` : ''}. Please try again.`);
             } finally {
                 btn.disabled = false;
+                if (btn.textContent.startsWith('Uploading')) btn.textContent = btnLabel;
             }
         }
 
@@ -1744,22 +1872,39 @@
                     displayMonth,
                     displayDay
                 };
-                if (stashImagesBase64.length) payload.images = stashImagesBase64;
-                if (stashMediaFile && stashMediaFile.file) {
+                if (stashImagesBase64.length) {
+                    // Upload new photos as files first; the item only stores their links.
+                    // 先把新照片作为文件上传；条目本身只保存它们的链接。
+                    btn.textContent = 'Uploading photos…';
+                    await uploadPendingImages(stashImagesBase64, 'stash');
+                    payload.images = stashImagesBase64;
+                }
+                if (stashMediaFile && (stashMediaFile.file || stashMediaFile.data)) {
+                    // A new file (or old inline base64 media): upload it, then keep the
+                    // stored id so a failed save can be retried without re-sending it.
+                    // 新文件（或旧版内嵌 base64 媒体）：先上传，再记住存储 id，
+                    // 保存失败后重试时无需重新发送文件。
                     btn.textContent = 'Uploading file…';
-                    const up = await uploadStashMediaToServer(stashMediaFile.file);
-                    payload.mediaGridId = up.gridId || '';
-                    payload.mediaData = '';
-                    payload.mediaName = up.name || stashMediaFile.name || '';
-                    payload.mediaMime = up.mime || stashMediaFile.mime || '';
-                } else if (stashMediaFile && stashMediaFile.gridId) {
+                    const source = stashMediaFile.file || dataUrlToBlob(stashMediaFile.data);
+                    const up = await uploadStashMediaToServer(source, {
+                        name: stashMediaFile.name || source.name || '',
+                        mime: stashMediaFile.mime || source.type || '',
+                        onProgress: (sent, total) => {
+                            btn.textContent = `Uploading file… ${Math.floor((sent * 100) / Math.max(1, total))}%`;
+                        }
+                    });
+                    if (!up.gridId) throw new Error('Upload failed');
+                    stashMediaFile = {
+                        gridId: up.gridId,
+                        name: up.name || stashMediaFile.name || '',
+                        mime: up.mime || stashMediaFile.mime || '',
+                        previewUrl: stashMediaFile.previewUrl
+                    };
+                }
+                btn.textContent = btnLabel;
+                if (stashMediaFile && stashMediaFile.gridId) {
                     payload.mediaGridId = stashMediaFile.gridId;
                     payload.mediaData = '';
-                    payload.mediaName = stashMediaFile.name || '';
-                    payload.mediaMime = stashMediaFile.mime || '';
-                } else if (stashMediaFile && stashMediaFile.data) {
-                    payload.mediaData = stashMediaFile.data;
-                    payload.mediaGridId = '';
                     payload.mediaName = stashMediaFile.name || '';
                     payload.mediaMime = stashMediaFile.mime || '';
                 } else if (id && stashMediaRemoved) {
@@ -1787,7 +1932,7 @@
                 alert(e.message || 'Save failed. For very large videos, try a YouTube link or a file under 110 MB.');
             } finally {
                 btn.disabled = false;
-                btn.textContent = btnLabel;
+                if (btn.textContent.startsWith('Uploading')) btn.textContent = btnLabel;
             }
         }
 
@@ -1902,6 +2047,15 @@
             const btnLabel = btn.textContent;
             btn.disabled = true;
             try {
+                if (stashFolderCoverBase64 && /^data:image\//i.test(stashFolderCoverBase64)) {
+                    // Upload a new cover as a file first; the folder only stores its link.
+                    // 先把新封面作为文件上传；文件夹本身只保存它的链接。
+                    btn.textContent = 'Uploading cover…';
+                    const cover = [stashFolderCoverBase64];
+                    await uploadPendingImages(cover, 'cover');
+                    stashFolderCoverBase64 = cover[0];
+                    btn.textContent = btnLabel;
+                }
                 const payload = { name, body, parentId, sortOrder };
                 if (stashFolderCoverBase64) payload.coverImage = stashFolderCoverBase64;
                 else if (id) payload.coverImage = '';
@@ -1924,7 +2078,7 @@
                 alert(e.message || 'Save folder failed');
             } finally {
                 btn.disabled = false;
-                btn.textContent = btnLabel;
+                if (btn.textContent.startsWith('Uploading')) btn.textContent = btnLabel;
             }
         }
 
@@ -2223,6 +2377,15 @@
             uploadBtn.disabled = true;
             uploadBtn.textContent = '…';
             try {
+                if (/^data:image\//i.test(selectedBase64)) {
+                    // Store the photo as a private file first; the gallery hands it out
+                    // only through short-lived signed links.
+                    // 先把照片存为私密文件；私密相册只通过短期签名链接提供它。
+                    const blob = dataUrlToBlob(selectedBase64);
+                    const up = await uploadBlobToServer(blob, { name: `photo-${Date.now()}.jpg`, mime: blob.type || 'image/jpeg', scope: 'private' });
+                    if (!up.url) throw new Error('Upload failed');
+                    selectedBase64 = up.url;
+                }
                 await requestJson('/admin/photos', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },

@@ -7,7 +7,7 @@
     <link rel="mask-icon" href="favicon.svg?v=2" color="#000000">
     <meta name="theme-color" content="#047857">
     <title>Yihang Wu - Private System</title>
-    <link rel="preconnect" href="https://sam-api-backend.onrender.com" crossorigin>
+    <link rel="preconnect" href="https://api.topphi.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
@@ -236,11 +236,9 @@
         </div>
     </div>
 
-    <script src="api-config.js"></script>
+    <script src="api-config.js?v=2"></script>
     <script>
-        const API_BASE = (window.SAM_API_CONFIG && window.SAM_API_CONFIG.apiBase) || 'https://sam-api-backend.onrender.com/api';
-        const PING_URL = (window.SAM_API_CONFIG && window.SAM_API_CONFIG.pingUrl) || 'https://sam-api-backend.onrender.com/ping';
-        const COLD_START_MAX_WAIT_MS = 65000;
+        const API_BASE = (window.SAM_API_CONFIG && window.SAM_API_CONFIG.apiBase) || 'https://api.topphi.com/api';
         // Persisted visitor session token. Stored in localStorage so the gallery
         // survives reloads without re-entering the password; the server-side
         // expiry bounds how long it remains valid.
@@ -249,7 +247,6 @@
         const VISITOR_TOKEN_KEY = 'sam_visitor_session';
         let visitorToken = '';
         let allPhotos = [];
-        let backendWarmupPromise = null;
 
         function readStoredToken() {
             try { return localStorage.getItem(VISITOR_TOKEN_KEY) || ''; } catch (_) { return ''; }
@@ -303,10 +300,6 @@
             return '';
         }
 
-        function sleep(ms) {
-            return new Promise(resolve => setTimeout(resolve, ms));
-        }
-
         async function fetchWithTimeout(url, options = {}, timeoutMs = 12000) {
             const controller = new AbortController();
             const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -315,22 +308,6 @@
             } finally {
                 clearTimeout(timer);
             }
-        }
-
-        async function wakeBackend(maxWaitMs = COLD_START_MAX_WAIT_MS) {
-            if (backendWarmupPromise) return backendWarmupPromise;
-            backendWarmupPromise = (async () => {
-                const startedAt = Date.now();
-                while (Date.now() - startedAt < maxWaitMs) {
-                    try {
-                        const pingRes = await fetchWithTimeout(PING_URL, {}, 4000);
-                        if (pingRes.ok) return true;
-                    } catch (_) {}
-                    await sleep(2500);
-                }
-                return false;
-            })();
-            return backendWarmupPromise;
         }
 
         function setAuthStatus(text = '', isError = false) {
@@ -408,7 +385,6 @@
             okBtn.disabled = true;
             setAuthStatus('Verifying access...');
             try {
-                await wakeBackend();
                 const result = await requestJson('/hidden/login', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
@@ -588,9 +564,11 @@
             }
         });
 
+        // Refresh every 5 minutes; the API no longer needs keeping awake.
+        // 每 5 分钟刷新一次；API 不再需要保持唤醒。
         setInterval(() => {
             if (visitorToken && !document.hidden) loadData();
-        }, 30000);
+        }, 5 * 60 * 1000);
 
         // Restore an existing session on load so a reload keeps the visitor signed
         // in; an invalid or expired token is cleared on the first protected call.
@@ -602,8 +580,6 @@
             enterGallery();
             loadData();
         })();
-
-        wakeBackend();
     </script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 (function () {
     const apiConfig = window.SAM_API_CONFIG || {};
-    const API_BASE = apiConfig.apiBase || 'https://sam-api-backend.onrender.com/api';
+    const API_BASE = apiConfig.apiBase || 'https://api.topphi.com/api';
 
     const KIND_LABELS = {
         photo: 'Photo',
@@ -143,7 +143,7 @@
     }
 
     function apiBase() {
-        return (window.SAM_API_CONFIG && window.SAM_API_CONFIG.apiBase) || 'https://sam-api-backend.onrender.com/api';
+        return (window.SAM_API_CONFIG && window.SAM_API_CONFIG.apiBase) || 'https://api.topphi.com/api';
     }
 
     function stashMediaStreamUrl(item) {

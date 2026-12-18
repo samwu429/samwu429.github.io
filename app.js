@@ -5,10 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const chatWindow = document.getElementById('chat-window');
     
     const apiConfig = window.SAM_API_CONFIG || {};
-    const RENDER_URL = apiConfig.chatUrl || 'https://sam-api-backend.onrender.com/chat';
-    const API_BASE = apiConfig.apiBase || 'https://sam-api-backend.onrender.com/api';
-    const PING_URL = apiConfig.pingUrl || 'https://sam-api-backend.onrender.com/ping';
-    const COLD_START_MAX_WAIT_MS = 65000;
+    const CHAT_URL = apiConfig.chatUrl || 'https://api.topphi.com/chat';
+    const API_BASE = apiConfig.apiBase || 'https://api.topphi.com/api';
     
     let chatHistory = []; 
 
@@ -47,20 +45,6 @@ document.addEventListener('DOMContentLoaded', () => {
         return res.json();
     }
 
-    async function wakeBackend(maxWaitMs = COLD_START_MAX_WAIT_MS) {
-        const startedAt = Date.now();
-        while (Date.now() - startedAt < maxWaitMs) {
-            try {
-                const pingRes = await fetchWithTimeout(PING_URL, {}, 4000);
-                if (pingRes.ok) return true;
-            } catch (_) {}
-            await sleep(2500);
-        }
-        return false;
-    }
-
-    const backendWarmupPromise = wakeBackend();
-
     const testimonialsContainer = document.getElementById('public-testimonials-container');
     if (testimonialsContainer) {
         const renderTestimonialsError = () => {
@@ -85,8 +69,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 try {
                     data = await fetchJson(`${API_BASE}/public/testimonials`, {}, 9000);
                 } catch (_) {
-                    const woke = await backendWarmupPromise;
-                    if (!woke) throw new Error('Backend warmup timed out');
+                    // One quick retry for a passing network error.
+                    // 网络偶发错误时快速重试一次。
+                    await sleep(1500);
                     data = await fetchJson(`${API_BASE}/public/testimonials`, {}, 9000);
                 }
                 const rows = (Array.isArray(data) ? data : [])
@@ -132,9 +117,11 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         loadPublicTestimonials();
+        // Refresh every 5 minutes; the API no longer needs keeping awake.
+        // 每 5 分钟刷新一次；API 不再需要保持唤醒。
         setInterval(() => {
             if (!document.hidden) loadPublicTestimonials(false);
-        }, 30000);
+        }, 5 * 60 * 1000);
     }
 
     function formatAIText(text) {
@@ -191,7 +178,7 @@ document.addEventListener('DOMContentLoaded', () => {
             chatWindow.scrollTop = chatWindow.scrollHeight;
             
             try {
-                const response = await fetchWithTimeout(RENDER_URL, {
+                const response = await fetchWithTimeout(CHAT_URL, {
                     method: 'POST', 
                     headers: { 'Content-Type': 'application/json' }, 
                     body: JSON.stringify({ message: text, history: chatHistory }) 
